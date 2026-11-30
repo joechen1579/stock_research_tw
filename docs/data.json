@@ -1,16 +1,322 @@
 {
-  "updated_at": "2026-11-29 15:49:03 (TST)",
-  "reference_date": "2026/11/29",
+  "updated_at": "2026-11-30 16:50:08 (TST)",
+  "reference_date": "2026/11/30",
   "source_url": "https://www.twse.com.tw/zh/announcement/auction.html",
   "stats": {
-    "total_active": 0,
+    "total_active": 1,
     "bidding_count": 0,
-    "upcoming_count": 0,
+    "upcoming_count": 1,
     "waiting_open_count": 0,
-    "ipo_stock_count": 0,
+    "ipo_stock_count": 1,
     "cb_count": 0
   },
-  "auctions": [],
+  "auctions": [
+    {
+      "security_name": "耐特",
+      "security_code": "8058",
+      "base_code": "8058",
+      "market": "集中交易市場",
+      "issue_type": "初上市",
+      "security_category": "股票 (IPO/現增)",
+      "is_cb": false,
+      "auction_method": "美國標",
+      "bid_start_date": "2026/12/02",
+      "bid_end_date": "2026/12/04",
+      "open_bid_date": "2026/12/08",
+      "listing_date": "2026/12/17",
+      "auction_quantity": "4,896",
+      "min_price": "52",
+      "min_bid_quantity": "1",
+      "max_bid_quantity": "612",
+      "margin_percentage": "50",
+      "processing_fee": "400",
+      "underwriter": "兆豐",
+      "award_fee_rate": "2.5",
+      "total_award_amount": "0",
+      "status_code": "upcoming",
+      "status_label": "即將開始投標",
+      "days_left": 2,
+      "countdown_text": "距離開始投標還有 2 天",
+      "estimated_min_bid_value": 52000,
+      "estimated_min_margin": 26400,
+      "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
+      "yahoo_url": "https://tw.stock.yahoo.com/quote/8058",
+      "goodinfo_url": "https://goodinfo.tw/tw/StockBzPerformance.asp?STOCK_ID=8058",
+      "moneydj_url": "https://justdata.moneydj.com/z/zc/zca/zca_8058.djhtm",
+      "company_profile": {
+        "base_code": "8058",
+        "base_name": "耐特",
+        "official_industry": "",
+        "industry": "半導體設備與材料",
+        "business_scope": "電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)",
+        "revenue_mix": "電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)",
+        "capital_text": "",
+        "chairman": "陳勳森",
+        "founded_date": "77/05/03",
+        "website": "https://www.nytex.com.tw",
+        "goodinfo_url": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8058",
+        "profit_period": "115.3Q",
+        "gross_margin": "28.06%",
+        "operating_margin": "8.89%",
+        "pretax_margin": "8.46%",
+        "roe": "2.80%",
+        "roa": "1.65%",
+        "bps": "24.87",
+        "debt_ratio": "46.39%",
+        "latest_month_label": "115/10",
+        "latest_month_revenue": "2.52 億元",
+        "latest_month_yoy": "23.82%",
+        "accumulated_revenue": "23.89 億元",
+        "accumulated_yoy": "18.32%",
+        "latest_quarter_label": "115.3Q",
+        "latest_quarter_revenue": "7.16 億元",
+        "latest_quarter_net_income": "47 百萬元",
+        "latest_quarter_eps": "0.69 元",
+        "recent_4q_eps": "3.22 元 (近4季累計)",
+        "summary_text": "【所屬產業】耐特（8058）隸屬於「半導體設備與材料」\n【主要業務】電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)\n【營收規模】最新 (115/10) 單月營收 2.52 億元（年增 23.82%） ｜ 累計營收 23.89 億元（年增 18.32%） ｜ 最新季報 (115.3Q) 單季營收 7.16 億元、稅後淨利 47 百萬元\n【利潤率指標 (115.3Q)】毛利率 28.06% ｜ 營益率 8.89% ｜ 稅前淨利率 8.46% ｜ ROE 2.80%\n【每股獲利與淨值】最新單季 EPS 0.69 元 ｜ 近四季累計 EPS 3.22 元 (近4季累計) ｜ 每股淨值 24.87 元",
+        "summary_lines": [
+          "【所屬產業】耐特（8058）隸屬於「半導體設備與材料」",
+          "【主要業務】電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)",
+          "【營收規模】最新 (115/10) 單月營收 2.52 億元（年增 23.82%） ｜ 累計營收 23.89 億元（年增 18.32%） ｜ 最新季報 (115.3Q) 單季營收 7.16 億元、稅後淨利 47 百萬元",
+          "【利潤率指標 (115.3Q)】毛利率 28.06% ｜ 營益率 8.89% ｜ 稅前淨利率 8.46% ｜ ROE 2.80%",
+          "【每股獲利與淨值】最新單季 EPS 0.69 元 ｜ 近四季累計 EPS 3.22 元 (近4季累計) ｜ 每股淨值 24.87 元"
+        ]
+      },
+      "news": [
+        {
+          "title": "高階材料商機爆發！耐特科技承銷價80元 11月19日正式掛牌",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xeGk4c0oyN1g1R1J5dldGcEZNb3FNN0VJNGpaX1ZsXzNjTkdZXzBzUGIzS2NDUHpsMDBDVlczbVNuWDd0eW5IOEUzcw?oc=5",
+          "source": "三立新聞",
+          "published_at": "2026/11/03 16:00",
+          "sort_time": "2026-11-03T16:00:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "耐特19日掛牌",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3b0UtRWNwZDZrcVV3cXRLZS1sWEdLNEtqRjRxT0lZbTVWa0d6d0RQcGswZmlQVllUeWtySTJqV1NJUWIxX2FiRUM2NW5BdmxBU1VLMFpILXFxd9IBX0FVX3lxTE1DdFc0MkVQNHhkdXVrZEdlRHlkdWNIQnR6QzNxQmhQRlB6RUVOQy1HWGVBRHo4elFTWE9mSEQ3aE9iRm5fT3RvVmNibGxGOTgtQkNTZXp2YUlBNlkzS21V?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026/11/03 01:17",
+          "sort_time": "2026-11-03T01:17:09+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "耐特11月掛牌！進軍半導體卡關2年，一場高爾夫如何敲開家登大門？",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zdU4tcTY3dWM1bDdxcjNTWl91YW55bzNFakpfcG0wQWs1bUxSSXlxcTh4OS1Sd1kzS1Q0bmtRal90RHhoY24wZk9mMTFHUy14NUI2Z1VVdER5eUxOYUx1Q3hMTDNJLXA5UHMwOURZcTNKbHZEbmxqVWdB?oc=5",
+          "source": "數位時代",
+          "published_at": "2026/10/29 15:00",
+          "sort_time": "2026-10-29T15:00:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "高階產品新專案挹注，耐特Q3營收拚新高 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNExhWUlaMWxteHBIVVllQVh3TXdROFpTd0xBX1VVeElsZ2lDU2hxNjJFZWNfcHBKbXBfOTd5RVljUUFRNi1XOXE1MUYwaUtSU2NYWnBvRGVraEtiNzNUQmI2RmFoRGtEWUk3SE5sT2NEcnJoTW9xOF9MS1NyN2RJRTN3TXUzM3dxcDU2WVpCZFhOZw?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026/09/29 15:00",
+          "sort_time": "2026-09-29T15:00:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "日月光、鴻海等都是它客戶！耐特股票上市案 證交所通過",
+          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQSWk2RmdqSWpJTllkX1RnMExNV0Iwcm1KM1VNUlp5Q3ZDNDJjLS1XcWpKYzlubnY0NVNfOTZ1X2dYZzdpdk93eksxT1A4bk5FNEMtUjliV0RNYnhxUHJYVVRBbVdDckJKa0h3Q05vZ0VRVEUtVjIweGd4S0loYktLZ0FNMWc1cG9SUkN3LXdrRTJuS0JQWFZkbm1MZ1pSRkNFTEtXVGhCa3FKQkQ3MmNrMFphUk9ZbVczM2MxbEpQRmhfcU5GaGkzMldKRHRickRVYkdFUENaRUpvdXRiam5ZZlRqOEhId1hZMi1idFQwMVkxUEhFakZ5aGRBbHZtWklNeURvTHVjVm9Cc1VtNlg4LVczQ1NxbW5zMkxtWTV5YXlUZzlaRVppQkVIV1Q1ZzJrM0F1bno1TnVPRXUtelhtaGE1Zk5ITzFGYkctbnNsV2tld0JZbUlSeVdsZFFvTUhQMHZ0TTFLV2ZuNW9veHhMWnBJWVEyQ2lCNVI4cXV1LThScUFuajdDOQ?oc=5",
+          "source": "Yahoo股市",
+          "published_at": "2026/08/28 15:00",
+          "sort_time": "2026-08-28T15:00:00+08:00",
+          "snippet": ""
+        }
+      ],
+      "valuation": {
+        "min_price": 52.0,
+        "market_price": 74.0,
+        "market_price_source": "Yahoo股市 (8058.TWO)",
+        "spread_to_min_pct": 42.3,
+        "estimated_underwriting_price": 61.4,
+        "underwriting_price_is_exact": false,
+        "annualized_eps_label": "3.22 元（近四季累計實際 EPS）",
+        "pe_range_label": "14.0x ~ 21.6x",
+        "pe_fair_low": 45.1,
+        "pe_fair_mid": 56.0,
+        "pe_fair_high": 69.6,
+        "consensus_low": 56.0,
+        "consensus_mid": 63.3,
+        "consensus_high": 74.0,
+        "suggested_bid_low": 62.9,
+        "suggested_bid_high": 68.1,
+        "factset": {
+          "has_factset": false,
+          "target_mean": 0.0,
+          "target_median": 0.0,
+          "target_high": 0.0,
+          "target_low": 0.0,
+          "analyst_count": 0,
+          "cnyes_url": "https://www.cnyes.com/twstock/8058"
+        },
+        "mops": {
+          "mops_prospectus_url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=8058&year=115&mtype=B",
+          "mops_company_url": "https://mops.twse.com.tw/mops/web/t05st03?co_id=8058",
+          "latest_doc_title": "公開說明書"
+        },
+        "sinotrade": {
+          "has_sinotrade_account": false,
+          "sinotrade_account_masked": "未設定 (使用公開檢索)",
+          "richclub_search_url": "https://www.sinotrade.com.tw/richclub/search?keyword=%E8%80%90%E7%89%B9",
+          "sinotrade_stock_url": "https://www.sinotrade.com.tw/Stock/Stock_3_1?stock=8058",
+          "sinotrade_ipo_url": "https://www.sinotrade.com.tw/richclub/IPO",
+          "articles": [
+            {
+              "title": "《興櫃股》耐特上市前現增 暫定每股59.8元｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BTDA2dTVqbUhpU0xqNXpoWVJ6VW1FT09RQU81NWc0MXM2NGdnSVdzZExmODlWZGZFUjQxS0dkZGd1MFpFbnFzTDFWYUd5RTB3b3hUeVhCN1B3THZQODY1dlI5UzZzTVBkZVMzblJDTnRFZVZZc0E?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Thu, 26 Nov 2026"
+            },
+            {
+              "title": "耐特11月19日掛牌 半導體 BBU 材料營收占比逾25%｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3OUJRRlQwSF9TVzh6dDB2TDVVVFU1T3AtTjV1N0xXYW8yTnZGVHB0NWktMUQ3R0UzNUxOZGdsZXBtY29Da0U4eHl2ZFBNc0IzVFE4WElKdFoyVmRjZkQ3T2ZxbnRVZTNxMzhUYkh4aDgtbTB4c0E?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Mon, 02 Nov 2026"
+            },
+            {
+              "title": "耐特預計11/19掛牌上市 11/4競拍起跑底價62.5元｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uVUs0QU9rUVZ0TWdKTXpjcmlLcGR2WHI0SUtyZlljY3ktUm1UZkxuY0RoX19pN2xhWWJQS1RXckM2czZIaXBNWUZYbndHbzg0cUJpdWpOUHRlcWJvbVV2UGprQTU4VTFnZ2hpbXlkdUphd2hPR2c?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Mon, 02 Nov 2026"
+            },
+            {
+              "title": "耐特10月29日召開上市前業績發表會｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VbVhIX3doZmZjMjUxeGg3MXpKU24xRU5ZTFZzSEFRM2l2cS1mODZlRFFzdDN2bjU5ZHZYM0sxUGNreUNWMTRyVHNheUZWSVUtb3JlNVhobGVHYlg0Z18xMEpMbHVoenZPc0lFMlpiQ2MyNEEtbFE?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Wed, 21 Oct 2026"
+            },
+            {
+              "title": "《興櫃股》耐特第一季每股盈餘0.81元｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mRXlLYW54UWVlcGFQbHFLZFFlY3JVQkczSER4ODNhckJlVHZWRDB0d1pEOVU5dkpJY1lYQmFnTTVaUEFtZWZCaHFRbWJqX0thTnVwZVpHWjQ3SlNKOTI1RGg3N2Jqd1QxRTdueXZwa0k0Zk94NEE?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Fri, 08 May 2026"
+            }
+          ],
+          "extracted_targets": [
+            59.8
+          ]
+        },
+        "sector_macro": {
+          "sector_name": "電機機械（電梯與機電設備）",
+          "data_date": "1151127",
+          "pe_low": 14.0,
+          "pe_mid": 17.4,
+          "pe_high": 21.6,
+          "avg_pe": 17.4,
+          "avg_pb": 2.64,
+          "avg_yield": 3.81,
+          "sampled_peers": [
+            "崇友(4506) PE 14.0x / PB 3.21x",
+            "亞力(1514) PE 21.6x / PB 3.25x",
+            "中興電(1513) PE 14.9x / PB 3.10x",
+            "東元(1504) PE 20.5x / PB 1.40x",
+            "鈞興-KY(4571) PE 16.0x / PB 2.25x"
+          ],
+          "cycle_note": "受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。"
+        },
+        "methodology_lines": [
+          "【MOPS 承銷報告定價依據】主辦承銷商（兆豐）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 52.0 元，推估暫定公開申購承銷價約 61.4 元。",
+          "【二級市場/興櫃即時比價】目前市場參考價為 74.0 元（較競拍底價 52.0 元溢價 +42.3%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 62.9 ～ 68.1 元）。",
+          "【同業本益比估值模型】以滾動年化 EPS 3.22 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（14.0x～21.6x，中位 17.4x）推算，基本面合理價值區間約 45.1 ～ 69.6 元（中位數 56.0 元）。",
+          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：崇友(4506) PE 14.0x / PB 3.21x、亞力(1514) PE 21.6x / PB 3.25x、中興電(1513) PE 14.9x / PB 3.10x、東元(1504) PE 20.5x / PB 1.40x（同業平均 PE 17.4x、平均 PB 2.64x、平均殖利率 3.81%）。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。",
+          "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告，並從報告中萃取出參考定價：59.8 元（已納入上方共識價格計算）。"
+        ]
+      },
+      "ai_strategy": {
+        "budget_twd": 1000000,
+        "heat_level": "⚡ 中高熱度攻守兼備型",
+        "heat_score": 63,
+        "target_ref_price": 74.0,
+        "target_ref_label": "興櫃/二級市場最新市價 74.0 元",
+        "hard_cap_price": 68.1,
+        "hard_cap_with_fee": 71.16,
+        "total_lots": 14,
+        "weighted_avg_bid": 65.97,
+        "weighted_all_in_cost": 69.02,
+        "total_initial_margin_twd": 462980,
+        "total_settlement_twd": 966320,
+        "total_est_profit_twd": 65122,
+        "total_roi_pct": 6.7,
+        "tranches": [
+          {
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
+            "bid_price": 68.38,
+            "all_in_cost_per_share": 71.56,
+            "lots": 4,
+            "bid_principal_twd": 273520,
+            "win_fee_twd": 12708,
+            "initial_margin_twd": 137160,
+            "settlement_twd": 286228,
+            "est_net_profit_twd": 8470,
+            "est_roi_pct": 3.0
+          },
+          {
+            "tranche_name": "B 單【主戰中樞單】",
+            "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
+            "bid_price": 66.26,
+            "all_in_cost_per_share": 69.31,
+            "lots": 6,
+            "bid_principal_twd": 397560,
+            "win_fee_twd": 18290,
+            "initial_margin_twd": 199180,
+            "settlement_twd": 415850,
+            "est_net_profit_twd": 26196,
+            "est_roi_pct": 6.3
+          },
+          {
+            "tranche_name": "C 單【低接狙擊單】",
+            "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
+            "bid_price": 63.12,
+            "all_in_cost_per_share": 66.06,
+            "lots": 4,
+            "bid_principal_twd": 252480,
+            "win_fee_twd": 11762,
+            "initial_margin_twd": 126640,
+            "settlement_twd": 264242,
+            "est_net_profit_twd": 30456,
+            "est_roi_pct": 11.5
+          }
+        ],
+        "reasoning_steps": [
+          {
+            "step_num": "觀點 1",
+            "title": "怎麼看這產業？（半導體設備與材料 景氣位階 ＆ 同業估值對標）",
+            "bullets": [
+              "【產業分類與景氣位階】隸屬於「半導體設備與材料」。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。",
+              "【官方採樣同業估值】對標同業：崇友(4506) PE 14.0x / PB 3.21x、亞力(1514) PE 21.6x / PB 3.25x、中興電(1513) PE 14.9x / PB 3.10x、東元(1504) PE 20.5x / PB 1.40x（同業平均本益比 17.4x、平均股價淨值比 2.64x）。"
+            ],
+            "detail": "【產業分類與景氣位階】隸屬於「半導體設備與材料」。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。 【官方採樣同業估值】對標同業：崇友(4506) PE 14.0x / PB 3.21x、亞力(1514) PE 21.6x / PB 3.25x、中興電(1513) PE 14.9x / PB 3.10x、東元(1504) PE 20.5x / PB 1.40x（同業平均本益比 17.4x、平均股價淨值比 2.64x）。"
+          },
+          {
+            "step_num": "觀點 2",
+            "title": "怎麼看這個股？（耐特 核心業務、成長動能 ＆ 獲利護城河）",
+            "bullets": [
+              "【主要業務定位】電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)。",
+              "【營收與獲利體質】營收維持穩健雙位數成長（單月年增 23.82%、累計年增 18.32%）；利潤率結構穩健（毛利率 28.06%）；競拍釋出總張數達 4,896 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 28.06%、營益率 8.89%、近期累計 EPS 3.22 元 (近4季累計)。",
+              "【近期營運催化劑】高階材料商機爆發！耐特科技承銷價80元 11月19日正式掛牌；耐特11月掛牌！進軍半導體卡關2年，一場高爾夫如何敲開家登大門？。"
+            ],
+            "detail": "【主要業務定位】電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)。 【營收與獲利體質】營收維持穩健雙位數成長（單月年增 23.82%、累計年增 18.32%）；利潤率結構穩健（毛利率 28.06%）；競拍釋出總張數達 4,896 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 28.06%、營益率 8.89%、近期累計 EPS 3.22 元 (近4季累計)。 【近期營運催化劑】高階材料商機爆發！耐特科技承銷價80元 11月19日正式掛牌；耐特11月掛牌！進軍半導體卡關2年，一場高爾夫如何敲開家登大門？。"
+          },
+          {
+            "step_num": "觀點 3",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 14 張百萬資金配置理由）",
+            "bullets": [
+              "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
+              "【個股定價錨點與安全邊際】競拍底價 52.0 元 ｜ 暫定承銷價 61.4 元 ｜ 同業 PE 合理估值中位數 56.0 元 ｜ 對比興櫃/二級市場最新市價 74.0 元（較底價溢價 +42.3%），本檔最高出價防線（Hard Cap）設於 68.1 元（含費成本 71.16 元/股）。",
+              "【100 萬預算配置結論】最適投標總張數【14 張】（A單 68.38 元 ／ B單 66.26 元 ／ C單 63.12 元），加權含費總成本 69.02 元/股，預估潛在總淨利 NT$ +65,122 元（淨報酬率 +6.7%）。"
+            ],
+            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 52.0 元 ｜ 暫定承銷價 61.4 元 ｜ 同業 PE 合理估值中位數 56.0 元 ｜ 對比興櫃/二級市場最新市價 74.0 元（較底價溢價 +42.3%），本檔最高出價防線（Hard Cap）設於 68.1 元（含費成本 71.16 元/股）。 【100 萬預算配置結論】最適投標總張數【14 張】（A單 68.38 元 ／ B單 66.26 元 ／ C單 63.12 元），加權含費總成本 69.02 元/股，預估潛在總淨利 NT$ +65,122 元（淨報酬率 +6.7%）。"
+          }
+        ]
+      },
+      "summary_overview": "【耐特 (8058)】為集中交易市場之「初上市」競拍案，由兆豐證券主辦。本次競拍數量共 4,896 張，最低投標底價為 52 元（每標單最低預估保證金加處理費約 NT$ 26,400 元）。投標期間為 2026/12/02 至 2026/12/04，預計於 2026/12/08 開標、2026/12/17 撥券掛牌。",
+      "summary_news_digest": "綜合 三立新聞、經濟日報、數位時代 等共 5 則近期新聞焦點：(1) 高階材料商機爆發！耐特科技承銷價80元 11月19日正式掛牌（三立新聞）；(2) 耐特19日掛牌（經濟日報）；(3) 耐特11月掛牌！進軍半導體卡關2年，一場高爾夫如何敲開家登大門？（數位時代）；(4) 高階產品新專案挹注，耐特Q3營收拚新高 - 新聞（MoneyDJ）。",
+      "summary_mode": "extractive",
+      "change_badge": "🆕 新增競拍標的"
+    }
+  ],
   "recipients": [
     "joechen1579@gmail.com",
     "xiian1012@gmail.com",
@@ -18,9 +324,17 @@
     "s2933115@gmail.com"
   ],
   "changes": {
-    "has_changes": false,
-    "new_items": [],
+    "has_changes": true,
+    "new_items": [
+      {
+        "security_code": "8058",
+        "security_name": "耐特",
+        "status_label": "即將開始投標"
+      }
+    ],
     "status_changed_items": [],
-    "summary_list": []
+    "summary_list": [
+      "🆕 新增競拍標的：耐特 (8058) — 目前狀態「即將開始投標」"
+    ]
   }
 }
