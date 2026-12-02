@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02 00:24:59 (TST)",
-  "reference_date": "2026/12/02",
+  "updated_at": "2026-12-03 05:51:48 (TST)",
+  "reference_date": "2026/12/03",
   "source_url": "https://www.twse.com.tw/zh/announcement/auction.html",
   "stats": {
     "total_active": 7,
-    "bidding_count": 1,
-    "upcoming_count": 6,
+    "bidding_count": 7,
+    "upcoming_count": 0,
     "waiting_open_count": 0,
     "ipo_stock_count": 7,
     "cb_count": 0
@@ -35,8 +35,8 @@
       "total_award_amount": "0",
       "status_code": "bidding",
       "status_label": "投標進行中",
-      "days_left": 2,
-      "countdown_text": "距離截標還有 2 天",
+      "days_left": 1,
+      "countdown_text": "距離截標還有 1 天",
       "estimated_min_bid_value": 52000,
       "estimated_min_margin": 26400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -46,12 +46,12 @@
       "company_profile": {
         "base_code": "8058",
         "base_name": "耐特",
-        "official_industry": "",
-        "industry": "半導體設備與材料",
-        "business_scope": "電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)",
+        "official_industry": "其他電子業",
+        "industry": "其他電子業（半導體設備與材料）",
+        "business_scope": "依客戶之產品設計及功能需求，提供高性能複合材料解決方案",
         "revenue_mix": "電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)",
-        "capital_text": "",
-        "chairman": "陳勳森",
+        "capital_text": "6.88 億元",
+        "chairman": "陳勲森",
         "founded_date": "77/05/03",
         "website": "https://www.nytex.com.tw",
         "goodinfo_url": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8058",
@@ -63,84 +63,84 @@
         "roa": "1.65%",
         "bps": "24.87",
         "debt_ratio": "46.39%",
-        "latest_month_label": "115/10",
-        "latest_month_revenue": "2.52 億元",
-        "latest_month_yoy": "23.82%",
-        "accumulated_revenue": "23.89 億元",
-        "accumulated_yoy": "18.32%",
+        "latest_month_label": "115/11",
+        "latest_month_revenue": "3.13 億元",
+        "latest_month_yoy": "41.93%",
+        "accumulated_revenue": "27.01 億元",
+        "accumulated_yoy": "20.64%",
         "latest_quarter_label": "115.3Q",
         "latest_quarter_revenue": "7.16 億元",
         "latest_quarter_net_income": "47 百萬元",
         "latest_quarter_eps": "0.69 元",
         "recent_4q_eps": "3.22 元 (近4季累計)",
-        "summary_text": "【所屬產業】耐特（8058）隸屬於「半導體設備與材料」\n【主要業務】電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)\n【營收規模】最新 (115/10) 單月營收 2.52 億元（年增 23.82%） ｜ 累計營收 23.89 億元（年增 18.32%） ｜ 最新季報 (115.3Q) 單季營收 7.16 億元、稅後淨利 47 百萬元\n【利潤率指標 (115.3Q)】毛利率 28.06% ｜ 營益率 8.89% ｜ 稅前淨利率 8.46% ｜ ROE 2.80%\n【每股獲利與淨值】最新單季 EPS 0.69 元 ｜ 近四季累計 EPS 3.22 元 (近4季累計) ｜ 每股淨值 24.87 元",
+        "summary_text": "【所屬產業】耐特（8058）隸屬於「其他電子業（半導體設備與材料）」\n【主要業務】依客戶之產品設計及功能需求，提供高性能複合材料解決方案\n【營收規模】最新 (115/11) 單月營收 3.13 億元（年增 41.93%） ｜ 累計營收 27.01 億元（年增 20.64%） ｜ 最新季報 (115.3Q) 單季營收 7.16 億元、稅後淨利 47 百萬元\n【利潤率指標 (115.3Q)】毛利率 28.06% ｜ 營益率 8.89% ｜ 稅前淨利率 8.46% ｜ ROE 2.80%\n【每股獲利與淨值】最新單季 EPS 0.69 元 ｜ 近四季累計 EPS 3.22 元 (近4季累計) ｜ 每股淨值 24.87 元",
         "summary_lines": [
-          "【所屬產業】耐特（8058）隸屬於「半導體設備與材料」",
-          "【主要業務】電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)",
-          "【營收規模】最新 (115/10) 單月營收 2.52 億元（年增 23.82%） ｜ 累計營收 23.89 億元（年增 18.32%） ｜ 最新季報 (115.3Q) 單季營收 7.16 億元、稅後淨利 47 百萬元",
+          "【所屬產業】耐特（8058）隸屬於「其他電子業（半導體設備與材料）」",
+          "【主要業務】依客戶之產品設計及功能需求，提供高性能複合材料解決方案",
+          "【營收規模】最新 (115/11) 單月營收 3.13 億元（年增 41.93%） ｜ 累計營收 27.01 億元（年增 20.64%） ｜ 最新季報 (115.3Q) 單季營收 7.16 億元、稅後淨利 47 百萬元",
           "【利潤率指標 (115.3Q)】毛利率 28.06% ｜ 營益率 8.89% ｜ 稅前淨利率 8.46% ｜ ROE 2.80%",
           "【每股獲利與淨值】最新單季 EPS 0.69 元 ｜ 近四季累計 EPS 3.22 元 (近4季累計) ｜ 每股淨值 24.87 元"
         ]
       },
       "news": [
         {
-          "title": "《興櫃股》耐特上市前現增 暫定每股59.8元",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXRiaWNyODh4dTJwTmw2QkNTX0ttWXBPV3BoWDlqTlp5ZUtmNWppcjEwWFpOcTA3aTJOZktqMDM4d1BjOEMzUHh6b0ExRGJjaDhmREhOcEYyUW9DSlF6MDVKcHBfc1dKUWVOeWdFOHhyWnVhVEdqaHBKRTRNRDV5M3NuV3A4bHJ6?oc=5",
-          "source": "富聯網",
-          "published_at": "2026/11/27 15:48",
-          "sort_time": "2026-11-27T15:48:00+08:00",
+          "title": "耐特11月營收月增24%",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HTkY0OXFLdGFlT3BaS3BWMXRQSnUtdnd0Zy16VzBRaTVFZ0lhVzBWZXBZRGlNbWR0TklpLXZ6NEhjUGJUVXFndmdOOXU2SXdkZlZQdWhqd0VrY3fSAWBBVV95cUxPN1E4V1NLRk95dDJjc3FFTlhSMTBma1kxUUNfcXRra0t6d1V6R2ZROWtFUlAwaDJobmVXRmpqX2s4cUZ2NGVpX0ZlOVJuMkxBMHJtTGlCQnJGb19ra0ltbVE?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026/12/03 00:52",
+          "sort_time": "2026-12-03T00:52:30+08:00",
           "snippet": ""
         },
         {
-          "title": "耐特11月掛牌！進軍半導體卡關2年，一場高爾夫如何敲開家登大門？",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zdU4tcTY3dWM1bDdxcjNTWl91YW55bzNFakpfcG0wQWs1bUxSSXlxcTh4OS1Sd1kzS1Q0bmtRal90RHhoY24wZk9mMTFHUy14NUI2Z1VVdER5eUxOYUx1Q3hMTDNJLXA5UHMwOURZcTNKbHZEbmxqVWdB?oc=5",
-          "source": "數位時代",
-          "published_at": "2026/10/29 15:00",
-          "sort_time": "2026-10-29T15:00:00+08:00",
+          "title": "半導體材料出貨增　耐特11月營收年增42%至3.13億元",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0em1ESl8yTjlkWWdva3Z6SUtSU0lYMC0tYTR5QnJVeVlaMmNtdFpaN0d0LVEteUlDeUlfOHlWSi1wdkdzZjBTWW1LWDhYQm91VmfSAVBBVV95cUxNTVRXalhVWDFTV044Wml5elFzZm1Mb2M0djhtUjBGWmdmZVJ6WTNaTDhBYXo5RzJsVHpWVGpubWhpelowbGd6bnRGQVRMWmdaTQ?oc=5",
+          "source": "ETtoday財經雲",
+          "published_at": "2026/12/02 23:41",
+          "sort_time": "2026-12-02T23:41:00+08:00",
+          "snippet": "半導體材料出貨增 耐特11月營收年增42%至3.13億元"
+        },
+        {
+          "title": "耐特11月營收「創歷史新高」！半導體材料出貨旺- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhcE9XYThsZVQ5T1hCcDk0c1VDN1JMb0JkYXBkUWhNUWkwd2xxWnRXWFNZQTIxRWxJb25Wa0ViU3Y2SXdMNEhzNHRZNDFrT1ROcWkxZ0RoWVI?oc=5",
+          "source": "CMoney",
+          "published_at": "2026/12/02 18:51",
+          "sort_time": "2026-12-02T18:51:08+08:00",
           "snippet": ""
         },
         {
-          "title": "高階產品新專案挹注，耐特Q3營收拚新高 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNExhWUlaMWxteHBIVVllQVh3TXdROFpTd0xBX1VVeElsZ2lDU2hxNjJFZWNfcHBKbXBfOTd5RVljUUFRNi1XOXE1MUYwaUtSU2NYWnBvRGVraEtiNzNUQmI2RmFoRGtEWUk3SE5sT2NEcnJoTW9xOF9MS1NyN2RJRTN3TXUzM3dxcDU2WVpCZFhOZw?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026/09/29 15:00",
-          "sort_time": "2026-09-29T15:00:00+08:00",
+          "title": "耐特高階材料布局見效！11月營收年飆近42% 擴大IC載盤與光罩盒供貨",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MSmI5bXhKc0JqU2JzM044YmhRckFLbWFFM1c0SDVlT1lOLV84ckZXTTFPTk9JWW45VUtJeWlWSWs4Z1k2S19uUlgxVU1OdWlZcUJIR21zTkstYUg1LWdPNnZqT0NDQl9fbDJCcTRFaw?oc=5",
+          "source": "知新聞",
+          "published_at": "2026/12/02 17:50",
+          "sort_time": "2026-12-02T17:50:00+08:00",
           "snippet": ""
         },
         {
-          "title": "耐特將上市 拓展雙應用",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvdUNXM280ekE0UGo3SU5HYWJEZnJMX0x3TzgteE55a3FRbmZWcFR6LTd5a1RleDZUeFpGcDlFcGlTY0dwazBLTXJpVjNpV2dZ0gFWQVVfeXFMTW5PUWJ0UnRxanpuV2NVVGFTdG9tczRmbEFtR1JSRVV3T0dlTmpYdGlJYVkyTHlZZ1ZFMF9vSHhfdE9JVEJFU3M2aWRfZncxX1EwZmRDeHc?oc=5",
-          "source": "UDN",
-          "published_at": "2026/08/31 15:00",
-          "sort_time": "2026-08-31T15:00:00+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "日月光、鴻海等都是它客戶！耐特股票上市案 證交所通過",
-          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQSWk2RmdqSWpJTllkX1RnMExNV0Iwcm1KM1VNUlp5Q3ZDNDJjLS1XcWpKYzlubnY0NVNfOTZ1X2dYZzdpdk93eksxT1A4bk5FNEMtUjliV0RNYnhxUHJYVVRBbVdDckJKa0h3Q05vZ0VRVEUtVjIweGd4S0loYktLZ0FNMWc1cG9SUkN3LXdrRTJuS0JQWFZkbm1MZ1pSRkNFTEtXVGhCa3FKQkQ3MmNrMFphUk9ZbVczM2MxbEpQRmhfcU5GaGkzMldKRHRickRVYkdFUENaRUpvdXRiam5ZZlRqOEhId1hZMi1idFQwMVkxUEhFakZ5aGRBbHZtWklNeURvTHVjVm9Cc1VtNlg4LVczQ1NxbW5zMkxtWTV5YXlUZzlaRVppQkVIV1Q1ZzJrM0F1bno1TnVPRXUtelhtaGE1Zk5ITzFGYkctbnNsV2tld0JZbUlSeVdsZFFvTUhQMHZ0TTFLV2ZuNW9veHhMWnBJWVEyQ2lCNVI4cXV1LThScUFuajdDOQ?oc=5",
-          "source": "Yahoo股市",
-          "published_at": "2026/08/28 15:00",
-          "sort_time": "2026-08-28T15:00:00+08:00",
+          "title": "耐特營收／11月月增24.3% 半導體載具及IC Tray 材料出貨帶動成長- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10N2JpNmhMWFlRZUNLTlRneVVMYUhtdnlLT0VTbTc4SEJ6MlBtUlpPM2JxWGd5aGFqdTVVMk9aTTFhc1FCMl9iem9mX0d2ZzBzS1ROSWhnMl8?oc=5",
+          "source": "CMoney",
+          "published_at": "2026/12/02 16:56",
+          "sort_time": "2026-12-02T16:56:09+08:00",
           "snippet": ""
         }
       ],
       "valuation": {
         "min_price": 52.0,
-        "market_price": 74.5,
+        "market_price": 75.2,
         "market_price_source": "Yahoo股市 (8058.TWO)",
-        "spread_to_min_pct": 43.3,
+        "spread_to_min_pct": 44.6,
         "estimated_underwriting_price": 61.4,
         "underwriting_price_is_exact": false,
         "annualized_eps_label": "3.22 元（近四季累計實際 EPS）",
-        "pe_range_label": "14.0x ~ 23.1x",
-        "pe_fair_low": 45.1,
-        "pe_fair_mid": 58.6,
-        "pe_fair_high": 74.4,
-        "consensus_low": 58.6,
-        "consensus_mid": 64.3,
-        "consensus_high": 74.5,
-        "suggested_bid_low": 63.3,
-        "suggested_bid_high": 68.5,
+        "pe_range_label": "10.5x ~ 29.4x",
+        "pe_fair_low": 33.8,
+        "pe_fair_mid": 48.3,
+        "pe_fair_high": 94.7,
+        "consensus_low": 48.3,
+        "consensus_mid": 61.1,
+        "consensus_high": 75.2,
+        "suggested_bid_low": 63.9,
+        "suggested_bid_high": 69.2,
         "factset": {
           "has_factset": false,
           "target_mean": 0.0,
@@ -163,28 +163,28 @@
           "sinotrade_ipo_url": "https://www.sinotrade.com.tw/richclub/IPO",
           "articles": [
             {
+              "title": "《興櫃股》耐特11月營收為3.13億元，年增41.93%｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11TUZpVUJZTXMzTnF0cFR3UXpmcEs3YTFNZ0stYXNKUDdIU09FRkRtLS12dDRkSy1uUkstcEcxeWRnZ05SQVFpaVQtY3hhTEpOVHoyWnEzZE0yRGgyZWRLSU5xUGkxX2JRQXJKOEV2WWFEN0RJSFE?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Wed, 02 Dec 2026"
+            },
+            {
               "title": "《興櫃股》耐特上市前現增 暫定每股59.8元｜新聞快訊｜豐雲學堂 - 永豐金證券",
               "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BTDA2dTVqbUhpU0xqNXpoWVJ6VW1FT09RQU81NWc0MXM2NGdnSVdzZExmODlWZGZFUjQxS0dkZGd1MFpFbnFzTDFWYUd5RTB3b3hUeVhCN1B3THZQODY1dlI5UzZzTVBkZVMzblJDTnRFZVZZc0E?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
               "published_at": "Thu, 26 Nov 2026"
             },
             {
-              "title": "耐特11月19日掛牌 半導體 BBU 材料營收占比逾25%｜新聞快訊｜豐雲學堂 - 永豐金證券",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3OUJRRlQwSF9TVzh6dDB2TDVVVFU1T3AtTjV1N0xXYW8yTnZGVHB0NWktMUQ3R0UzNUxOZGdsZXBtY29Da0U4eHl2ZFBNc0IzVFE4WElKdFoyVmRjZkQ3T2ZxbnRVZTNxMzhUYkh4aDgtbTB4c0E?oc=5",
+              "title": "耐特11月營收月增24%｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pcHkwcFh5RU02Q05GYVZEZlh3T1BVTF9LNzJ6cDdHaXJHMndWbEM3SFdVOGU4cUZGLWpNTHFkQUVEQk93SW1vOF9CY2Jlb0FDWnZ1dnROU3Q3ODk5ZC1OUUw0RzBOWHVBUHRaRlFCU0NHUng3LUE?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
-              "published_at": "Mon, 02 Nov 2026"
+              "published_at": "Wed, 02 Dec 2026"
             },
             {
-              "title": "耐特預計11/19掛牌上市 11/4競拍起跑底價62.5元｜新聞快訊｜豐雲學堂 - 永豐金證券",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uVUs0QU9rUVZ0TWdKTXpjcmlLcGR2WHI0SUtyZlljY3ktUm1UZkxuY0RoX19pN2xhWWJQS1RXckM2czZIaXBNWUZYbndHbzg0cUJpdWpOUHRlcWJvbVV2UGprQTU4VTFnZ2hpbXlkdUphd2hPR2c?oc=5",
+              "title": "《興櫃股》耐特高階材料營收占比拚3成 競拍11月4日登場｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DTDdDelBuTjZzaUFVU3FvRTVvcVdYdmlUdTNuWlZNUVN5TzExS29DZ0ZCMHRvalQwcFhxR0xZYWRRQ2VCa083MHZpSGc1d2ZpaTByTmNLY0xhbVJ6OEJuRWVhZnk0X19GWVBVWGtJeTlQbDdZcnc?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
               "published_at": "Mon, 02 Nov 2026"
-            },
-            {
-              "title": "耐特10月29日召開上市前業績發表會｜新聞快訊｜豐雲學堂 - 永豐金證券",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VbVhIX3doZmZjMjUxeGg3MXpKU24xRU5ZTFZzSEFRM2l2cS1mODZlRFFzdDN2bjU5ZHZYM0sxUGNreUNWMTRyVHNheUZWSVUtb3JlNVhobGVHYlg0Z18xMEpMbHVoenZPc0lFMlpiQ2MyNEEtbFE?oc=5",
-              "source": "永豐金證券 / 豐雲學堂",
-              "published_at": "Wed, 21 Oct 2026"
             },
             {
               "title": "《興櫃股》耐特第一季每股盈餘0.81元｜新聞快訊｜豐雲學堂 - 永豐金證券",
@@ -198,28 +198,28 @@
           ]
         },
         "sector_macro": {
-          "sector_name": "電機機械（電梯與機電設備）",
-          "data_date": "1151201",
-          "pe_low": 14.0,
-          "pe_mid": 18.2,
-          "pe_high": 23.1,
-          "avg_pe": 18.2,
-          "avg_pb": 2.76,
-          "avg_yield": 3.67,
+          "sector_name": "其他電子業 / 高性能複合材料",
+          "data_date": "1151202",
+          "pe_low": 10.5,
+          "pe_mid": 15.0,
+          "pe_high": 29.4,
+          "avg_pe": 15.0,
+          "avg_pb": 1.65,
+          "avg_yield": 5.69,
           "sampled_peers": [
-            "崇友(4506) PE 14.0x / PB 3.20x",
-            "亞力(1514) PE 23.1x / PB 3.48x",
-            "中興電(1513) PE 15.7x / PB 3.26x",
-            "東元(1504) PE 21.2x / PB 1.45x",
-            "鈞興-KY(4571) PE 17.1x / PB 2.40x"
+            "南寶(4766) PE 12.1x / PB 2.37x",
+            "長興(1717) PE 29.4x / PB 1.97x",
+            "永裕(1323) PE 11.9x / PB 0.75x",
+            "東陽(1319) PE 10.5x / PB 1.43x",
+            "材料*-KY(4763) PE 11.3x / PB 1.71x"
           ],
-          "cycle_note": "受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。"
+          "cycle_note": "隨 AI 伺服器輕量化機構件、車用電子與半導體載具對高機能工程塑膠需求回溫，高毛利客製化複合材料優於傳統泛用塑化。"
         },
         "methodology_lines": [
           "【MOPS 承銷報告定價依據】主辦承銷商（兆豐）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 52.0 元，推估暫定公開申購承銷價約 61.4 元。",
-          "【二級市場/興櫃即時比價】目前市場參考價為 74.5 元（較競拍底價 52.0 元溢價 +43.3%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 63.3 ～ 68.5 元）。",
-          "【同業本益比估值模型】以滾動年化 EPS 3.22 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（14.0x～23.1x，中位 18.2x）推算，基本面合理價值區間約 45.1 ～ 74.4 元（中位數 58.6 元）。",
-          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：崇友(4506) PE 14.0x / PB 3.20x、亞力(1514) PE 23.1x / PB 3.48x、中興電(1513) PE 15.7x / PB 3.26x、東元(1504) PE 21.2x / PB 1.45x（同業平均 PE 18.2x、平均 PB 2.76x、平均殖利率 3.67%）。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。",
+          "【二級市場/興櫃即時比價】目前市場參考價為 75.2 元（較競拍底價 52.0 元溢價 +44.6%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 63.9 ～ 69.2 元）。",
+          "【同業本益比估值模型】以滾動年化 EPS 3.22 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（10.5x～29.4x，中位 15.0x）推算，基本面合理價值區間約 33.8 ～ 94.7 元（中位數 48.3 元）。",
+          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：南寶(4766) PE 12.1x / PB 2.37x、長興(1717) PE 29.4x / PB 1.97x、永裕(1323) PE 11.9x / PB 0.75x、東陽(1319) PE 10.5x / PB 1.43x（同業平均 PE 15.0x、平均 PB 1.65x、平均殖利率 5.69%）。隨 AI 伺服器輕量化機構件、車用電子與半導體載具對高機能工程塑膠需求回溫，高毛利客製化複合材料優於傳統泛用塑化。",
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告，並從報告中萃取出參考定價：59.8 元（已納入上方共識價格計算）。"
         ]
       },
@@ -227,94 +227,93 @@
         "budget_twd": 1000000,
         "heat_level": "⚡ 中高熱度攻守兼備型",
         "heat_score": 63,
-        "target_ref_price": 74.5,
-        "target_ref_label": "興櫃/二級市場最新市價 74.5 元",
-        "hard_cap_price": 68.5,
-        "hard_cap_with_fee": 71.58,
+        "target_ref_price": 75.2,
+        "target_ref_label": "興櫃/二級市場最新市價 75.2 元",
+        "hard_cap_price": 69.2,
+        "hard_cap_with_fee": 72.31,
         "total_lots": 14,
-        "weighted_avg_bid": 65.97,
-        "weighted_all_in_cost": 69.02,
-        "total_initial_margin_twd": 462980,
-        "total_settlement_twd": 966320,
-        "total_est_profit_twd": 72091,
-        "total_roi_pct": 7.5,
+        "weighted_avg_bid": 66.97,
+        "weighted_all_in_cost": 70.07,
+        "total_initial_margin_twd": 469980,
+        "total_settlement_twd": 980950,
+        "total_est_profit_twd": 67217,
+        "total_roi_pct": 6.9,
         "tranches": [
           {
             "tranche_name": "A 單【必中核心單】",
             "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
-            "bid_price": 68.38,
-            "all_in_cost_per_share": 71.56,
+            "bid_price": 69.38,
+            "all_in_cost_per_share": 72.6,
             "lots": 4,
-            "bid_principal_twd": 273520,
-            "win_fee_twd": 12708,
-            "initial_margin_twd": 137160,
-            "settlement_twd": 286228,
-            "est_net_profit_twd": 10461,
-            "est_roi_pct": 3.7
+            "bid_principal_twd": 277520,
+            "win_fee_twd": 12888,
+            "initial_margin_twd": 139160,
+            "settlement_twd": 290408,
+            "est_net_profit_twd": 9068,
+            "est_roi_pct": 3.1
           },
           {
             "tranche_name": "B 單【主戰中樞單】",
             "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
-            "bid_price": 66.26,
-            "all_in_cost_per_share": 69.31,
+            "bid_price": 67.26,
+            "all_in_cost_per_share": 70.35,
             "lots": 6,
-            "bid_principal_twd": 397560,
-            "win_fee_twd": 18290,
-            "initial_margin_twd": 199180,
-            "settlement_twd": 415850,
-            "est_net_profit_twd": 29183,
-            "est_roi_pct": 7.0
+            "bid_principal_twd": 403560,
+            "win_fee_twd": 18560,
+            "initial_margin_twd": 202180,
+            "settlement_twd": 422120,
+            "est_net_profit_twd": 27095,
+            "est_roi_pct": 6.4
           },
           {
             "tranche_name": "C 單【低接狙擊單】",
             "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
-            "bid_price": 63.12,
-            "all_in_cost_per_share": 66.06,
+            "bid_price": 64.12,
+            "all_in_cost_per_share": 67.11,
             "lots": 4,
-            "bid_principal_twd": 252480,
-            "win_fee_twd": 11762,
-            "initial_margin_twd": 126640,
-            "settlement_twd": 264242,
-            "est_net_profit_twd": 32447,
-            "est_roi_pct": 12.3
+            "bid_principal_twd": 256480,
+            "win_fee_twd": 11942,
+            "initial_margin_twd": 128640,
+            "settlement_twd": 268422,
+            "est_net_profit_twd": 31054,
+            "est_roi_pct": 11.6
           }
         ],
         "reasoning_steps": [
           {
             "step_num": "觀點 1",
-            "title": "怎麼看這產業？（半導體設備與材料 景氣位階 ＆ 同業估值對標）",
+            "title": "怎麼看這產業？（其他電子業（半導體設備與材料） 景氣位階 ＆ 同業估值對標）",
             "bullets": [
-              "【產業分類與景氣位階】隸屬於「半導體設備與材料」。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。",
-              "【官方採樣同業估值】對標同業：崇友(4506) PE 14.0x / PB 3.20x、亞力(1514) PE 23.1x / PB 3.48x、中興電(1513) PE 15.7x / PB 3.26x、東元(1504) PE 21.2x / PB 1.45x（同業平均本益比 18.2x、平均股價淨值比 2.76x）。"
+              "【產業分類與景氣位階】隸屬於「其他電子業（半導體設備與材料）」。隨 AI 伺服器輕量化機構件、車用電子與半導體載具對高機能工程塑膠需求回溫，高毛利客製化複合材料優於傳統泛用塑化。",
+              "【官方採樣同業估值】對標同業：南寶(4766) PE 12.1x / PB 2.37x、長興(1717) PE 29.4x / PB 1.97x、永裕(1323) PE 11.9x / PB 0.75x、東陽(1319) PE 10.5x / PB 1.43x（同業平均本益比 15.0x、平均股價淨值比 1.65x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「半導體設備與材料」。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。 【官方採樣同業估值】對標同業：崇友(4506) PE 14.0x / PB 3.20x、亞力(1514) PE 23.1x / PB 3.48x、中興電(1513) PE 15.7x / PB 3.26x、東元(1504) PE 21.2x / PB 1.45x（同業平均本益比 18.2x、平均股價淨值比 2.76x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「其他電子業（半導體設備與材料）」。隨 AI 伺服器輕量化機構件、車用電子與半導體載具對高機能工程塑膠需求回溫，高毛利客製化複合材料優於傳統泛用塑化。 【官方採樣同業估值】對標同業：南寶(4766) PE 12.1x / PB 2.37x、長興(1717) PE 29.4x / PB 1.97x、永裕(1323) PE 11.9x / PB 0.75x、東陽(1319) PE 10.5x / PB 1.43x（同業平均本益比 15.0x、平均股價淨值比 1.65x）。"
           },
           {
             "step_num": "觀點 2",
             "title": "怎麼看這個股？（耐特 核心業務、成長動能 ＆ 獲利護城河）",
             "bullets": [
-              "【主要業務定位】電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)。",
-              "【營收與獲利體質】營收維持穩健雙位數成長（單月年增 23.82%、累計年增 18.32%）；利潤率結構穩健（毛利率 28.06%）；競拍釋出總張數達 4,896 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 28.06%、營益率 8.89%、近期累計 EPS 3.22 元 (近4季累計)。",
-              "【近期營運催化劑】《興櫃股》耐特上市前現增 暫定每股59.8元；耐特11月掛牌！進軍半導體卡關2年，一場高爾夫如何敲開家登大門？。"
+              "【主要業務定位】依客戶之產品設計及功能需求，提供高性能複合材料解決方案。",
+              "【營收與獲利體質】營收維持穩健雙位數成長（單月年增 41.93%、累計年增 20.64%）；利潤率結構穩健（毛利率 28.06%）；競拍釋出總張數達 4,896 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 28.06%、營益率 8.89%、近期累計 EPS 3.22 元 (近4季累計)。",
+              "【近期營運催化劑】耐特11月營收月增24%；半導體材料出貨增　耐特11月營收年增42%至3.13億元。"
             ],
-            "detail": "【主要業務定位】電子電機產業用料37.08%、運動及醫療產業用料19.14%、半導體產業用料15.58%、汽機車產業用料15.12%、其他13.08% (2025年)。 【營收與獲利體質】營收維持穩健雙位數成長（單月年增 23.82%、累計年增 18.32%）；利潤率結構穩健（毛利率 28.06%）；競拍釋出總張數達 4,896 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 28.06%、營益率 8.89%、近期累計 EPS 3.22 元 (近4季累計)。 【近期營運催化劑】《興櫃股》耐特上市前現增 暫定每股59.8元；耐特11月掛牌！進軍半導體卡關2年，一場高爾夫如何敲開家登大門？。"
+            "detail": "【主要業務定位】依客戶之產品設計及功能需求，提供高性能複合材料解決方案。 【營收與獲利體質】營收維持穩健雙位數成長（單月年增 41.93%、累計年增 20.64%）；利潤率結構穩健（毛利率 28.06%）；競拍釋出總張數達 4,896 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 28.06%、營益率 8.89%、近期累計 EPS 3.22 元 (近4季累計)。 【近期營運催化劑】耐特11月營收月增24%；半導體材料出貨增　耐特11月營收年增42%至3.13億元。"
           },
           {
             "step_num": "觀點 3",
             "title": "為什麼這樣投？（定價安全邊際 ＆ 14 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
-              "【個股定價錨點與安全邊際】競拍底價 52.0 元 ｜ 暫定承銷價 61.4 元 ｜ 同業 PE 合理估值中位數 58.6 元 ｜ 對比興櫃/二級市場最新市價 74.5 元（較底價溢價 +43.3%），本檔最高出價防線（Hard Cap）設於 68.5 元（含費成本 71.58 元/股）。",
-              "【100 萬預算配置結論】最適投標總張數【14 張】（A單 68.38 元 ／ B單 66.26 元 ／ C單 63.12 元），加權含費總成本 69.02 元/股，預估潛在總淨利 NT$ +72,091 元（淨報酬率 +7.5%）。"
+              "【個股定價錨點與安全邊際】競拍底價 52.0 元 ｜ 暫定承銷價 61.4 元 ｜ 同業 PE 合理估值中位數 48.3 元 ｜ 對比興櫃/二級市場最新市價 75.2 元（較底價溢價 +44.6%），本檔最高出價防線（Hard Cap）設於 69.2 元（含費成本 72.31 元/股）。",
+              "【100 萬預算配置結論】最適投標總張數【14 張】（A單 69.38 元 ／ B單 67.26 元 ／ C單 64.12 元），加權含費總成本 70.07 元/股，預估潛在總淨利 NT$ +67,217 元（淨報酬率 +6.9%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 52.0 元 ｜ 暫定承銷價 61.4 元 ｜ 同業 PE 合理估值中位數 58.6 元 ｜ 對比興櫃/二級市場最新市價 74.5 元（較底價溢價 +43.3%），本檔最高出價防線（Hard Cap）設於 68.5 元（含費成本 71.58 元/股）。 【100 萬預算配置結論】最適投標總張數【14 張】（A單 68.38 元 ／ B單 66.26 元 ／ C單 63.12 元），加權含費總成本 69.02 元/股，預估潛在總淨利 NT$ +72,091 元（淨報酬率 +7.5%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 52.0 元 ｜ 暫定承銷價 61.4 元 ｜ 同業 PE 合理估值中位數 48.3 元 ｜ 對比興櫃/二級市場最新市價 75.2 元（較底價溢價 +44.6%），本檔最高出價防線（Hard Cap）設於 69.2 元（含費成本 72.31 元/股）。 【100 萬預算配置結論】最適投標總張數【14 張】（A單 69.38 元 ／ B單 67.26 元 ／ C單 64.12 元），加權含費總成本 70.07 元/股，預估潛在總淨利 NT$ +67,217 元（淨報酬率 +6.9%）。"
           }
         ]
       },
       "summary_overview": "【耐特 (8058)】為集中交易市場之「初上市」競拍案，由兆豐證券主辦。本次競拍數量共 4,896 張，最低投標底價為 52 元（每標單最低預估保證金加處理費約 NT$ 26,400 元）。投標期間為 2026/12/02 至 2026/12/04，預計於 2026/12/08 開標、2026/12/17 撥券掛牌。",
-      "summary_news_digest": "綜合 富聯網、數位時代、MoneyDJ 等共 5 則近期新聞焦點：(1) 《興櫃股》耐特上市前現增 暫定每股59.8元（富聯網）；(2) 耐特11月掛牌！進軍半導體卡關2年，一場高爾夫如何敲開家登大門？（數位時代）；(3) 高階產品新專案挹注，耐特Q3營收拚新高 - 新聞（MoneyDJ）；(4) 耐特將上市 拓展雙應用（UDN）。",
-      "summary_mode": "extractive",
-      "change_badge": "🔔 狀態變動：即將開始投標 ➔ 投標進行中"
+      "summary_news_digest": "綜合 經濟日報、ETtoday財經雲、CMoney 等共 5 則近期新聞焦點：(1) 耐特11月營收月增24%（經濟日報）；(2) 半導體材料出貨增　耐特11月營收年增42%至3.13億元（ETtoday財經雲）；(3) 耐特11月營收「創歷史新高」！半導體材料出貨旺- 股市爆料同學會（CMoney）；(4) 耐特高階材料布局見效！11月營收年飆近42% 擴大IC載盤與光罩盒供貨（知新聞）。",
+      "summary_mode": "extractive"
     },
     {
       "security_name": "華芸科技",
@@ -338,10 +337,10 @@
       "underwriter": "群益",
       "award_fee_rate": "5",
       "total_award_amount": "0",
-      "status_code": "upcoming",
-      "status_label": "即將開始投標",
-      "days_left": 1,
-      "countdown_text": "距離開始投標還有 1 天",
+      "status_code": "bidding",
+      "status_label": "投標進行中",
+      "days_left": 4,
+      "countdown_text": "距離截標還有 4 天",
       "estimated_min_bid_value": 40000,
       "estimated_min_margin": 20400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -351,11 +350,11 @@
       "company_profile": {
         "base_code": "7801",
         "base_name": "華芸科技",
-        "official_industry": "",
-        "industry": "電子與精密製造業",
-        "business_scope": "網路儲存裝置98.67%、零配件商品服務1.33% (2025年)",
+        "official_industry": "資訊服務業",
+        "industry": "資訊服務業",
+        "business_scope": "網路儲存裝置(NAS)的設計及相關軟、硬體研發及整合",
         "revenue_mix": "網路儲存裝置98.67%、零配件商品服務1.33% (2025年)",
-        "capital_text": "",
+        "capital_text": "1.83 億元",
         "chairman": "施崇棠",
         "founded_date": "100/10/13",
         "website": "https://www.asustor.com/",
@@ -378,16 +377,40 @@
         "latest_quarter_net_income": "-0 百萬元",
         "latest_quarter_eps": "-0.02 元",
         "recent_4q_eps": "3.80 元 (近4季累計)",
-        "summary_text": "【所屬產業】華芸科技（7801）隸屬於「電子與精密製造業」\n【主要業務】網路儲存裝置98.67%、零配件商品服務1.33% (2025年)\n【營收規模】最新 (115/10) 單月營收 3,089 萬元（年增 -42.22%） ｜ 累計營收 4.08 億元（年增 -15.82%） ｜ 最新季報 (115.3Q) 單季營收 1.20 億元、稅後淨利 -0 百萬元\n【利潤率指標 (115.3Q)】毛利率 33.58% ｜ 營益率 -0.43% ｜ 稅前淨利率 -0.06% ｜ ROE -0.13%\n【每股獲利與淨值】最新單季 EPS -0.02 元 ｜ 近四季累計 EPS 3.80 元 (近4季累計) ｜ 每股淨值 14.77 元",
+        "summary_text": "【所屬產業】華芸科技（7801）隸屬於「資訊服務業」\n【主要業務】網路儲存裝置(NAS)的設計及相關軟、硬體研發及整合\n【營收規模】最新 (115/10) 單月營收 3,089 萬元（年增 -42.22%） ｜ 累計營收 4.08 億元（年增 -15.82%） ｜ 最新季報 (115.3Q) 單季營收 1.20 億元、稅後淨利 -0 百萬元\n【利潤率指標 (115.3Q)】毛利率 33.58% ｜ 營益率 -0.43% ｜ 稅前淨利率 -0.06% ｜ ROE -0.13%\n【每股獲利與淨值】最新單季 EPS -0.02 元 ｜ 近四季累計 EPS 3.80 元 (近4季累計) ｜ 每股淨值 14.77 元",
         "summary_lines": [
-          "【所屬產業】華芸科技（7801）隸屬於「電子與精密製造業」",
-          "【主要業務】網路儲存裝置98.67%、零配件商品服務1.33% (2025年)",
+          "【所屬產業】華芸科技（7801）隸屬於「資訊服務業」",
+          "【主要業務】網路儲存裝置(NAS)的設計及相關軟、硬體研發及整合",
           "【營收規模】最新 (115/10) 單月營收 3,089 萬元（年增 -42.22%） ｜ 累計營收 4.08 億元（年增 -15.82%） ｜ 最新季報 (115.3Q) 單季營收 1.20 億元、稅後淨利 -0 百萬元",
           "【利潤率指標 (115.3Q)】毛利率 33.58% ｜ 營益率 -0.43% ｜ 稅前淨利率 -0.06% ｜ ROE -0.13%",
           "【每股獲利與淨值】最新單季 EPS -0.02 元 ｜ 近四季累計 EPS 3.80 元 (近4季累計) ｜ 每股淨值 14.77 元"
         ]
       },
       "news": [
+        {
+          "title": "華芸科技12月18日轉上櫃 競拍底價每股40元、12月3日開跑",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmRXJjZ2xvdkZjaXpiNEJUYnZsUUR5MmtTbmp0WEp3bHI2akFtRzQydFNJVUhUdXA5dXd0MUlSZjFNQnUwSzhxRjhobFR3T2N6NXRjLUNKZlY0Y2k1X3dLeWNVdjRqWW1DVXhKRnFpaFU3SlByVV84UEpn?oc=5",
+          "source": "BigGo 財經",
+          "published_at": "2026/12/02 19:26",
+          "sort_time": "2026-12-02T19:26:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92U25XaUdTU2Z3SVJhVjRQQ0J0YjZMc2VjNEUzTVFzUGg5Zjc2bTdjMVJoY3hlZ3hrNi1YLWVyUk5wcHdYVl9TRGJKWUVLVFpTaUpsTHd2cXZRbjjSAWBBVV95cUxPTnlVME5Ra3pfSUxqZ1V0bk5oUFNBa0tpQ3hkWnhyRV9iUDVuN0dXbnB5U04xVEotVktvQmVLblVuNVFxYXBSUjhCRHdkZU9LQWNZYlJmWWdGdVpKRHFOcnY?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026/12/02 18:58",
+          "sort_time": "2026-12-02T18:58:55+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "華碩和威剛都是大股東 華芸科技12/18上櫃 明起競拍 底價40元",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02VXBxZEN5LW1DMHZPWmd1MldUZHhpNUp2d1Q3T2EzTFJFZkJzcEpONUQ4Z0RRYXNJUHhCREpKSVNITWVLY1lKVlBlWTNkcVE?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026/12/02 10:45",
+          "sort_time": "2026-12-02T10:45:27+08:00",
+          "snippet": ""
+        },
         {
           "title": "華芸科技初上櫃前現增250萬股案，每股暫定45.20元、公開申購期間12/8~10(更正)",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTBJYTNsdWk1WC1LSTFaRENUaUJTOExtR01zenZpOS1XNk0zRjlsMXdQUjVmamM4Zzh2aU5zVUFqeHg1RDBlVFkzakxybXNZdnF2SHdoa0lwZ0ptR3VlU1ZDcVU3UWdLcFdqVDdKa1ZxZ0lzdjF0N0lyeFBOWWdnQmdfU1dJblRxR3lkdmJiTnFhZw?oc=5",
@@ -403,49 +426,25 @@
           "published_at": "2026/11/19 16:00",
           "sort_time": "2026-11-19T16:00:00+08:00",
           "snippet": ""
-        },
-        {
-          "title": "7801 華芸科技- 華芸上櫃的時間點- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91M3BLRmVDTklMWklpdjNPWEVfcF9MRk03TjJHVmd1SjFZMm9lcWRxZ0xPQlhFX0RLU3BfTzBtWDB6RHNvNTl1R0FfZTZ6bXdlTVhKSVYyLUU?oc=5",
-          "source": "CMoney",
-          "published_at": "2026/09/17 15:00",
-          "sort_time": "2026-09-17T15:00:00+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "《興櫃股》華芸科技8月營收為0.29億元，年減23.00%",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRno5Z2c4OUZZeldzSWJFMVhNUXZvRmE5ZHl6MExXWGxIUnZUbTVVM3JJSExjYUM5aDdIbHZqZWpQWlF0ZWlmekxzRmpXZEVDOVRqWnpkRllrOXEzWTBoMmRDU2xOazlweGZacVUwUEdnR2swaHZpQU9NR3FrSVUxamw5Tl9WWHNK?oc=5",
-          "source": "富聯網",
-          "published_at": "2026/09/08 15:00",
-          "sort_time": "2026-09-08T15:00:00+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "華芸科技4.2億買IBC總部台北科辦掀AI生態系卡位戰- 商情",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KOVpScHhoYmFVYy1TdkNyaGI2MVAtb3d6OFQ2NVIySGF4UDFlNzRIVUpNSlp0WEh4S1NMcGR3VFJOSmUzT2Q4QWtEc1YxSm1udkowd2pDYTU0bngtUkZn?oc=5",
-          "source": "工商時報",
-          "published_at": "2026/06/10 15:00",
-          "sort_time": "2026-06-10T15:00:00+08:00",
-          "snippet": ""
         }
       ],
       "valuation": {
         "min_price": 40.0,
-        "market_price": 53.8,
+        "market_price": 53.0,
         "market_price_source": "Yahoo股市 (7801.TWO)",
-        "spread_to_min_pct": 34.5,
+        "spread_to_min_pct": 32.5,
         "estimated_underwriting_price": 47.2,
         "underwriting_price_is_exact": false,
         "annualized_eps_label": "3.80 元（近四季累計實際 EPS）",
-        "pe_range_label": "11.3x ~ 35.0x",
-        "pe_fair_low": 42.9,
-        "pe_fair_mid": 95.8,
-        "pe_fair_high": 133.0,
-        "consensus_low": 53.8,
-        "consensus_mid": 74.8,
-        "consensus_high": 95.8,
-        "suggested_bid_low": 45.7,
-        "suggested_bid_high": 49.5,
+        "pe_range_label": "11.2x ~ 33.8x",
+        "pe_fair_low": 42.6,
+        "pe_fair_mid": 92.0,
+        "pe_fair_high": 128.4,
+        "consensus_low": 53.0,
+        "consensus_mid": 72.5,
+        "consensus_high": 92.0,
+        "suggested_bid_low": 45.0,
+        "suggested_bid_high": 48.8,
         "factset": {
           "has_factset": false,
           "target_mean": 0.0,
@@ -468,6 +467,18 @@
           "sinotrade_ipo_url": "https://www.sinotrade.com.tw/richclub/IPO",
           "articles": [
             {
+              "title": "群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxN0RBdnc4QUE2QkJOUnRyazhJeVlnZFRYdmFrSTkwa2o2Q1NKUGc4Z1UwU3hubGFWV0hpT2V3aDJiOVNIWlJ1NC10NjhJcTlaejBBREFZcnZXQmRHTnRwTDhfSUpjRFo4cTh0NVlJVTE2cEVvcmc?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Tue, 01 Dec 2026"
+            },
+            {
+              "title": "華碩和威剛都是大股東 華芸科技12/18上櫃 明起競拍 底價40元｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EbTh2S3NNakkyWHRVbDNXSHV3WFJxOHZIdGxiWVhUeFpiOEY5UUFGWG1xNUI3TEY0eWhXNlBmTVdIOENQSzR4U0VSODhNYi1pSDFtS3JrRTJwdmcxR3I0UXRPeGdYZVpmcnM1ckMyV1BZUjRodkE?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Tue, 01 Dec 2026"
+            },
+            {
               "title": "華芸科技業績發表會圓滿落幕 施崇棠、陳立白雙巨頭親臨力挺｜新聞快訊｜豐雲學堂 - 永豐金證券",
               "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uYnlVR1FtTFZtVlowTzZSQ1NPV185MVZ4RmtTYmxqR01hX2p4WHdJZDMzMXRDVDZOTXJIV25PR0ZCaU5Rcm1XM0pRWGlNd1Z5Z1F1b0xGbm9icnExZ1prYmFybXNtakp5OVQ3ZFVGanlzaUc0UUE?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
@@ -483,123 +494,123 @@
           "extracted_targets": []
         },
         "sector_macro": {
-          "sector_name": "電子與精密製造業",
-          "data_date": "1151130",
-          "pe_low": 11.3,
-          "pe_mid": 25.2,
-          "pe_high": 35.0,
-          "avg_pe": 25.2,
-          "avg_pb": 8.9,
-          "avg_yield": 3.72,
+          "sector_name": "資訊服務業",
+          "data_date": "1151202",
+          "pe_low": 11.2,
+          "pe_mid": 24.2,
+          "pe_high": 33.8,
+          "avg_pe": 24.2,
+          "avg_pb": 8.47,
+          "avg_yield": 3.97,
           "sampled_peers": [
-            "台達電(2308) PE 35.0x / PB 9.51x",
-            "廣達(2382) PE 11.3x / PB 3.31x",
-            "研華(2395) PE 31.2x / PB 8.56x",
-            "奇鋐(3017) PE 33.4x / PB 17.71x",
-            "緯穎(6669) PE 15.3x / PB 5.39x"
+            "台達電(2308) PE 33.8x / PB 9.18x",
+            "廣達(2382) PE 11.2x / PB 3.26x",
+            "研華(2395) PE 31.0x / PB 8.49x",
+            "奇鋐(3017) PE 31.3x / PB 16.60x",
+            "緯穎(6669) PE 13.7x / PB 4.83x"
           ],
           "cycle_note": "台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。"
         },
         "methodology_lines": [
           "【MOPS 承銷報告定價依據】主辦承銷商（群益）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 40.0 元，推估暫定公開申購承銷價約 47.2 元。",
-          "【二級市場/興櫃即時比價】目前市場參考價為 53.8 元（較競拍底價 40.0 元溢價 +34.5%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 45.7 ～ 49.5 元）。",
-          "【同業本益比估值模型】以滾動年化 EPS 3.80 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（11.3x～35.0x，中位 25.2x）推算，基本面合理價值區間約 42.9 ～ 133.0 元（中位數 95.8 元）。",
-          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均 PE 25.2x、平均 PB 8.90x、平均殖利率 3.72%）。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
-          "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 2 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
+          "【二級市場/興櫃即時比價】目前市場參考價為 53.0 元（較競拍底價 40.0 元溢價 +32.5%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 45.0 ～ 48.8 元）。",
+          "【同業本益比估值模型】以滾動年化 EPS 3.80 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（11.2x～33.8x，中位 24.2x）推算，基本面合理價值區間約 42.6 ～ 128.4 元（中位數 92.0 元）。",
+          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台達電(2308) PE 33.8x / PB 9.18x、廣達(2382) PE 11.2x / PB 3.26x、研華(2395) PE 31.0x / PB 8.49x、奇鋐(3017) PE 31.3x / PB 16.60x（同業平均 PE 24.2x、平均 PB 8.47x、平均殖利率 3.97%）。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
+          "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 4 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
       "ai_strategy": {
         "budget_twd": 1000000,
         "heat_level": "⚡ 中高熱度攻守兼備型",
         "heat_score": 72,
-        "target_ref_price": 53.8,
-        "target_ref_label": "興櫃/二級市場最新市價 53.8 元",
-        "hard_cap_price": 49.5,
-        "hard_cap_with_fee": 51.73,
+        "target_ref_price": 53.0,
+        "target_ref_label": "興櫃/二級市場最新市價 53.0 元",
+        "hard_cap_price": 48.8,
+        "hard_cap_with_fee": 51.0,
         "total_lots": 20,
-        "weighted_avg_bid": 48.25,
-        "weighted_all_in_cost": 50.49,
-        "total_initial_margin_twd": 483740,
-        "total_settlement_twd": 1009709,
-        "total_est_profit_twd": 61557,
-        "total_roi_pct": 6.1,
+        "weighted_avg_bid": 47.25,
+        "weighted_all_in_cost": 49.44,
+        "total_initial_margin_twd": 473740,
+        "total_settlement_twd": 988809,
+        "total_est_profit_twd": 66527,
+        "total_roi_pct": 6.7,
         "tranches": [
           {
             "tranche_name": "A 單【必中核心單】",
             "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
-            "bid_price": 50.38,
-            "all_in_cost_per_share": 52.71,
+            "bid_price": 49.38,
+            "all_in_cost_per_share": 51.67,
             "lots": 6,
-            "bid_principal_twd": 302280,
-            "win_fee_twd": 14003,
-            "initial_margin_twd": 151540,
-            "settlement_twd": 316283,
-            "est_net_profit_twd": 5097,
-            "est_roi_pct": 1.6
+            "bid_principal_twd": 296280,
+            "win_fee_twd": 13733,
+            "initial_margin_twd": 148540,
+            "settlement_twd": 310013,
+            "est_net_profit_twd": 6588,
+            "est_roi_pct": 2.1
           },
           {
             "tranche_name": "B 單【主戰中樞單】",
             "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
-            "bid_price": 48.26,
-            "all_in_cost_per_share": 50.48,
+            "bid_price": 47.26,
+            "all_in_cost_per_share": 49.44,
             "lots": 8,
-            "bid_principal_twd": 386080,
-            "win_fee_twd": 17774,
-            "initial_margin_twd": 193440,
-            "settlement_twd": 403854,
-            "est_net_profit_twd": 24652,
-            "est_roi_pct": 6.1
+            "bid_principal_twd": 378080,
+            "win_fee_twd": 17414,
+            "initial_margin_twd": 189440,
+            "settlement_twd": 395494,
+            "est_net_profit_twd": 26640,
+            "est_roi_pct": 6.7
           },
           {
             "tranche_name": "C 單【低接狙擊單】",
             "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
-            "bid_price": 46.12,
-            "all_in_cost_per_share": 48.26,
+            "bid_price": 45.12,
+            "all_in_cost_per_share": 47.22,
             "lots": 6,
-            "bid_principal_twd": 276720,
-            "win_fee_twd": 12852,
-            "initial_margin_twd": 138760,
-            "settlement_twd": 289572,
-            "est_net_profit_twd": 31808,
-            "est_roi_pct": 11.0
+            "bid_principal_twd": 270720,
+            "win_fee_twd": 12582,
+            "initial_margin_twd": 135760,
+            "settlement_twd": 283302,
+            "est_net_profit_twd": 33299,
+            "est_roi_pct": 11.8
           }
         ],
         "reasoning_steps": [
           {
             "step_num": "觀點 1",
-            "title": "怎麼看這產業？（電子與精密製造業 景氣位階 ＆ 同業估值對標）",
+            "title": "怎麼看這產業？（資訊服務業 景氣位階 ＆ 同業估值對標）",
             "bullets": [
-              "【產業分類與景氣位階】隸屬於「電子與精密製造業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
-              "【官方採樣同業估值】對標同業：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均本益比 25.2x、平均股價淨值比 8.90x）。"
+              "【產業分類與景氣位階】隸屬於「資訊服務業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
+              "【官方採樣同業估值】對標同業：台達電(2308) PE 33.8x / PB 9.18x、廣達(2382) PE 11.2x / PB 3.26x、研華(2395) PE 31.0x / PB 8.49x、奇鋐(3017) PE 31.3x / PB 16.60x（同業平均本益比 24.2x、平均股價淨值比 8.47x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「電子與精密製造業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。 【官方採樣同業估值】對標同業：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均本益比 25.2x、平均股價淨值比 8.90x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「資訊服務業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。 【官方採樣同業估值】對標同業：台達電(2308) PE 33.8x / PB 9.18x、廣達(2382) PE 11.2x / PB 3.26x、研華(2395) PE 31.0x / PB 8.49x、奇鋐(3017) PE 31.3x / PB 16.60x（同業平均本益比 24.2x、平均股價淨值比 8.47x）。"
           },
           {
             "step_num": "觀點 2",
             "title": "怎麼看這個股？（華芸科技 核心業務、成長動能 ＆ 獲利護城河）",
             "bullets": [
-              "【主要業務定位】網路儲存裝置98.67%、零配件商品服務1.33% (2025年)。",
+              "【主要業務定位】網路儲存裝置(NAS)的設計及相關軟、硬體研發及整合。",
               "【營收與獲利體質】近期營收動能較溫和（單月年增 -42.22%），出價宜嚴守安全邊際；高毛利護城河（毛利率 33.58%、營益率 -0.43%）；競拍釋出籌碼僅 1,700 張（供給偏少，法人與大戶搶標易推升得標均價）。最新毛利率 33.58%、營益率 -0.43%、近期累計 EPS 3.80 元 (近4季累計)。",
-              "【近期營運催化劑】華芸科技初上櫃前現增250萬股案，每股暫定45.20元、公開申購期間12/8~10(更正)；華芸科技業績發表會圓滿落幕 施崇棠、陳立白雙巨頭親臨力挺。"
+              "【近期營運催化劑】華芸科技12月18日轉上櫃 競拍底價每股40元、12月3日開跑；群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購。"
             ],
-            "detail": "【主要業務定位】網路儲存裝置98.67%、零配件商品服務1.33% (2025年)。 【營收與獲利體質】近期營收動能較溫和（單月年增 -42.22%），出價宜嚴守安全邊際；高毛利護城河（毛利率 33.58%、營益率 -0.43%）；競拍釋出籌碼僅 1,700 張（供給偏少，法人與大戶搶標易推升得標均價）。最新毛利率 33.58%、營益率 -0.43%、近期累計 EPS 3.80 元 (近4季累計)。 【近期營運催化劑】華芸科技初上櫃前現增250萬股案，每股暫定45.20元、公開申購期間12/8~10(更正)；華芸科技業績發表會圓滿落幕 施崇棠、陳立白雙巨頭親臨力挺。"
+            "detail": "【主要業務定位】網路儲存裝置(NAS)的設計及相關軟、硬體研發及整合。 【營收與獲利體質】近期營收動能較溫和（單月年增 -42.22%），出價宜嚴守安全邊際；高毛利護城河（毛利率 33.58%、營益率 -0.43%）；競拍釋出籌碼僅 1,700 張（供給偏少，法人與大戶搶標易推升得標均價）。最新毛利率 33.58%、營益率 -0.43%、近期累計 EPS 3.80 元 (近4季累計)。 【近期營運催化劑】華芸科技12月18日轉上櫃 競拍底價每股40元、12月3日開跑；群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購。"
           },
           {
             "step_num": "觀點 3",
             "title": "為什麼這樣投？（定價安全邊際 ＆ 20 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
-              "【個股定價錨點與安全邊際】競拍底價 40.0 元 ｜ 暫定承銷價 47.2 元 ｜ 同業 PE 合理估值中位數 95.8 元 ｜ 對比興櫃/二級市場最新市價 53.8 元（較底價溢價 +34.5%），本檔最高出價防線（Hard Cap）設於 49.5 元（含費成本 51.73 元/股）。",
-              "【100 萬預算配置結論】最適投標總張數【20 張】（A單 50.38 元 ／ B單 48.26 元 ／ C單 46.12 元），加權含費總成本 50.49 元/股，預估潛在總淨利 NT$ +61,557 元（淨報酬率 +6.1%）。"
+              "【個股定價錨點與安全邊際】競拍底價 40.0 元 ｜ 暫定承銷價 47.2 元 ｜ 同業 PE 合理估值中位數 92.0 元 ｜ 對比興櫃/二級市場最新市價 53.0 元（較底價溢價 +32.5%），本檔最高出價防線（Hard Cap）設於 48.8 元（含費成本 51.0 元/股）。",
+              "【100 萬預算配置結論】最適投標總張數【20 張】（A單 49.38 元 ／ B單 47.26 元 ／ C單 45.12 元），加權含費總成本 49.44 元/股，預估潛在總淨利 NT$ +66,527 元（淨報酬率 +6.7%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 40.0 元 ｜ 暫定承銷價 47.2 元 ｜ 同業 PE 合理估值中位數 95.8 元 ｜ 對比興櫃/二級市場最新市價 53.8 元（較底價溢價 +34.5%），本檔最高出價防線（Hard Cap）設於 49.5 元（含費成本 51.73 元/股）。 【100 萬預算配置結論】最適投標總張數【20 張】（A單 50.38 元 ／ B單 48.26 元 ／ C單 46.12 元），加權含費總成本 50.49 元/股，預估潛在總淨利 NT$ +61,557 元（淨報酬率 +6.1%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 40.0 元 ｜ 暫定承銷價 47.2 元 ｜ 同業 PE 合理估值中位數 92.0 元 ｜ 對比興櫃/二級市場最新市價 53.0 元（較底價溢價 +32.5%），本檔最高出價防線（Hard Cap）設於 48.8 元（含費成本 51.0 元/股）。 【100 萬預算配置結論】最適投標總張數【20 張】（A單 49.38 元 ／ B單 47.26 元 ／ C單 45.12 元），加權含費總成本 49.44 元/股，預估潛在總淨利 NT$ +66,527 元（淨報酬率 +6.7%）。"
           }
         ]
       },
       "summary_overview": "【華芸科技 (7801)】為櫃檯買賣之「初上櫃」競拍案，由群益證券主辦。本次競拍數量共 1,700 張，最低投標底價為 40 元（每標單最低預估保證金加處理費約 NT$ 20,400 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 台視全球資訊網、經濟日報、CMoney 等共 5 則近期新聞焦點：(1) 華芸科技初上櫃前現增250萬股案，每股暫定45.20元、公開申購期間12/8~10(更正)（台視全球資訊網）；(2) 華芸科技業績發表會圓滿落幕 施崇棠、陳立白雙巨頭親臨力挺（經濟日報）；(3) 7801 華芸科技- 華芸上櫃的時間點- 股市爆料同學會（CMoney）；(4) 《興櫃股》華芸科技8月營收為0.29億元，年減23.00%（富聯網）。",
+      "summary_news_digest": "綜合 BigGo 財經、經濟日報、鉅亨網 等共 5 則近期新聞焦點：(1) 華芸科技12月18日轉上櫃 競拍底價每股40元、12月3日開跑（BigGo 財經）；(2) 群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購（經濟日報）；(3) 華碩和威剛都是大股東 華芸科技12/18上櫃 明起競拍 底價40元（鉅亨網）；(4) 華芸科技初上櫃前現增250萬股案，每股暫定45.20元、公開申購期間12/8~10(更正)（台視全球資訊網）。",
       "summary_mode": "extractive",
-      "change_badge": "🆕 新增競拍標的"
+      "change_badge": "🔔 狀態變動：即將開始投標 ➔ 投標進行中"
     },
     {
       "security_name": "大大寬頻",
@@ -623,10 +634,10 @@
       "underwriter": "國泰",
       "award_fee_rate": "5",
       "total_award_amount": "0",
-      "status_code": "upcoming",
-      "status_label": "即將開始投標",
-      "days_left": 1,
-      "countdown_text": "距離開始投標還有 1 天",
+      "status_code": "bidding",
+      "status_label": "投標進行中",
+      "days_left": 4,
+      "countdown_text": "距離截標還有 4 天",
       "estimated_min_bid_value": 48600,
       "estimated_min_margin": 24700,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -636,11 +647,11 @@
       "company_profile": {
         "base_code": "7901",
         "base_name": "大大寬頻",
-        "official_industry": "",
-        "industry": "電子與精密製造業",
-        "business_scope": "寬頻服務97.73%、其他2.27% (2025年)",
+        "official_industry": "通信網路業",
+        "industry": "通信網路業",
+        "business_scope": "寬頻服務",
         "revenue_mix": "寬頻服務97.73%、其他2.27% (2025年)",
-        "capital_text": "",
+        "capital_text": "6.00 億元",
         "chairman": "張銘志",
         "founded_date": "91/05/15",
         "website": "https://www.dadabroadband.com/",
@@ -663,16 +674,40 @@
         "latest_quarter_net_income": "69 百萬元",
         "latest_quarter_eps": "1.15 元",
         "recent_4q_eps": "7.02 元 (近4季累計)",
-        "summary_text": "【所屬產業】大大寬頻（7901）隸屬於「電子與精密製造業」\n【主要業務】寬頻服務97.73%、其他2.27% (2025年)\n【營收規模】最新 (115/10) 單月營收 8,005 萬元（年增 4.72%） ｜ 累計營收 7.82 億元（年增 3.39%） ｜ 最新季報 (115.3Q) 單季營收 2.36 億元、稅後淨利 69 百萬元\n【利潤率指標 (115.3Q)】毛利率 56.02% ｜ 營益率 33.63% ｜ 稅前淨利率 36.49% ｜ ROE 2.54%\n【每股獲利與淨值】最新單季 EPS 1.15 元 ｜ 近四季累計 EPS 7.02 元 (近4季累計) ｜ 每股淨值 45.84 元",
+        "summary_text": "【所屬產業】大大寬頻（7901）隸屬於「通信網路業」\n【主要業務】寬頻服務\n【營收規模】最新 (115/10) 單月營收 8,005 萬元（年增 4.72%） ｜ 累計營收 7.82 億元（年增 3.39%） ｜ 最新季報 (115.3Q) 單季營收 2.36 億元、稅後淨利 69 百萬元\n【利潤率指標 (115.3Q)】毛利率 56.02% ｜ 營益率 33.63% ｜ 稅前淨利率 36.49% ｜ ROE 2.54%\n【每股獲利與淨值】最新單季 EPS 1.15 元 ｜ 近四季累計 EPS 7.02 元 (近4季累計) ｜ 每股淨值 45.84 元",
         "summary_lines": [
-          "【所屬產業】大大寬頻（7901）隸屬於「電子與精密製造業」",
-          "【主要業務】寬頻服務97.73%、其他2.27% (2025年)",
+          "【所屬產業】大大寬頻（7901）隸屬於「通信網路業」",
+          "【主要業務】寬頻服務",
           "【營收規模】最新 (115/10) 單月營收 8,005 萬元（年增 4.72%） ｜ 累計營收 7.82 億元（年增 3.39%） ｜ 最新季報 (115.3Q) 單季營收 2.36 億元、稅後淨利 69 百萬元",
           "【利潤率指標 (115.3Q)】毛利率 56.02% ｜ 營益率 33.63% ｜ 稅前淨利率 36.49% ｜ ROE 2.54%",
           "【每股獲利與淨值】最新單季 EPS 1.15 元 ｜ 近四季累計 EPS 7.02 元 (近4季累計) ｜ 每股淨值 45.84 元"
         ]
       },
       "news": [
+        {
+          "title": "大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fSmRxQ2ktbUkyOGdYZ3dWMUxBRjQ5V29pSkNRd2s1SGpyb1hEV0FVVnNMU1NJSWl4djN5RnZSS1YyYms1cGljSzdrMkdIUm9VTlBWTU9NOE8?oc=5",
+          "source": "CMoney",
+          "published_at": "2026/12/02 15:37",
+          "sort_time": "2026-12-02T15:37:31+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NSm96RkppWTB1WXV5QUQ3c1R6aHVKczUtTURJeXRhRFVZaklvQ1JCZXpsVTc2S1RNUlJnMWRCN2lkdmtXdlVyVExhTUlqWFE?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026/12/02 14:42",
+          "sort_time": "2026-12-02T14:42:30+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "大大寬頻競拍登場 底價48.6元",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LRTAtSlBKVzJQMlM4a1ZVc0JncjVhNG40UUs4WUV5SFhfb3hXRWM5Z0RuaERVc2MzbW5TcE83OExWbVhqOHpsRGpVM1NWV1NYVlBPdGVLcjdlRWfSAWBBVV95cUxQQkxEVFZCQ1FRbllBWWswc3BrOVRtWU9HcHJpWjgxbkl6QWFON3Q0MWpEMEcweGpKZ2EzbUljSXZqQm9obHh4aVhTb0lvbW9DU3puaGJ4YkozYXo2aFZObDI?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026/12/02 11:28",
+          "sort_time": "2026-12-02T11:28:31+08:00",
+          "snippet": ""
+        },
         {
           "title": "大大寬頻初次上市前現增600萬股、每股承銷價格暫定60.75元，公開申購期間12/8~10",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb0pUVkl3TjJWeXNRVkJicjBlX2JOaThkX3Y0RXVsd05fblQwNjFYeGEtRmlfRVBPMFdKcTFaZEFfU0VrTFpSRFdaX3lza0RHVDNQR3cteHlVUjVvYXJvY1Z4ZkZWX3czS0xlZUFuMDlMaE9ueEp5OWtsU2ZVQVQ5WUd2ZHVuY1puVFJoazBPa09kUQ?oc=5",
@@ -682,55 +717,31 @@
           "snippet": ""
         },
         {
-          "title": "中華電信董座親自站台 首家民營固網寬頻大大寬頻12月中旬上市",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00MjV2N3haUkFnQVQ3R3dLcTZpYmNvSEw2Z1RWMXdkbDROQnBWVndWQ2NKT1U5eDNacElHekxYRmp5d01xV1VFWno4MGRCTG5va2VOLUE5UXNmV0V2LXhN0gFkQVVfeXFMT1ZMTmJmX3h1b05JMTZIVHJWV2lFdDZjWGlOV3JRdkFxbkQtQlhSUDAzQ0dmTURoYXNfRVNTVG1QaktzWGhRMGpqbW96UDh3MlN6V3BwbE1KT2l6SWZkaUoyeEdmNA?oc=5",
-          "source": "自由財經",
-          "published_at": "2026/11/17 16:00",
-          "sort_time": "2026-11-17T16:00:00+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "大大寬頻12月中旬掛牌上市 中華電信持股8%董事長簡志誠親自站台",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rVmYxVmxYRmVkajVxRzVTcTlUSXhpN2NUaXZUeGlTZ0o4aExHRGxkVllKUnhidjViY0puZVJVYWt6clVfcDVOelhXT2o5bFE?oc=5",
-          "source": "鉅亨網",
-          "published_at": "2026/11/17 16:00",
-          "sort_time": "2026-11-17T16:00:00+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "有線電視解緊箍3／大大寬頻結盟中華電跨界突圍 上市在即再引注目",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UZ1NOclRnU05TSjV3cUFQdTJGeTNWNHNiaUdVamdqZFlsV2dOdjdVY0p4eG1kVm52dUJRaFJINWcxZDVoOFVXbGtwTWNKb1lRMS1zazM5eW9Lbms?oc=5",
-          "source": "鏡週刊Mirror Media",
-          "published_at": "2026/10/18 15:00",
-          "sort_time": "2026-10-18T15:00:00+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "大大寬頻正式開賣「雙向對稱光纖」 家用享 5G 雙向對稱 企業直攻 10G",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xZVkwQzlMc0RRV0VXSnI3Z3N3aU1lMzhQdVdOaVVhU19leXRhYXZrMWpnd3FXTzdjWWhZQTBuYlhTLWNpV1JCeG9WQ0tSODY4U1pZYUpQQkMwQdIBX0FVX3lxTE5YR1A0TG9RSDZOVHltb3RXeXdISVJvMkZ0VzJPNDRNTG9scjdfbGdmdlZKdU1BaWVqYnB0Ukc0SlAyRmo3NkU2Zkh3VWlIRTBwa1VHQVJiV083a1Vvb0NF?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026/10/13 15:00",
-          "sort_time": "2026-10-13T15:00:00+08:00",
+          "title": "大大寬頻首家民營固網上市- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JVDdnQ0pSaldyTmlxb0JVdFJjUE9KTkJoeEJtci1YbmlyRGpXaVc3UG96RnNRcGc3aGpEWU5SMHg1TWlXTmg4MTRqTmFIZldUcHgydHVKWk11MlEzb3N3?oc=5",
+          "source": "工商時報",
+          "published_at": "2026/11/18 16:00",
+          "sort_time": "2026-11-18T16:00:00+08:00",
           "snippet": ""
         }
       ],
       "valuation": {
         "min_price": 48.6,
-        "market_price": 69.5,
+        "market_price": 77.0,
         "market_price_source": "Yahoo股市 (7901.TWO)",
-        "spread_to_min_pct": 43.0,
+        "spread_to_min_pct": 58.4,
         "estimated_underwriting_price": 57.3,
         "underwriting_price_is_exact": false,
         "annualized_eps_label": "7.02 元（近四季累計實際 EPS）",
-        "pe_range_label": "11.3x ~ 35.0x",
-        "pe_fair_low": 79.3,
-        "pe_fair_mid": 176.9,
-        "pe_fair_high": 245.7,
-        "consensus_low": 69.5,
-        "consensus_mid": 123.2,
-        "consensus_high": 176.9,
-        "suggested_bid_low": 59.1,
-        "suggested_bid_high": 63.9,
+        "pe_range_label": "11.2x ~ 33.8x",
+        "pe_fair_low": 78.6,
+        "pe_fair_mid": 169.9,
+        "pe_fair_high": 237.3,
+        "consensus_low": 77.0,
+        "consensus_mid": 123.5,
+        "consensus_high": 169.9,
+        "suggested_bid_low": 65.5,
+        "suggested_bid_high": 70.8,
         "factset": {
           "has_factset": false,
           "target_mean": 0.0,
@@ -786,28 +797,28 @@
           "extracted_targets": []
         },
         "sector_macro": {
-          "sector_name": "電子與精密製造業",
-          "data_date": "1151130",
-          "pe_low": 11.3,
-          "pe_mid": 25.2,
-          "pe_high": 35.0,
-          "avg_pe": 25.2,
-          "avg_pb": 8.9,
-          "avg_yield": 3.72,
+          "sector_name": "通信網路業",
+          "data_date": "1151202",
+          "pe_low": 11.2,
+          "pe_mid": 24.2,
+          "pe_high": 33.8,
+          "avg_pe": 24.2,
+          "avg_pb": 8.47,
+          "avg_yield": 3.97,
           "sampled_peers": [
-            "台達電(2308) PE 35.0x / PB 9.51x",
-            "廣達(2382) PE 11.3x / PB 3.31x",
-            "研華(2395) PE 31.2x / PB 8.56x",
-            "奇鋐(3017) PE 33.4x / PB 17.71x",
-            "緯穎(6669) PE 15.3x / PB 5.39x"
+            "台達電(2308) PE 33.8x / PB 9.18x",
+            "廣達(2382) PE 11.2x / PB 3.26x",
+            "研華(2395) PE 31.0x / PB 8.49x",
+            "奇鋐(3017) PE 31.3x / PB 16.60x",
+            "緯穎(6669) PE 13.7x / PB 4.83x"
           ],
           "cycle_note": "台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。"
         },
         "methodology_lines": [
           "【MOPS 承銷報告定價依據】主辦承銷商（國泰）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 48.6 元，推估暫定公開申購承銷價約 57.3 元。",
-          "【二級市場/興櫃即時比價】目前市場參考價為 69.5 元（較競拍底價 48.6 元溢價 +43.0%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 59.1 ～ 63.9 元）。",
-          "【同業本益比估值模型】以滾動年化 EPS 7.02 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（11.3x～35.0x，中位 25.2x）推算，基本面合理價值區間約 79.3 ～ 245.7 元（中位數 176.9 元）。",
-          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均 PE 25.2x、平均 PB 8.90x、平均殖利率 3.72%）。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
+          "【二級市場/興櫃即時比價】目前市場參考價為 77.0 元（較競拍底價 48.6 元溢價 +58.4%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 65.5 ～ 70.8 元）。",
+          "【同業本益比估值模型】以滾動年化 EPS 7.02 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（11.2x～33.8x，中位 24.2x）推算，基本面合理價值區間約 78.6 ～ 237.3 元（中位數 169.9 元）。",
+          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台達電(2308) PE 33.8x / PB 9.18x、廣達(2382) PE 11.2x / PB 3.26x、研華(2395) PE 31.0x / PB 8.49x、奇鋐(3017) PE 31.3x / PB 16.60x（同業平均 PE 24.2x、平均 PB 8.47x、平均殖利率 3.97%）。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
@@ -815,94 +826,94 @@
         "budget_twd": 1000000,
         "heat_level": "🛡️ 溫和價值防禦型",
         "heat_score": 57,
-        "target_ref_price": 69.5,
-        "target_ref_label": "興櫃/二級市場最新市價 69.5 元",
-        "hard_cap_price": 63.9,
-        "hard_cap_with_fee": 66.78,
-        "total_lots": 15,
-        "weighted_avg_bid": 61.99,
-        "weighted_all_in_cost": 64.86,
-        "total_initial_margin_twd": 466110,
-        "total_settlement_twd": 972862,
-        "total_est_profit_twd": 65051,
-        "total_roi_pct": 6.7,
+        "target_ref_price": 77.0,
+        "target_ref_label": "興櫃/二級市場最新市價 77.0 元",
+        "hard_cap_price": 70.8,
+        "hard_cap_with_fee": 73.99,
+        "total_lots": 14,
+        "weighted_avg_bid": 68.54,
+        "weighted_all_in_cost": 71.71,
+        "total_initial_margin_twd": 480980,
+        "total_settlement_twd": 1003940,
+        "total_est_profit_twd": 69317,
+        "total_roi_pct": 6.9,
         "tranches": [
           {
             "tranche_name": "A 單【必中核心單】",
             "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
-            "bid_price": 64.38,
-            "all_in_cost_per_share": 67.38,
+            "bid_price": 71.38,
+            "all_in_cost_per_share": 74.69,
             "lots": 4,
-            "bid_principal_twd": 257520,
-            "win_fee_twd": 11988,
-            "initial_margin_twd": 129160,
-            "settlement_twd": 269508,
-            "est_net_profit_twd": 7269,
-            "est_roi_pct": 2.7
+            "bid_principal_twd": 285520,
+            "win_fee_twd": 13248,
+            "initial_margin_twd": 143160,
+            "settlement_twd": 298768,
+            "est_net_profit_twd": 7877,
+            "est_roi_pct": 2.6
           },
           {
             "tranche_name": "B 單【主戰中樞單】",
             "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
-            "bid_price": 62.26,
-            "all_in_cost_per_share": 65.12,
-            "lots": 7,
-            "bid_principal_twd": 435820,
-            "win_fee_twd": 20012,
-            "initial_margin_twd": 218310,
-            "settlement_twd": 455832,
-            "est_net_profit_twd": 28527,
-            "est_roi_pct": 6.3
+            "bid_price": 68.26,
+            "all_in_cost_per_share": 71.4,
+            "lots": 6,
+            "bid_principal_twd": 409560,
+            "win_fee_twd": 18830,
+            "initial_margin_twd": 205180,
+            "settlement_twd": 428390,
+            "est_net_profit_twd": 31577,
+            "est_roi_pct": 7.4
           },
           {
             "tranche_name": "C 單【低接狙擊單】",
             "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
-            "bid_price": 59.12,
-            "all_in_cost_per_share": 61.88,
+            "bid_price": 66.12,
+            "all_in_cost_per_share": 69.2,
             "lots": 4,
-            "bid_principal_twd": 236480,
-            "win_fee_twd": 11042,
-            "initial_margin_twd": 118640,
-            "settlement_twd": 247522,
-            "est_net_profit_twd": 29255,
-            "est_roi_pct": 11.8
+            "bid_principal_twd": 264480,
+            "win_fee_twd": 12302,
+            "initial_margin_twd": 132640,
+            "settlement_twd": 276782,
+            "est_net_profit_twd": 29863,
+            "est_roi_pct": 10.8
           }
         ],
         "reasoning_steps": [
           {
             "step_num": "觀點 1",
-            "title": "怎麼看這產業？（電子與精密製造業 景氣位階 ＆ 同業估值對標）",
+            "title": "怎麼看這產業？（通信網路業 景氣位階 ＆ 同業估值對標）",
             "bullets": [
-              "【產業分類與景氣位階】隸屬於「電子與精密製造業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
-              "【官方採樣同業估值】對標同業：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均本益比 25.2x、平均股價淨值比 8.90x）。"
+              "【產業分類與景氣位階】隸屬於「通信網路業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
+              "【官方採樣同業估值】對標同業：台達電(2308) PE 33.8x / PB 9.18x、廣達(2382) PE 11.2x / PB 3.26x、研華(2395) PE 31.0x / PB 8.49x、奇鋐(3017) PE 31.3x / PB 16.60x（同業平均本益比 24.2x、平均股價淨值比 8.47x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「電子與精密製造業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。 【官方採樣同業估值】對標同業：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均本益比 25.2x、平均股價淨值比 8.90x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「通信網路業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。 【官方採樣同業估值】對標同業：台達電(2308) PE 33.8x / PB 9.18x、廣達(2382) PE 11.2x / PB 3.26x、研華(2395) PE 31.0x / PB 8.49x、奇鋐(3017) PE 31.3x / PB 16.60x（同業平均本益比 24.2x、平均股價淨值比 8.47x）。"
           },
           {
             "step_num": "觀點 2",
             "title": "怎麼看這個股？（大大寬頻 核心業務、成長動能 ＆ 獲利護城河）",
             "bullets": [
-              "【主要業務定位】寬頻服務97.73%、其他2.27% (2025年)。",
+              "【主要業務定位】寬頻服務。",
               "【營收與獲利體質】近期營收動能較溫和（單月年增 4.72%），出價宜嚴守安全邊際；高毛利護城河（毛利率 56.02%、營益率 33.63%）；競拍釋出總張數達 4,320 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 56.02%、營益率 33.63%、近期累計 EPS 7.02 元 (近4季累計)。",
-              "【近期營運催化劑】大大寬頻初次上市前現增600萬股、每股承銷價格暫定60.75元，公開申購期間12/8~10；中華電信董座親自站台 首家民營固網寬頻大大寬頻12月中旬上市。"
+              "【近期營運催化劑】大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市- 股市爆料同學會；大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市。"
             ],
-            "detail": "【主要業務定位】寬頻服務97.73%、其他2.27% (2025年)。 【營收與獲利體質】近期營收動能較溫和（單月年增 4.72%），出價宜嚴守安全邊際；高毛利護城河（毛利率 56.02%、營益率 33.63%）；競拍釋出總張數達 4,320 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 56.02%、營益率 33.63%、近期累計 EPS 7.02 元 (近4季累計)。 【近期營運催化劑】大大寬頻初次上市前現增600萬股、每股承銷價格暫定60.75元，公開申購期間12/8~10；中華電信董座親自站台 首家民營固網寬頻大大寬頻12月中旬上市。"
+            "detail": "【主要業務定位】寬頻服務。 【營收與獲利體質】近期營收動能較溫和（單月年增 4.72%），出價宜嚴守安全邊際；高毛利護城河（毛利率 56.02%、營益率 33.63%）；競拍釋出總張數達 4,320 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 56.02%、營益率 33.63%、近期累計 EPS 7.02 元 (近4季累計)。 【近期營運催化劑】大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市- 股市爆料同學會；大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市。"
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 15 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 14 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。",
-              "【個股定價錨點與安全邊際】競拍底價 48.6 元 ｜ 暫定承銷價 57.3 元 ｜ 同業 PE 合理估值中位數 176.9 元 ｜ 對比興櫃/二級市場最新市價 69.5 元（較底價溢價 +43.0%），本檔最高出價防線（Hard Cap）設於 63.9 元（含費成本 66.78 元/股）。",
-              "【100 萬預算配置結論】最適投標總張數【15 張】（A單 64.38 元 ／ B單 62.26 元 ／ C單 59.12 元），加權含費總成本 64.86 元/股，預估潛在總淨利 NT$ +65,051 元（淨報酬率 +6.7%）。"
+              "【個股定價錨點與安全邊際】競拍底價 48.6 元 ｜ 暫定承銷價 57.3 元 ｜ 同業 PE 合理估值中位數 169.9 元 ｜ 對比興櫃/二級市場最新市價 77.0 元（較底價溢價 +58.4%），本檔最高出價防線（Hard Cap）設於 70.8 元（含費成本 73.99 元/股）。",
+              "【100 萬預算配置結論】最適投標總張數【14 張】（A單 71.38 元 ／ B單 68.26 元 ／ C單 66.12 元），加權含費總成本 71.71 元/股，預估潛在總淨利 NT$ +69,317 元（淨報酬率 +6.9%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。 【個股定價錨點與安全邊際】競拍底價 48.6 元 ｜ 暫定承銷價 57.3 元 ｜ 同業 PE 合理估值中位數 176.9 元 ｜ 對比興櫃/二級市場最新市價 69.5 元（較底價溢價 +43.0%），本檔最高出價防線（Hard Cap）設於 63.9 元（含費成本 66.78 元/股）。 【100 萬預算配置結論】最適投標總張數【15 張】（A單 64.38 元 ／ B單 62.26 元 ／ C單 59.12 元），加權含費總成本 64.86 元/股，預估潛在總淨利 NT$ +65,051 元（淨報酬率 +6.7%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。 【個股定價錨點與安全邊際】競拍底價 48.6 元 ｜ 暫定承銷價 57.3 元 ｜ 同業 PE 合理估值中位數 169.9 元 ｜ 對比興櫃/二級市場最新市價 77.0 元（較底價溢價 +58.4%），本檔最高出價防線（Hard Cap）設於 70.8 元（含費成本 73.99 元/股）。 【100 萬預算配置結論】最適投標總張數【14 張】（A單 71.38 元 ／ B單 68.26 元 ／ C單 66.12 元），加權含費總成本 71.71 元/股，預估潛在總淨利 NT$ +69,317 元（淨報酬率 +6.9%）。"
           }
         ]
       },
       "summary_overview": "【大大寬頻 (7901)】為集中交易市場之「初上市」競拍案，由國泰證券主辦。本次競拍數量共 4,320 張，最低投標底價為 48.6 元（每標單最低預估保證金加處理費約 NT$ 24,700 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 台視全球資訊網、自由財經、鉅亨網 等共 5 則近期新聞焦點：(1) 大大寬頻初次上市前現增600萬股、每股承銷價格暫定60.75元，公開申購期間12/8~10（台視全球資訊網）；(2) 中華電信董座親自站台 首家民營固網寬頻大大寬頻12月中旬上市（自由財經）；(3) 大大寬頻12月中旬掛牌上市 中華電信持股8%董事長簡志誠親自站台（鉅亨網）；(4) 有線電視解緊箍3／大大寬頻結盟中華電跨界突圍 上市在即再引注目（鏡週刊Mirror Media）。",
+      "summary_news_digest": "綜合 CMoney、鉅亨網、經濟日報 等共 5 則近期新聞焦點：(1) 大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市- 股市爆料同學會（CMoney）；(2) 大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市（鉅亨網）；(3) 大大寬頻競拍登場 底價48.6元（經濟日報）；(4) 大大寬頻初次上市前現增600萬股、每股承銷價格暫定60.75元，公開申購期間12/8~10（台視全球資訊網）。",
       "summary_mode": "extractive",
-      "change_badge": "🆕 新增競拍標的"
+      "change_badge": "🔔 狀態變動：即將開始投標 ➔ 投標進行中"
     },
     {
       "security_name": "宏偉",
@@ -926,10 +937,10 @@
       "underwriter": "中國信託",
       "award_fee_rate": "4",
       "total_award_amount": "0",
-      "status_code": "upcoming",
-      "status_label": "即將開始投標",
-      "days_left": 1,
-      "countdown_text": "距離開始投標還有 1 天",
+      "status_code": "bidding",
+      "status_label": "投標進行中",
+      "days_left": 4,
+      "countdown_text": "距離截標還有 4 天",
       "estimated_min_bid_value": 60000,
       "estimated_min_margin": 18400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -977,63 +988,63 @@
       },
       "news": [
         {
+          "title": "中國信託證券 主辦宏偉上櫃",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tS3puMFd1dDljOGxYVTBuOHFpaUJqbktFdUUtczZQQktldk1USmlQWklRTzN2MTJsNnpOOXBTS2NCWmM5eDAxQjUxNTVYcGRHTHRraDIweE1rVXJDdGJhcTU3c29GOGpsNU5n?oc=5",
+          "source": "中時新聞網",
+          "published_at": "2026/12/03 04:10",
+          "sort_time": "2026-12-03T04:10:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "中國信託證券主辦宏偉上櫃- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TcW5lcmlweDJyeDZ3akZYREhMWXN0amIwUXctTFZxVWQtclBadDJiX2IteEk3ZEdkNG9iWDNKMFNQQkZUZUhuZ0dNSlAzOTlnRm5GQnpmSnJFbk1YYnhB?oc=5",
+          "source": "工商時報",
+          "published_at": "2026/12/03 03:00",
+          "sort_time": "2026-12-03T03:00:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "亞塞拜然總統贈川普肖像波斯風地毯 川普大讚「宏偉傑作」",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXMkx5YmJmVWUwVzhWdVkyOEtadGo1bVg5b1d0dmliX1pxYTlkcExFQ0JidENDTnJpb3hmZHZqcU5KRnE1bkU1LUQyTkFtSEtDa2J3bGpwUzJJbkJUM3dHRXBHOTRTZ9IBa0FVX3lxTFBCSFFIZjBSQWdvVDFRNWt4em43aGpISXdGNElOY2NHNnJFV05Wb2w0ZlhLWWFKYWpOeFZIb053U1JBUzl4XzczTVNvZExmT3FvLUZkMWtGX2xRRkJ4Q21yNEY5R0tub0MwVWJ3?oc=5",
+          "source": "自由時報",
+          "published_at": "2026/12/02 16:42",
+          "sort_time": "2026-12-02T16:42:23+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "題材熱兼獲利佳 宏偉、耐特上市櫃卻一度碰壁 半導體概念兩新兵 放低身段重啟IPO",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNUo4dGtrYWxxdmJCSEFtM2xVaWJzWUVaYjNKSlZpMEVQQnhnZnNnSVR4Y2lFTlpaeFN4VTN2NGpPZVBORHNzNUxpcjllOEFfS2lzaUNRWXhlY2I1d3h3Z2FRazlIYU5VQjg3Tk1JdnpkNW5CNElsYWdUUW5EM0dCOA?oc=5",
+          "source": "今周刊",
+          "published_at": "2026/12/02 10:10",
+          "sort_time": "2026-12-02T10:10:00+08:00",
+          "snippet": ""
+        },
+        {
           "title": "4565 宏偉 - 台企聯換屆宋濤籲強化兩岸產業合作強度韌性- 股市爆料同學會",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IYmhzWUJzQmpUVWRiQzR1bWtDQnNpeG16UVhETTY0dkdRU09wR2xEVDRnRWdVQVotRlhrdDg2UHlDT3ZzZTJtaXNtbTU1TUJOaVRLekZiUWk?oc=5",
           "source": "CMoney",
           "published_at": "2026/12/01 19:47",
           "sort_time": "2026-12-01T19:47:12+08:00",
           "snippet": ""
-        },
-        {
-          "title": "4565 宏偉 - 《二重螺旋》全新版本「汽笛為誰而鳴」上線推出火屬性角色「卡嘉」及全新玩法「步入夢鄉」 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50blFSY1JPN1QyaVRRTXVzMjhzUlhTVWc1X3dwSHdFQ3p0MUJibXlSa29uWXVLd1psc0lxNjVRUjJMQmZibThSVFFsQzJtTERqU080a0xwalA?oc=5",
-          "source": "CMoney",
-          "published_at": "2026/12/01 17:11",
-          "sort_time": "2026-12-01T17:11:54+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "《興櫃股》宏偉初次上櫃前現增 暫定承銷價72元",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejlLcXpMbi01Q3ZkLU9ncVQ1SVdVVlZxV3Z3T3RmVVhzNFE4RnV0MmFnYzJSdnkwNVZ0UWxfeDFYOS1XSmw0VFFvajZNTHo4UjdhcXB4ekFxak5UZlJkQjF3bm5xSnFfcThoMmtIV196MVBCbFlEMjhUWV96V0F3RmctUnNTWUdl?oc=5",
-          "source": "富聯網",
-          "published_at": "2026/11/30 17:24",
-          "sort_time": "2026-11-30T17:24:00+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "宏偉獲利拚締新猷、能見度達3年，具殖利率題材- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemktdVhpUUdnV3lMeXRHMmpZYjBsUUtNdUNkaTRES1dmTmZzdXh5SV8xSXlxNXVJZWtCNzBUUy00T05ET1c3SGR4d1pHbVBvRHJjeGoxbkMwX2ZBV0xCb0thbHBXZDlIZFotVnBoRW94YlN3Z2ozR3RPZmdmR1lBS0tFY1FPOWtiYi1PdzhGTnFjQQ?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026/11/19 16:00",
-          "sort_time": "2026-11-19T16:00:00+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "當 AI 能把中低風險漏洞串成攻擊鏈：勤業眾信簡宏偉談高科技業資安的新規則",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSThIdTYxU1RQSTdhOHI4OVVHbzREbDluR2cwVTVRQmJ1R1lKR0VqLU51NF9NZUYzX00wY1psT0VaeWl4YW1lRVZxVWJmZURCS2VWenB4TTBLcTladXRuVVdmdEpfeU5iNV9Jb2N1T2g0TnJPcHV1X3lGWEtLRjFtRVhB?oc=5",
-          "source": "資安人科技網",
-          "published_at": "2026/11/18 16:00",
-          "sort_time": "2026-11-18T16:00:00+08:00",
-          "snippet": ""
         }
       ],
       "valuation": {
         "min_price": 60.0,
-        "market_price": 98.8,
+        "market_price": 97.4,
         "market_price_source": "Yahoo股市 (4565.TWO)",
-        "spread_to_min_pct": 64.7,
-        "estimated_underwriting_price": 72.0,
-        "underwriting_price_is_exact": true,
+        "spread_to_min_pct": 62.3,
+        "estimated_underwriting_price": 70.8,
+        "underwriting_price_is_exact": false,
         "annualized_eps_label": "10.46 元（近四季累計實際 EPS）",
-        "pe_range_label": "14.0x ~ 23.1x",
+        "pe_range_label": "14.0x ~ 22.4x",
         "pe_fair_low": 146.4,
-        "pe_fair_mid": 190.4,
-        "pe_fair_high": 241.6,
-        "consensus_low": 72.0,
-        "consensus_mid": 112.8,
-        "consensus_high": 190.4,
-        "suggested_bid_low": 84.0,
-        "suggested_bid_high": 90.9,
+        "pe_fair_mid": 188.3,
+        "pe_fair_high": 234.3,
+        "consensus_low": 90.0,
+        "consensus_mid": 125.2,
+        "consensus_high": 188.3,
+        "suggested_bid_low": 82.8,
+        "suggested_bid_high": 89.6,
         "factset": {
           "has_factset": false,
           "target_mean": 0.0,
@@ -1092,27 +1103,27 @@
         },
         "sector_macro": {
           "sector_name": "電機機械（電梯與機電設備）",
-          "data_date": "1151201",
+          "data_date": "1151202",
           "pe_low": 14.0,
-          "pe_mid": 18.2,
-          "pe_high": 23.1,
-          "avg_pe": 18.2,
-          "avg_pb": 2.76,
-          "avg_yield": 3.67,
+          "pe_mid": 18.0,
+          "pe_high": 22.4,
+          "avg_pe": 18.0,
+          "avg_pb": 2.73,
+          "avg_yield": 3.7,
           "sampled_peers": [
-            "崇友(4506) PE 14.0x / PB 3.20x",
-            "亞力(1514) PE 23.1x / PB 3.48x",
-            "中興電(1513) PE 15.7x / PB 3.26x",
-            "東元(1504) PE 21.2x / PB 1.45x",
-            "鈞興-KY(4571) PE 17.1x / PB 2.40x"
+            "崇友(4506) PE 14.0x / PB 3.21x",
+            "亞力(1514) PE 22.4x / PB 3.37x",
+            "中興電(1513) PE 15.1x / PB 3.13x",
+            "東元(1504) PE 21.1x / PB 1.44x",
+            "鈞興-KY(4571) PE 17.7x / PB 2.49x"
           ],
           "cycle_note": "受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。"
         },
         "methodology_lines": [
-          "【MOPS 承銷報告定價依據】主辦承銷商（中國信託）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 60.0 元，推估暫定公開申購承銷價約 72.0 元。",
-          "【二級市場/興櫃即時比價】目前市場參考價為 98.8 元（較競拍底價 60.0 元溢價 +64.7%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 84.0 ～ 90.9 元）。",
-          "【同業本益比估值模型】以滾動年化 EPS 10.46 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（14.0x～23.1x，中位 18.2x）推算，基本面合理價值區間約 146.4 ～ 241.6 元（中位數 190.4 元）。",
-          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：崇友(4506) PE 14.0x / PB 3.20x、亞力(1514) PE 23.1x / PB 3.48x、中興電(1513) PE 15.7x / PB 3.26x、東元(1504) PE 21.2x / PB 1.45x（同業平均 PE 18.2x、平均 PB 2.76x、平均殖利率 3.67%）。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。",
+          "【MOPS 承銷報告定價依據】主辦承銷商（中國信託）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 60.0 元，推估暫定公開申購承銷價約 70.8 元。",
+          "【二級市場/興櫃即時比價】目前市場參考價為 97.4 元（較競拍底價 60.0 元溢價 +62.3%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 82.8 ～ 89.6 元）。",
+          "【同業本益比估值模型】以滾動年化 EPS 10.46 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（14.0x～22.4x，中位 18.0x）推算，基本面合理價值區間約 146.4 ～ 234.3 元（中位數 188.3 元）。",
+          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：崇友(4506) PE 14.0x / PB 3.21x、亞力(1514) PE 22.4x / PB 3.37x、中興電(1513) PE 15.1x / PB 3.13x、東元(1504) PE 21.1x / PB 1.44x（同業平均 PE 18.0x、平均 PB 2.73x、平均殖利率 3.70%）。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。",
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告，並從報告中萃取出參考定價：90.0 元（已納入上方共識價格計算）。"
         ]
       },
@@ -1120,56 +1131,56 @@
         "budget_twd": 1000000,
         "heat_level": "🔥 高熱度積極搶標型",
         "heat_score": 79,
-        "target_ref_price": 98.8,
-        "target_ref_label": "興櫃/二級市場最新市價 98.8 元",
-        "hard_cap_price": 90.9,
-        "hard_cap_with_fee": 94.99,
+        "target_ref_price": 97.4,
+        "target_ref_label": "興櫃/二級市場最新市價 97.4 元",
+        "hard_cap_price": 89.6,
+        "hard_cap_with_fee": 93.63,
         "total_lots": 11,
-        "weighted_avg_bid": 88.19,
-        "weighted_all_in_cost": 92.26,
-        "total_initial_margin_twd": 292218,
-        "total_settlement_twd": 1014913,
-        "total_est_profit_twd": 67105,
-        "total_roi_pct": 6.6,
+        "weighted_avg_bid": 87.19,
+        "weighted_all_in_cost": 91.22,
+        "total_initial_margin_twd": 288918,
+        "total_settlement_twd": 1003417,
+        "total_est_profit_twd": 63269,
+        "total_roi_pct": 6.3,
         "tranches": [
           {
             "tranche_name": "A 單【必中核心單】",
             "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
-            "bid_price": 91.38,
-            "all_in_cost_per_share": 95.59,
+            "bid_price": 90.38,
+            "all_in_cost_per_share": 94.55,
             "lots": 4,
-            "bid_principal_twd": 365520,
-            "win_fee_twd": 16848,
-            "initial_margin_twd": 110056,
-            "settlement_twd": 382368,
-            "est_net_profit_twd": 11093,
-            "est_roi_pct": 2.9
+            "bid_principal_twd": 361520,
+            "win_fee_twd": 16668,
+            "initial_margin_twd": 108856,
+            "settlement_twd": 378188,
+            "est_net_profit_twd": 9698,
+            "est_roi_pct": 2.6
           },
           {
             "tranche_name": "B 單【主戰中樞單】",
             "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
-            "bid_price": 87.26,
-            "all_in_cost_per_share": 91.27,
+            "bid_price": 86.26,
+            "all_in_cost_per_share": 90.22,
             "lots": 5,
-            "bid_principal_twd": 436300,
-            "win_fee_twd": 20034,
-            "initial_margin_twd": 131290,
-            "settlement_twd": 456334,
-            "est_net_profit_twd": 35492,
-            "est_roi_pct": 7.8
+            "bid_principal_twd": 431300,
+            "win_fee_twd": 19808,
+            "initial_margin_twd": 129790,
+            "settlement_twd": 451108,
+            "est_net_profit_twd": 33749,
+            "est_roi_pct": 7.5
           },
           {
             "tranche_name": "C 單【低接狙擊單】",
             "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
-            "bid_price": 84.12,
-            "all_in_cost_per_share": 88.11,
+            "bid_price": 83.12,
+            "all_in_cost_per_share": 87.06,
             "lots": 2,
-            "bid_principal_twd": 168240,
-            "win_fee_twd": 7971,
-            "initial_margin_twd": 50872,
-            "settlement_twd": 176211,
-            "est_net_profit_twd": 20520,
-            "est_roi_pct": 11.6
+            "bid_principal_twd": 166240,
+            "win_fee_twd": 7881,
+            "initial_margin_twd": 50272,
+            "settlement_twd": 174121,
+            "est_net_profit_twd": 19822,
+            "est_roi_pct": 11.4
           }
         ],
         "reasoning_steps": [
@@ -1178,9 +1189,9 @@
             "title": "怎麼看這產業？（電機機械（電梯製造與機電維保） 景氣位階 ＆ 同業估值對標）",
             "bullets": [
               "【產業分類與景氣位階】隸屬於「電機機械（電梯製造與機電維保）」。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。",
-              "【官方採樣同業估值】對標同業：崇友(4506) PE 14.0x / PB 3.20x、亞力(1514) PE 23.1x / PB 3.48x、中興電(1513) PE 15.7x / PB 3.26x、東元(1504) PE 21.2x / PB 1.45x（同業平均本益比 18.2x、平均股價淨值比 2.76x）。"
+              "【官方採樣同業估值】對標同業：崇友(4506) PE 14.0x / PB 3.21x、亞力(1514) PE 22.4x / PB 3.37x、中興電(1513) PE 15.1x / PB 3.13x、東元(1504) PE 21.1x / PB 1.44x（同業平均本益比 18.0x、平均股價淨值比 2.73x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「電機機械（電梯製造與機電維保）」。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。 【官方採樣同業估值】對標同業：崇友(4506) PE 14.0x / PB 3.20x、亞力(1514) PE 23.1x / PB 3.48x、中興電(1513) PE 15.7x / PB 3.26x、東元(1504) PE 21.2x / PB 1.45x（同業平均本益比 18.2x、平均股價淨值比 2.76x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「電機機械（電梯製造與機電維保）」。受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。 【官方採樣同業估值】對標同業：崇友(4506) PE 14.0x / PB 3.21x、亞力(1514) PE 22.4x / PB 3.37x、中興電(1513) PE 15.1x / PB 3.13x、東元(1504) PE 21.1x / PB 1.44x（同業平均本益比 18.0x、平均股價淨值比 2.73x）。"
           },
           {
             "step_num": "觀點 2",
@@ -1188,26 +1199,26 @@
             "bullets": [
               "【主要業務定位】客、貨用電梯之製造加工及買賣業務、客、貨用電梯之修繕及保養業務、高低壓配電盤、各種自動門、輸送機械等之設計製造加工及買賣業務。",
               "【營收與獲利體質】營收爆發力強勁（單月年增 174.01%、累計年增 28.01%）；高毛利護城河（毛利率 48.57%、營益率 38.22%）；競拍釋出總張數達 5,617 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 48.57%、營益率 38.22%、近期累計 EPS 10.46 元 (近4季累計)。",
-              "【近期營運催化劑】4565 宏偉 - 台企聯換屆宋濤籲強化兩岸產業合作強度韌性- 股市爆料同學會；4565 宏偉 - 《二重螺旋》全新版本「汽笛為誰而鳴」上線推出火屬性角色「卡嘉」及全新玩法「步入夢鄉」 - 股市爆料同學會。"
+              "【近期營運催化劑】中國信託證券 主辦宏偉上櫃；中國信託證券主辦宏偉上櫃- 日報。"
             ],
-            "detail": "【主要業務定位】客、貨用電梯之製造加工及買賣業務、客、貨用電梯之修繕及保養業務、高低壓配電盤、各種自動門、輸送機械等之設計製造加工及買賣業務。 【營收與獲利體質】營收爆發力強勁（單月年增 174.01%、累計年增 28.01%）；高毛利護城河（毛利率 48.57%、營益率 38.22%）；競拍釋出總張數達 5,617 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 48.57%、營益率 38.22%、近期累計 EPS 10.46 元 (近4季累計)。 【近期營運催化劑】4565 宏偉 - 台企聯換屆宋濤籲強化兩岸產業合作強度韌性- 股市爆料同學會；4565 宏偉 - 《二重螺旋》全新版本「汽笛為誰而鳴」上線推出火屬性角色「卡嘉」及全新玩法「步入夢鄉」 - 股市爆料同學會。"
+            "detail": "【主要業務定位】客、貨用電梯之製造加工及買賣業務、客、貨用電梯之修繕及保養業務、高低壓配電盤、各種自動門、輸送機械等之設計製造加工及買賣業務。 【營收與獲利體質】營收爆發力強勁（單月年增 174.01%、累計年增 28.01%）；高毛利護城河（毛利率 48.57%、營益率 38.22%）；競拍釋出總張數達 5,617 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 48.57%、營益率 38.22%、近期累計 EPS 10.46 元 (近4季累計)。 【近期營運催化劑】中國信託證券 主辦宏偉上櫃；中國信託證券主辦宏偉上櫃- 日報。"
           },
           {
             "step_num": "觀點 3",
             "title": "為什麼這樣投？（定價安全邊際 ＆ 11 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。",
-              "【個股定價錨點與安全邊際】競拍底價 60.0 元 ｜ 暫定承銷價 72.0 元 ｜ 同業 PE 合理估值中位數 190.4 元 ｜ 對比興櫃/二級市場最新市價 98.8 元（較底價溢價 +64.7%），本檔最高出價防線（Hard Cap）設於 90.9 元（含費成本 94.99 元/股）。",
-              "【100 萬預算配置結論】最適投標總張數【11 張】（A單 91.38 元 ／ B單 87.26 元 ／ C單 84.12 元），加權含費總成本 92.26 元/股，預估潛在總淨利 NT$ +67,105 元（淨報酬率 +6.6%）。"
+              "【個股定價錨點與安全邊際】競拍底價 60.0 元 ｜ 暫定承銷價 70.8 元 ｜ 同業 PE 合理估值中位數 188.3 元 ｜ 對比興櫃/二級市場最新市價 97.4 元（較底價溢價 +62.3%），本檔最高出價防線（Hard Cap）設於 89.6 元（含費成本 93.63 元/股）。",
+              "【100 萬預算配置結論】最適投標總張數【11 張】（A單 90.38 元 ／ B單 86.26 元 ／ C單 83.12 元），加權含費總成本 91.22 元/股，預估潛在總淨利 NT$ +63,269 元（淨報酬率 +6.3%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 60.0 元 ｜ 暫定承銷價 72.0 元 ｜ 同業 PE 合理估值中位數 190.4 元 ｜ 對比興櫃/二級市場最新市價 98.8 元（較底價溢價 +64.7%），本檔最高出價防線（Hard Cap）設於 90.9 元（含費成本 94.99 元/股）。 【100 萬預算配置結論】最適投標總張數【11 張】（A單 91.38 元 ／ B單 87.26 元 ／ C單 84.12 元），加權含費總成本 92.26 元/股，預估潛在總淨利 NT$ +67,105 元（淨報酬率 +6.6%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 60.0 元 ｜ 暫定承銷價 70.8 元 ｜ 同業 PE 合理估值中位數 188.3 元 ｜ 對比興櫃/二級市場最新市價 97.4 元（較底價溢價 +62.3%），本檔最高出價防線（Hard Cap）設於 89.6 元（含費成本 93.63 元/股）。 【100 萬預算配置結論】最適投標總張數【11 張】（A單 90.38 元 ／ B單 86.26 元 ／ C單 83.12 元），加權含費總成本 91.22 元/股，預估潛在總淨利 NT$ +63,269 元（淨報酬率 +6.3%）。"
           }
         ]
       },
       "summary_overview": "【宏偉 (4565)】為櫃檯買賣之「初上櫃」競拍案，由中國信託證券主辦。本次競拍數量共 5,617 張，最低投標底價為 60 元（每標單最低預估保證金加處理費約 NT$ 18,400 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 CMoney、富聯網、MoneyDJ 等共 5 則近期新聞焦點：(1) 4565 宏偉 - 台企聯換屆宋濤籲強化兩岸產業合作強度韌性- 股市爆料同學會（CMoney）；(2) 4565 宏偉 - 《二重螺旋》全新版本「汽笛為誰而鳴」上線推出火屬性角色「卡嘉」及全新玩法「步入夢鄉」 - 股市爆料同學會（CMoney）；(3) 《興櫃股》宏偉初次上櫃前現增 暫定承銷價72元（富聯網）；(4) 宏偉獲利拚締新猷、能見度達3年，具殖利率題材- 新聞（MoneyDJ）。",
+      "summary_news_digest": "綜合 中時新聞網、工商時報、自由時報 等共 5 則近期新聞焦點：(1) 中國信託證券 主辦宏偉上櫃（中時新聞網）；(2) 中國信託證券主辦宏偉上櫃- 日報（工商時報）；(3) 亞塞拜然總統贈川普肖像波斯風地毯 川普大讚「宏偉傑作」（自由時報）；(4) 題材熱兼獲利佳 宏偉、耐特上市櫃卻一度碰壁 半導體概念兩新兵 放低身段重啟IPO（今周刊）。",
       "summary_mode": "extractive",
-      "change_badge": "🆕 新增競拍標的"
+      "change_badge": "🔔 狀態變動：即將開始投標 ➔ 投標進行中"
     },
     {
       "security_name": "英柏得",
@@ -1231,10 +1242,10 @@
       "underwriter": "宏遠",
       "award_fee_rate": "5",
       "total_award_amount": "0",
-      "status_code": "upcoming",
-      "status_label": "即將開始投標",
-      "days_left": 1,
-      "countdown_text": "距離開始投標還有 1 天",
+      "status_code": "bidding",
+      "status_label": "投標進行中",
+      "days_left": 4,
+      "countdown_text": "距離截標還有 4 天",
       "estimated_min_bid_value": 36000,
       "estimated_min_margin": 18400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -1244,11 +1255,11 @@
       "company_profile": {
         "base_code": "7843",
         "base_name": "英柏得",
-        "official_industry": "",
-        "industry": "電子與精密製造業",
-        "business_scope": "商品銷售99.23%、勞務及其他營業收入0.77% (2025年)",
+        "official_industry": "半導體業",
+        "industry": "半導體業",
+        "business_scope": "工業級快閃記憶體模組、工業級快閃記憶體控制器與方案",
         "revenue_mix": "商品銷售99.23%、勞務及其他營業收入0.77% (2025年)",
-        "capital_text": "",
+        "capital_text": "3.34 億元",
         "chairman": "林傳生",
         "founded_date": "102/06/25",
         "website": "http://www.embestor.com/",
@@ -1271,10 +1282,10 @@
         "latest_quarter_net_income": "62 百萬元",
         "latest_quarter_eps": "1.85 元",
         "recent_4q_eps": "8.95 元 (近4季累計)",
-        "summary_text": "【所屬產業】英柏得（7843）隸屬於「電子與精密製造業」\n【主要業務】商品銷售99.23%、勞務及其他營業收入0.77% (2025年)\n【營收規模】最新 (115/10) 單月營收 4,506 萬元（年增 38.17%） ｜ 累計營收 8.86 億元（年增 230.77%） ｜ 最新季報 (115.3Q) 單季營收 2.48 億元、稅後淨利 62 百萬元\n【利潤率指標 (115.3Q)】毛利率 52.08% ｜ 營益率 31.16% ｜ 稅前淨利率 31.11% ｜ ROE 7.88%\n【每股獲利與淨值】最新單季 EPS 1.85 元 ｜ 近四季累計 EPS 8.95 元 (近4季累計) ｜ 每股淨值 24.36 元",
+        "summary_text": "【所屬產業】英柏得（7843）隸屬於「半導體業」\n【主要業務】工業級快閃記憶體模組、工業級快閃記憶體控制器與方案\n【營收規模】最新 (115/10) 單月營收 4,506 萬元（年增 38.17%） ｜ 累計營收 8.86 億元（年增 230.77%） ｜ 最新季報 (115.3Q) 單季營收 2.48 億元、稅後淨利 62 百萬元\n【利潤率指標 (115.3Q)】毛利率 52.08% ｜ 營益率 31.16% ｜ 稅前淨利率 31.11% ｜ ROE 7.88%\n【每股獲利與淨值】最新單季 EPS 1.85 元 ｜ 近四季累計 EPS 8.95 元 (近4季累計) ｜ 每股淨值 24.36 元",
         "summary_lines": [
-          "【所屬產業】英柏得（7843）隸屬於「電子與精密製造業」",
-          "【主要業務】商品銷售99.23%、勞務及其他營業收入0.77% (2025年)",
+          "【所屬產業】英柏得（7843）隸屬於「半導體業」",
+          "【主要業務】工業級快閃記憶體模組、工業級快閃記憶體控制器與方案",
           "【營收規模】最新 (115/10) 單月營收 4,506 萬元（年增 38.17%） ｜ 累計營收 8.86 億元（年增 230.77%） ｜ 最新季報 (115.3Q) 單季營收 2.48 億元、稅後淨利 62 百萬元",
           "【利潤率指標 (115.3Q)】毛利率 52.08% ｜ 營益率 31.16% ｜ 稅前淨利率 31.11% ｜ ROE 7.88%",
           "【每股獲利與淨值】最新單季 EPS 1.85 元 ｜ 近四季累計 EPS 8.95 元 (近4季累計) ｜ 每股淨值 24.36 元"
@@ -1282,27 +1293,11 @@
       },
       "news": [
         {
-          "title": "工規SSD占比升，英柏得看明年進一步成長- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRmttbGl5ZnRmdFZieklMOUVhU1N3aHhPWjViNjUzOUVLODFISjFfeml5N1Nla3F5MGJCZktFQllGS0NyeEFzbG55VWVNUTk0OU1MZDUxZ0haOWVfd2wwaERNRGt1ekV4am5vWWg5RE9EMmJQTjBGMFdERFRRNHZWWUw5NXBua29mNndZQ3VXbE5FUQ?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026/11/30 12:48",
-          "sort_time": "2026-11-30T12:48:00+08:00",
-          "snippet": ""
-        },
-        {
           "title": "掌握 AI 晶片測試與日系航太專案！英柏得科技預計 12 月中掛牌上市",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnZkNDSUpBV09tYVF0TzFJZ2RPWTg2TG84NHJrXy12QW1CUnl6azlFLW9GRTYwRFJjeHdJTjB5S2h2R2h3OUJ5NlpnWWtyYVZZUjAyMExxV0hDc1otd1BIVHNsVXBBOXoyS3o1c3ZzTm5XbDdaZjgwbw?oc=5",
           "source": "TechNews 科技新報",
           "published_at": "2026/11/27 15:09",
           "sort_time": "2026-11-27T15:09:51+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "英柏得明年營運拚續創高；看好工業機器人儲存商機- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaU19VWm9qSTlvdDNhcTFPOVpYQVpUbUZDMXRNdlZXN1ZiLTZVWTFDak5hX1BPYWFpYnNLZUhGd0NSSFpOM2FTMGZmeWFhT2NtakphbU83NV8?oc=5",
-          "source": "CMoney",
-          "published_at": "2026/11/26 19:22",
-          "sort_time": "2026-11-26T19:22:38+08:00",
           "snippet": ""
         },
         {
@@ -1320,25 +1315,41 @@
           "published_at": "2026/09/03 15:00",
           "sort_time": "2026-09-03T15:00:00+08:00",
           "snippet": ""
+        },
+        {
+          "title": "證交所：英柏得送件申請上市| 個股情報| 股市",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yTWI3WkZNVmxYU05HSWxVZWQ2d0JCMEVNRGtFSUFkcEdSS1FxbVdlN0trTFNBMWRLSFhhazVzVkVrc0dvWjVTRW1zZFBtVHJM?oc=5",
+          "source": "UDN",
+          "published_at": "2026/07/24 15:00",
+          "sort_time": "2026-07-24T15:00:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "2303 聯電 - 英柏得- 月營收、記憶體、聯家軍集結- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wTW16OGdqTzZOWUhENGpxWGwydlJhVEp4bFQxN1RReGg4bS1nV09tTHhLZnhxRXczN0xfZHIxenBuT3NXVERZU3FRNnFGYWVPT21JYmNVNTU?oc=5",
+          "source": "CMoney",
+          "published_at": "2026/05/09 15:00",
+          "sort_time": "2026-05-09T15:00:00+08:00",
+          "snippet": ""
         }
       ],
       "valuation": {
         "min_price": 36.0,
-        "market_price": 68.1,
+        "market_price": 67.3,
         "market_price_source": "Yahoo股市 (7843.TWO)",
-        "spread_to_min_pct": 89.2,
+        "spread_to_min_pct": 86.9,
         "estimated_underwriting_price": 42.5,
         "underwriting_price_is_exact": false,
         "annualized_eps_label": "8.95 元（近四季累計實際 EPS）",
-        "pe_range_label": "11.3x ~ 35.0x",
-        "pe_fair_low": 101.1,
-        "pe_fair_mid": 225.5,
-        "pe_fair_high": 313.2,
-        "consensus_low": 68.1,
-        "consensus_mid": 146.8,
-        "consensus_high": 225.5,
-        "suggested_bid_low": 57.9,
-        "suggested_bid_high": 62.7,
+        "pe_range_label": "18.4x ~ 32.4x",
+        "pe_fair_low": 164.7,
+        "pe_fair_mid": 223.7,
+        "pe_fair_high": 290.0,
+        "consensus_low": 67.3,
+        "consensus_mid": 145.5,
+        "consensus_high": 223.7,
+        "suggested_bid_low": 57.2,
+        "suggested_bid_high": 61.9,
         "factset": {
           "has_factset": false,
           "target_mean": 0.0,
@@ -1394,28 +1405,28 @@
           "extracted_targets": []
         },
         "sector_macro": {
-          "sector_name": "電子與精密製造業",
-          "data_date": "1151130",
-          "pe_low": 11.3,
-          "pe_mid": 25.2,
-          "pe_high": 35.0,
-          "avg_pe": 25.2,
-          "avg_pb": 8.9,
-          "avg_yield": 3.72,
+          "sector_name": "半導體業",
+          "data_date": "1151202",
+          "pe_low": 18.4,
+          "pe_mid": 25.0,
+          "pe_high": 32.4,
+          "avg_pe": 25.0,
+          "avg_pb": 5.25,
+          "avg_yield": 1.06,
           "sampled_peers": [
-            "台達電(2308) PE 35.0x / PB 9.51x",
-            "廣達(2382) PE 11.3x / PB 3.31x",
-            "研華(2395) PE 31.2x / PB 8.56x",
-            "奇鋐(3017) PE 33.4x / PB 17.71x",
-            "緯穎(6669) PE 15.3x / PB 5.39x"
+            "台積電(2330) PE 23.5x / PB 8.56x",
+            "日月光投控(3711) PE 32.4x / PB 5.89x",
+            "京元電子(2449) PE 25.8x / PB 3.80x",
+            "力成(6239) PE 18.4x / PB 2.76x",
+            "創意(3443) PE 128.9x / PB 54.35x"
           ],
-          "cycle_note": "台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。"
+          "cycle_note": "AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。"
         },
         "methodology_lines": [
           "【MOPS 承銷報告定價依據】主辦承銷商（宏遠）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 36.0 元，推估暫定公開申購承銷價約 42.5 元。",
-          "【二級市場/興櫃即時比價】目前市場參考價為 68.1 元（較競拍底價 36.0 元溢價 +89.2%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 57.9 ～ 62.7 元）。",
-          "【同業本益比估值模型】以滾動年化 EPS 8.95 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（11.3x～35.0x，中位 25.2x）推算，基本面合理價值區間約 101.1 ～ 313.2 元（中位數 225.5 元）。",
-          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均 PE 25.2x、平均 PB 8.90x、平均殖利率 3.72%）。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
+          "【二級市場/興櫃即時比價】目前市場參考價為 67.3 元（較競拍底價 36.0 元溢價 +86.9%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 57.2 ～ 61.9 元）。",
+          "【同業本益比估值模型】以滾動年化 EPS 8.95 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（18.4x～32.4x，中位 25.0x）推算，基本面合理價值區間約 164.7 ～ 290.0 元（中位數 223.7 元）。",
+          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台積電(2330) PE 23.5x / PB 8.56x、日月光投控(3711) PE 32.4x / PB 5.89x、京元電子(2449) PE 25.8x / PB 3.80x、力成(6239) PE 18.4x / PB 2.76x（同業平均 PE 25.0x、平均 PB 5.25x、平均殖利率 1.06%）。AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。",
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
@@ -1423,30 +1434,30 @@
         "budget_twd": 1000000,
         "heat_level": "🔥 高熱度積極搶標型",
         "heat_score": 84,
-        "target_ref_price": 68.1,
-        "target_ref_label": "興櫃/二級市場最新市價 68.1 元",
-        "hard_cap_price": 62.7,
-        "hard_cap_with_fee": 65.52,
+        "target_ref_price": 67.3,
+        "target_ref_label": "興櫃/二級市場最新市價 67.3 元",
+        "hard_cap_price": 61.9,
+        "hard_cap_with_fee": 64.69,
         "total_lots": 16,
-        "weighted_avg_bid": 61.03,
-        "weighted_all_in_cost": 63.85,
-        "total_initial_margin_twd": 489430,
-        "total_settlement_twd": 1021601,
-        "total_est_profit_twd": 63205,
-        "total_roi_pct": 6.2,
+        "weighted_avg_bid": 60.47,
+        "weighted_all_in_cost": 63.26,
+        "total_initial_margin_twd": 484930,
+        "total_settlement_twd": 1012196,
+        "total_est_profit_twd": 59866,
+        "total_roi_pct": 5.9,
         "tranches": [
           {
             "tranche_name": "A 單【必中核心單】",
             "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
-            "bid_price": 63.38,
-            "all_in_cost_per_share": 66.3,
+            "bid_price": 62.38,
+            "all_in_cost_per_share": 65.25,
             "lots": 6,
-            "bid_principal_twd": 380280,
-            "win_fee_twd": 17513,
-            "initial_margin_twd": 190540,
-            "settlement_twd": 397793,
-            "est_net_profit_twd": 9009,
-            "est_roi_pct": 2.3
+            "bid_principal_twd": 374280,
+            "win_fee_twd": 17243,
+            "initial_margin_twd": 187540,
+            "settlement_twd": 391523,
+            "est_net_profit_twd": 10500,
+            "est_roi_pct": 2.7
           },
           {
             "tranche_name": "B 單【主戰中樞單】",
@@ -1458,59 +1469,59 @@
             "win_fee_twd": 19382,
             "initial_margin_twd": 211310,
             "settlement_twd": 441202,
-            "est_net_profit_twd": 33401,
-            "est_roi_pct": 7.6
+            "est_net_profit_twd": 27825,
+            "est_roi_pct": 6.3
           },
           {
             "tranche_name": "C 單【低接狙擊單】",
             "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
-            "bid_price": 58.12,
-            "all_in_cost_per_share": 60.87,
+            "bid_price": 57.12,
+            "all_in_cost_per_share": 59.82,
             "lots": 3,
-            "bid_principal_twd": 174360,
-            "win_fee_twd": 8246,
-            "initial_margin_twd": 87580,
-            "settlement_twd": 182606,
-            "est_net_profit_twd": 20795,
-            "est_roi_pct": 11.4
+            "bid_principal_twd": 171360,
+            "win_fee_twd": 8111,
+            "initial_margin_twd": 86080,
+            "settlement_twd": 179471,
+            "est_net_profit_twd": 21541,
+            "est_roi_pct": 12.0
           }
         ],
         "reasoning_steps": [
           {
             "step_num": "觀點 1",
-            "title": "怎麼看這產業？（電子與精密製造業 景氣位階 ＆ 同業估值對標）",
+            "title": "怎麼看這產業？（半導體業 景氣位階 ＆ 同業估值對標）",
             "bullets": [
-              "【產業分類與景氣位階】隸屬於「電子與精密製造業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
-              "【官方採樣同業估值】對標同業：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均本益比 25.2x、平均股價淨值比 8.90x）。"
+              "【產業分類與景氣位階】隸屬於「半導體業」。AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。",
+              "【官方採樣同業估值】對標同業：台積電(2330) PE 23.5x / PB 8.56x、日月光投控(3711) PE 32.4x / PB 5.89x、京元電子(2449) PE 25.8x / PB 3.80x、力成(6239) PE 18.4x / PB 2.76x（同業平均本益比 25.0x、平均股價淨值比 5.25x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「電子與精密製造業」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。 【官方採樣同業估值】對標同業：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均本益比 25.2x、平均股價淨值比 8.90x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「半導體業」。AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。 【官方採樣同業估值】對標同業：台積電(2330) PE 23.5x / PB 8.56x、日月光投控(3711) PE 32.4x / PB 5.89x、京元電子(2449) PE 25.8x / PB 3.80x、力成(6239) PE 18.4x / PB 2.76x（同業平均本益比 25.0x、平均股價淨值比 5.25x）。"
           },
           {
             "step_num": "觀點 2",
             "title": "怎麼看這個股？（英柏得 核心業務、成長動能 ＆ 獲利護城河）",
             "bullets": [
-              "【主要業務定位】商品銷售99.23%、勞務及其他營業收入0.77% (2025年)。",
+              "【主要業務定位】工業級快閃記憶體模組、工業級快閃記憶體控制器與方案。",
               "【營收與獲利體質】營收爆發力強勁（單月年增 38.17%、累計年增 230.77%）；高毛利護城河（毛利率 52.08%、營益率 31.16%）；競拍釋出總張數為 2,254 張（籌碼供給適中）。最新毛利率 52.08%、營益率 31.16%、近期累計 EPS 8.95 元 (近4季累計)。",
-              "【近期營運催化劑】工規SSD占比升，英柏得看明年進一步成長- 新聞；掌握 AI 晶片測試與日系航太專案！英柏得科技預計 12 月中掛牌上市。"
+              "【近期營運催化劑】掌握 AI 晶片測試與日系航太專案！英柏得科技預計 12 月中掛牌上市；英柏得董事會決議辦理初上市前現增313萬股案，暫定每股60元。"
             ],
-            "detail": "【主要業務定位】商品銷售99.23%、勞務及其他營業收入0.77% (2025年)。 【營收與獲利體質】營收爆發力強勁（單月年增 38.17%、累計年增 230.77%）；高毛利護城河（毛利率 52.08%、營益率 31.16%）；競拍釋出總張數為 2,254 張（籌碼供給適中）。最新毛利率 52.08%、營益率 31.16%、近期累計 EPS 8.95 元 (近4季累計)。 【近期營運催化劑】工規SSD占比升，英柏得看明年進一步成長- 新聞；掌握 AI 晶片測試與日系航太專案！英柏得科技預計 12 月中掛牌上市。"
+            "detail": "【主要業務定位】工業級快閃記憶體模組、工業級快閃記憶體控制器與方案。 【營收與獲利體質】營收爆發力強勁（單月年增 38.17%、累計年增 230.77%）；高毛利護城河（毛利率 52.08%、營益率 31.16%）；競拍釋出總張數為 2,254 張（籌碼供給適中）。最新毛利率 52.08%、營益率 31.16%、近期累計 EPS 8.95 元 (近4季累計)。 【近期營運催化劑】掌握 AI 晶片測試與日系航太專案！英柏得科技預計 12 月中掛牌上市；英柏得董事會決議辦理初上市前現增313萬股案，暫定每股60元。"
           },
           {
             "step_num": "觀點 3",
             "title": "為什麼這樣投？（定價安全邊際 ＆ 16 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。",
-              "【個股定價錨點與安全邊際】競拍底價 36.0 元 ｜ 暫定承銷價 42.5 元 ｜ 同業 PE 合理估值中位數 225.5 元 ｜ 對比興櫃/二級市場最新市價 68.1 元（較底價溢價 +89.2%），本檔最高出價防線（Hard Cap）設於 62.7 元（含費成本 65.52 元/股）。",
-              "【100 萬預算配置結論】最適投標總張數【16 張】（A單 63.38 元 ／ B單 60.26 元 ／ C單 58.12 元），加權含費總成本 63.85 元/股，預估潛在總淨利 NT$ +63,205 元（淨報酬率 +6.2%）。"
+              "【個股定價錨點與安全邊際】競拍底價 36.0 元 ｜ 暫定承銷價 42.5 元 ｜ 同業 PE 合理估值中位數 223.7 元 ｜ 對比興櫃/二級市場最新市價 67.3 元（較底價溢價 +86.9%），本檔最高出價防線（Hard Cap）設於 61.9 元（含費成本 64.69 元/股）。",
+              "【100 萬預算配置結論】最適投標總張數【16 張】（A單 62.38 元 ／ B單 60.26 元 ／ C單 57.12 元），加權含費總成本 63.26 元/股，預估潛在總淨利 NT$ +59,866 元（淨報酬率 +5.9%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 36.0 元 ｜ 暫定承銷價 42.5 元 ｜ 同業 PE 合理估值中位數 225.5 元 ｜ 對比興櫃/二級市場最新市價 68.1 元（較底價溢價 +89.2%），本檔最高出價防線（Hard Cap）設於 62.7 元（含費成本 65.52 元/股）。 【100 萬預算配置結論】最適投標總張數【16 張】（A單 63.38 元 ／ B單 60.26 元 ／ C單 58.12 元），加權含費總成本 63.85 元/股，預估潛在總淨利 NT$ +63,205 元（淨報酬率 +6.2%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 36.0 元 ｜ 暫定承銷價 42.5 元 ｜ 同業 PE 合理估值中位數 223.7 元 ｜ 對比興櫃/二級市場最新市價 67.3 元（較底價溢價 +86.9%），本檔最高出價防線（Hard Cap）設於 61.9 元（含費成本 64.69 元/股）。 【100 萬預算配置結論】最適投標總張數【16 張】（A單 62.38 元 ／ B單 60.26 元 ／ C單 57.12 元），加權含費總成本 63.26 元/股，預估潛在總淨利 NT$ +59,866 元（淨報酬率 +5.9%）。"
           }
         ]
       },
       "summary_overview": "【英柏得 (7843)】為集中交易市場之「初上市」競拍案，由宏遠證券主辦。本次競拍數量共 2,254 張，最低投標底價為 36 元（每標單最低預估保證金加處理費約 NT$ 18,400 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 MoneyDJ、TechNews 科技新報、CMoney 等共 5 則近期新聞焦點：(1) 工規SSD占比升，英柏得看明年進一步成長- 新聞（MoneyDJ）；(2) 掌握 AI 晶片測試與日系航太專案！英柏得科技預計 12 月中掛牌上市（TechNews 科技新報）；(3) 英柏得明年營運拚續創高；看好工業機器人儲存商機- 股市爆料同學會（CMoney）；(4) 英柏得董事會決議辦理初上市前現增313萬股案，暫定每股60元（台視全球資訊網）。",
+      "summary_news_digest": "綜合 TechNews 科技新報、台視全球資訊網、富聯網 等共 5 則近期新聞焦點：(1) 掌握 AI 晶片測試與日系航太專案！英柏得科技預計 12 月中掛牌上市（TechNews 科技新報）；(2) 英柏得董事會決議辦理初上市前現增313萬股案，暫定每股60元（台視全球資訊網）；(3) 興櫃：證交所通過英柏得(7843)上市申請案，今年上半年EPS 6.36元（富聯網）；(4) 證交所：英柏得送件申請上市| 個股情報| 股市（UDN）。",
       "summary_mode": "extractive",
-      "change_badge": "🆕 新增競拍標的"
+      "change_badge": "🔔 狀態變動：即將開始投標 ➔ 投標進行中"
     },
     {
       "security_name": "貝爾威勒",
@@ -1534,10 +1545,10 @@
       "underwriter": "元大",
       "award_fee_rate": "5",
       "total_award_amount": "0",
-      "status_code": "upcoming",
-      "status_label": "即將開始投標",
-      "days_left": 1,
-      "countdown_text": "距離開始投標還有 1 天",
+      "status_code": "bidding",
+      "status_label": "投標進行中",
+      "days_left": 4,
+      "countdown_text": "距離截標還有 4 天",
       "estimated_min_bid_value": 409230,
       "estimated_min_margin": 205015,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -1547,11 +1558,11 @@
       "company_profile": {
         "base_code": "7861",
         "base_name": "貝爾威勒",
-        "official_industry": "",
-        "industry": "電子零組件與伺服器",
-        "business_scope": "連接器59.24%、線束30.81%、其他9.94% (2024年)",
-        "revenue_mix": "連接器59.24%、線束30.81%、其他9.94% (2024年)",
-        "capital_text": "",
+        "official_industry": "電子零組件業",
+        "industry": "電子零組件業（電子零組件與伺服器）",
+        "business_scope": "經營各式電腦、電子及通訊產品有關之電子連接器之銷售",
+        "revenue_mix": "線束59.40%、連接器33.30%、其他7.31% (2025年)",
+        "capital_text": "6.46 億元",
         "chairman": "徐瑞瑛",
         "founded_date": "96/07/16",
         "website": "https://www.bellwether-corp.com/",
@@ -1574,10 +1585,10 @@
         "latest_quarter_net_income": "7.60 億元",
         "latest_quarter_eps": "11.77 元",
         "recent_4q_eps": "40.93 元 (近4季累計)",
-        "summary_text": "【所屬產業】貝爾威勒（7861）隸屬於「電子零組件與伺服器」\n【主要業務】連接器59.24%、線束30.81%、其他9.94% (2024年)\n【營收規模】最新 (115/10) 單月營收 7.52 億元（年增 65.60%） ｜ 累計營收 83.50 億元（年增 123.20%） ｜ 最新季報 (115.3Q) 單季營收 25.60 億元、稅後淨利 7.60 億元\n【利潤率指標 (115.3Q)】毛利率 55.89% ｜ 營益率 38.09% ｜ 稅前淨利率 37.88% ｜ ROE 18.59%\n【每股獲利與淨值】最新單季 EPS 11.77 元 ｜ 近四季累計 EPS 40.93 元 (近4季累計) ｜ 每股淨值 69.33 元",
+        "summary_text": "【所屬產業】貝爾威勒（7861）隸屬於「電子零組件業（電子零組件與伺服器）」\n【主要業務】經營各式電腦、電子及通訊產品有關之電子連接器之銷售\n【營收規模】最新 (115/10) 單月營收 7.52 億元（年增 65.60%） ｜ 累計營收 83.50 億元（年增 123.20%） ｜ 最新季報 (115.3Q) 單季營收 25.60 億元、稅後淨利 7.60 億元\n【利潤率指標 (115.3Q)】毛利率 55.89% ｜ 營益率 38.09% ｜ 稅前淨利率 37.88% ｜ ROE 18.59%\n【每股獲利與淨值】最新單季 EPS 11.77 元 ｜ 近四季累計 EPS 40.93 元 (近4季累計) ｜ 每股淨值 69.33 元",
         "summary_lines": [
-          "【所屬產業】貝爾威勒（7861）隸屬於「電子零組件與伺服器」",
-          "【主要業務】連接器59.24%、線束30.81%、其他9.94% (2024年)",
+          "【所屬產業】貝爾威勒（7861）隸屬於「電子零組件業（電子零組件與伺服器）」",
+          "【主要業務】經營各式電腦、電子及通訊產品有關之電子連接器之銷售",
           "【營收規模】最新 (115/10) 單月營收 7.52 億元（年增 65.60%） ｜ 累計營收 83.50 億元（年增 123.20%） ｜ 最新季報 (115.3Q) 單季營收 25.60 億元、稅後淨利 7.60 億元",
           "【利潤率指標 (115.3Q)】毛利率 55.89% ｜ 營益率 38.09% ｜ 稅前淨利率 37.88% ｜ ROE 18.59%",
           "【每股獲利與淨值】最新單季 EPS 11.77 元 ｜ 近四季累計 EPS 40.93 元 (近4季累計) ｜ 每股淨值 69.33 元"
@@ -1585,43 +1596,43 @@
       },
       "news": [
         {
-          "title": "7861 貝爾威勒- 近期貝爾威勒股價表現較疲弱、未能跟上大盤反彈，貝爾姐姐認為主... - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kUUFGUHBlc0s3RnVMYVJkejhwZVA1dWs5T3pGWE5oMWlYMWN0d3F4MHFULWFLUUJFVG84LWpETFBia1phMC1Ya2xDbFZNVzRIUm91Q1JTSU0?oc=5",
+          "title": "7861 貝爾威勒- 這裡只摘錄先探雜誌的一小段內容與標題跟大家分享：「若新開發的... - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hQk96NzF4V2Z6bEZ6SXA4LVc4bnJnRHF3bktGLXhGZzZhTDZZVFhzWGJGR2szX1gwckVoQlEyUU1uYnpFVW5IT2o0N05vWGVVNjMtX3hyZlU?oc=5",
           "source": "CMoney",
-          "published_at": "2026/12/01 22:48",
-          "sort_time": "2026-12-01T22:48:56+08:00",
+          "published_at": "2026/12/02 20:14",
+          "sort_time": "2026-12-02T20:14:26+08:00",
           "snippet": ""
         },
         {
-          "title": "新股掛牌》AI伺服器供電需求增，高階連接器廠貝爾威勒擬12月18日上市！前三季EPS 34.61元，12月3日競拍、承銷價暫定532元 | 魏鑫陽 | 財經",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tLWJRS1ZyTWIzZXNWTGNmRV9RakJCSGNpZGpueEJtNWQ0TzFLRnZGaEQ1VUFaZ19KT3I4NHlTTlhXSk4zRGNZZUtSTVZmZw?oc=5",
-          "source": "Storm.mg",
-          "published_at": "2026/12/01 22:39",
-          "sort_time": "2026-12-01T22:39:00+08:00",
+          "title": "年底新股抽籤紅包來了！下周7檔齊發 抽中貝爾威勒有望賺逾10萬元",
+          "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQUGg2NjZFT2NpR2V2aUNJcGlsU0JxTC1wRU9NZERzcjRwOVpEVURmaGVRcjR0VDZlbjAzM2dPakMtVkZuTlFOQ0tpN3VCNnJyRGRCWjNOemg4TFRFTWJXZG9EbmVOR3l2ZWgzSnV3V1lwUEZVeWV3MWNTbTQ1SFpmZHZtQ0loSkxRX19TY1dkY3hBOE52NEstd1FJZjJmdXhPaUNOSlpELWItTnhWd0lvckgxeTdRUkpNV3pEVWJ5Y2hUclMtbThyandJam5DUG0yQ09EOTl2Y3ZyYWJHa1gwOEhqUzNJUGxKWWc0UE1kM2ZjWkVxZXF1WGctVW1zRGVvY2FIWlVpRDJPMk0xVDRDNDd4aEJ5dFVhbTFCUVNlak9va0o0Rzl0Zl9HVE1yM0VZMDRITFI4V1RubGJmcWJ0Qml1OXliVUZVOEFEcERTSmg4VnBfeHFlUjBNUUl1MXBWbnRSelkyU1Z5S1ZkckFELUl5UUY3OGhhUnNGRFRHMThmdDNYNy1rZ2N2bnVhR2k0QzRJbkhoWXhwa1VIcHpOS3QyRWducEJYblAtUHBXQ00?oc=5",
+          "source": "Yahoo股市",
+          "published_at": "2026/12/02 17:40",
+          "sort_time": "2026-12-02T17:40:05+08:00",
           "snippet": ""
         },
         {
-          "title": "AI伺服器點火！貝爾威勒12/18掛牌上市 申購價暫定532元",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5ZVE1YldvcFZiYXBFczRNZEF6WnIyNTRJOVZFSC1mLXhMdFBQWVZXUkdYS09FdnJMeW9PRkJaQV9Oa0xlVEZRRXB0SFA4RWc?oc=5",
-          "source": "TVBS新聞",
-          "published_at": "2026/12/01 15:24",
-          "sort_time": "2026-12-01T15:24:00+08:00",
+          "title": "貝爾威勒預計12/18掛牌上市 明年營收估成長3成",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XdElRRUw4VTVtdHJPU19jNGxFTG1jNXlSNjFrNlBWdWJtVUhMNDc4enhHSUNkc0RrT044UUZRcEZEWXNvcmVyYzlHclZoMXc?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026/12/02 08:30",
+          "sort_time": "2026-12-02T08:30:07+08:00",
+          "snippet": "鉅亨網 貝爾威勒轉上市 承銷價532元 工商時報 貝爾威勒3日啟動競拍 預計18日掛牌上市 ETtoday財經雲 貝爾威勒前3季每股賺34.61元預計12/18掛牌上市| 證券 中央社 CNA 貝爾威勒明年營收成長三成起跳；光通訊期彎道超車 Yahoo股市 貝爾威勒攻EBO 18日上市 瞄準擴展光束光學技術 經濟日報 AI 電力引爆大電流連接器剛需！貝爾威勒 12/3 以底價 409.23 元啟動競拍 TechNews 科技新報 前3季狂賺34.61元！貝爾威勒12月18日掛牌上市 承銷價暫定532元 三立新聞 貝爾威勒明年業績將成長三成以上 大電流與 EBO 雙箭齊發 經濟日報 貝爾威勒轉上市 承銷價532元 中時新聞網"
+        },
+        {
+          "title": "貝爾威勒攻EBO！18日上市 瞄準擴展光束光學技術",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jWFRvZ0d0NEZDM2VwNC1CZUJvbVNWV0haZ2VZcjJlc0ZrTm41N2R1cjFENW5rdmtMOGx6T1hqUmtDQTcwLVRnMHZ1UlRiMnV00gFWQVVfeXFMTlRyQWV2RUtwZ0tJZlhkZUQ2OU15NTdob1hGenB6anJIN0stSktGelFCZWZTMUJrdC1tVjJvRHNuc0JVbWI4QVAwTFlVV1BDRktxYThVbHc?oc=5",
+          "source": "UDN",
+          "published_at": "2026/12/01 23:52",
+          "sort_time": "2026-12-01T23:52:14+08:00",
           "snippet": ""
         },
         {
-          "title": "貝爾威勒12/18掛牌上市 AI雙引擎帶動成長",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4b2pkM3VSNXlsbEh6Q2wwb05ZNkVRbUlJWHRLQ3pCQ0o1S3VadVY1RjVoUVJGbzhkSjhDb1g1bDJNVGhMU2o0c3lZNEdQSDZaSXNHek44WVk?oc=5",
-          "source": "自由時報",
-          "published_at": "2026/12/01 15:05",
-          "sort_time": "2026-12-01T15:05:12+08:00",
-          "snippet": "自由時報 貝爾威勒攻EBO 18日上市 瞄準擴展光束光學技術 經濟日報 貝爾威勒前3季每股賺34.61元預計12/18掛牌上市| 證券 中央社 CNA 貝爾威勒明年營收成長三成起跳；光通訊期彎道超車- 新聞 MoneyDJ AI 電力引爆大電流連接器剛需！貝爾威勒 12/3 以底價 409.23 元啟動競拍 TechNews 科技新報 貝爾威勒前3季每股賺34.61元 預計12/18掛牌上市 聚財網 連接器廠添新兵！貝爾威勒12/18上市承銷價532元、布局光模組 | 太報 LINE TODAY AI伺服器點火！貝爾威勒12/18掛牌上市 申購價暫定532元 TVBS 貝爾威勒明年業績將成長三成以上 大電流與EBO雙箭齊發 UDN"
-        },
-        {
-          "title": "連接器廠添新兵！貝爾威勒12/18上市承銷價532元、布局光模組| 財經焦點",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sZE9leVFPcEwtOXJ2eTE4eURhRnJ6YkZ5Vzh6QWtJNG03WEQtcFM0U2swN1NncHVWa3BHa2pvelRzcE1hODBDODNPeXRHOF9VWkRwX2RLSVBmWEJL?oc=5",
-          "source": "太報 TaiSounds",
-          "published_at": "2026/12/01 15:04",
-          "sort_time": "2026-12-01T15:04:03+08:00",
+          "title": "貝爾威勒明年營收成長三成起跳；光通訊期彎道超車",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYUtQTlZHWEV4WGg5ZlI5d09OZnNFWGJwcXJ4S3o1bXdGRUJ6YjQyb21nenBFRkdWc1JFUVlaT0JvSmZ5U1lVWWIzOUkxbHJHdlc3b2VjNGF3c0RmYWlyMXpqeG5FOWp0b1dLSVBCQTdQSldWcVhPLXdwcWNNRG9VWHVCOE5Kd2dvNU5Dd055SDlJc3ZhdWRkSFRBZnc?oc=5",
+          "source": "台視全球資訊網",
+          "published_at": "2026/12/01 19:02",
+          "sort_time": "2026-12-01T19:02:23+08:00",
           "snippet": ""
         }
       ],
@@ -1633,13 +1644,13 @@
         "estimated_underwriting_price": 532.0,
         "underwriting_price_is_exact": true,
         "annualized_eps_label": "40.93 元（近四季累計實際 EPS）",
-        "pe_range_label": "11.3x ~ 35.0x",
-        "pe_fair_low": 462.5,
-        "pe_fair_mid": 1031.4,
-        "pe_fair_high": 1432.5,
+        "pe_range_label": "11.2x ~ 33.8x",
+        "pe_fair_low": 458.4,
+        "pe_fair_mid": 990.5,
+        "pe_fair_high": 1383.4,
         "consensus_low": 532.0,
-        "consensus_mid": 732.8,
-        "consensus_high": 1031.4,
+        "consensus_mid": 672.4,
+        "consensus_high": 990.5,
         "suggested_bid_low": 539.8,
         "suggested_bid_high": 584.2,
         "factset": {
@@ -1667,7 +1678,7 @@
               "title": "貝爾威勒將轉上市 前三季EPS 34.61元創新高｜新聞快訊｜豐雲學堂 - 永豐金證券",
               "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BZXRHNzEzbUVNdk03Zi1qckZBQkUxV0EzeGR1bXJmeUF2YVZUbnpPRVFRREdRSkZMOXlXUE9rZzFFMHVsYkFacWgtWU1zVHh5REp1YVdCamZSZjlMOXFUbWVac1ZrLWdhaEdFcm8wcWplb3VQRVE?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
-              "published_at": "Sun, 15 Nov 2026"
+              "published_at": "Mon, 16 Nov 2026"
             },
             {
               "title": "貝爾威勒明年業績將成長三成以上 大電流與 EBO 雙箭齊發｜新聞快訊｜豐雲學堂 - 永豐金證券",
@@ -1676,16 +1687,16 @@
               "published_at": "Mon, 30 Nov 2026"
             },
             {
-              "title": "貝爾威勒前3季每股賺34.61元 看好AIDC新技術升級趨勢｜新聞快訊｜豐雲學堂 - 永豐金證券",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CQ3FXTk5qUTNFREp6UkxwNjNYdm5HMmRWbVFURE02NGw2RlpkUE5ESE1lLWlNV2I3M0hQNVhhel9CUU1lcHgxY1lBTXBDM242Ukd1c2M1dEh5dnF1WnpuUFNZX0RyZWRnRGcySVVBNWZzV04tZ2c?oc=5",
+              "title": "貝爾威勒攻EBO 18日上市 瞄準擴展光束光學技術｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oUmk3cVB4SEYwblV1QmpQVTBZQ3NJRmFNdlZSMWVtN3JQSnFwVjJtVElDdWEyNnVGTE96NC1lS1FrRDVYNUVlaEV0ZWRkSThHNlJJZENQSXkyOWtTaXFXNVJuVWpyYWdvSHJiZ083bkdyQzJuUkE?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
-              "published_at": "Sun, 15 Nov 2026"
+              "published_at": "Tue, 01 Dec 2026"
             },
             {
-              "title": "《興櫃股》貝爾威勒上市前現增發行8600張 募資逾66億元｜新聞快訊｜豐雲學堂 - 永豐金證券",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Fd19laFBQNldOVURIay1hQmFsaHRZSXoybjBhdWZlZnlQcEI1Vld0TXE5MUdxY2szbDU0eU4xNlBDUnhuZTNmZ0U2cFB2WmpBMkFRYlZfeVJkVDhISVV0RTZCSlloRkRaWmQtT1dCVF9BRFJYREE?oc=5",
+              "title": "貝爾威勒布局800V與EBO 迎接AI資料中心升級｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MeXVlWVo3ejZKSXl3dm9TRlJwV280alpkX3V4alV1S2NVSk1EUnZmNFNFcFFjQ2J0a3VGN1dlTGR5OWk3TF9qQ1BKNDRGN1hhRlJuWGRYNkhkTUdYUnp6VVBGRkFVSkNYdlVSWUZoREdiUC1yeEE?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
-              "published_at": "Wed, 21 Oct 2026"
+              "published_at": "Tue, 17 Nov 2026"
             },
             {
               "title": "7861貝爾威勒整股現價565｜豐雲學堂 2026 年 11 月 19 日 - 永豐金證券",
@@ -1694,32 +1705,34 @@
               "published_at": "Sat, 15 Nov 2025"
             }
           ],
-          "extracted_targets": []
+          "extracted_targets": [
+            532.0
+          ]
         },
         "sector_macro": {
-          "sector_name": "電子零組件與伺服器",
-          "data_date": "1151130",
-          "pe_low": 11.3,
-          "pe_mid": 25.2,
-          "pe_high": 35.0,
-          "avg_pe": 25.2,
-          "avg_pb": 8.9,
-          "avg_yield": 3.72,
+          "sector_name": "電子零組件業（電子零組件與伺服器）",
+          "data_date": "1151202",
+          "pe_low": 11.2,
+          "pe_mid": 24.2,
+          "pe_high": 33.8,
+          "avg_pe": 24.2,
+          "avg_pb": 8.47,
+          "avg_yield": 3.97,
           "sampled_peers": [
-            "台達電(2308) PE 35.0x / PB 9.51x",
-            "廣達(2382) PE 11.3x / PB 3.31x",
-            "研華(2395) PE 31.2x / PB 8.56x",
-            "奇鋐(3017) PE 33.4x / PB 17.71x",
-            "緯穎(6669) PE 15.3x / PB 5.39x"
+            "台達電(2308) PE 33.8x / PB 9.18x",
+            "廣達(2382) PE 11.2x / PB 3.26x",
+            "研華(2395) PE 31.0x / PB 8.49x",
+            "奇鋐(3017) PE 31.3x / PB 16.60x",
+            "緯穎(6669) PE 13.7x / PB 4.83x"
           ],
           "cycle_note": "台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。"
         },
         "methodology_lines": [
           "【MOPS 承銷報告定價依據】主辦承銷商（元大）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 409.23 元，推估暫定公開申購承銷價約 532.0 元。",
           "【二級市場/興櫃即時比價】目前市場參考價為 635.0 元（較競拍底價 409.23 元溢價 +55.2%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 539.8 ～ 584.2 元）。",
-          "【同業本益比估值模型】以滾動年化 EPS 40.93 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（11.3x～35.0x，中位 25.2x）推算，基本面合理價值區間約 462.5 ～ 1432.5 元（中位數 1031.4 元）。",
-          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均 PE 25.2x、平均 PB 8.90x、平均殖利率 3.72%）。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
-          "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
+          "【同業本益比估值模型】以滾動年化 EPS 40.93 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（11.2x～33.8x，中位 24.2x）推算，基本面合理價值區間約 458.4 ～ 1383.4 元（中位數 990.5 元）。",
+          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台達電(2308) PE 33.8x / PB 9.18x、廣達(2382) PE 11.2x / PB 3.26x、研華(2395) PE 31.0x / PB 8.49x、奇鋐(3017) PE 31.3x / PB 16.60x（同業平均 PE 24.2x、平均 PB 8.47x、平均殖利率 3.97%）。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
+          "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告，並從報告中萃取出參考定價：532.0 元（已納入上方共識價格計算）。"
         ]
       },
       "ai_strategy": {
@@ -1768,39 +1781,39 @@
         "reasoning_steps": [
           {
             "step_num": "觀點 1",
-            "title": "怎麼看這產業？（電子零組件與伺服器 景氣位階 ＆ 同業估值對標）",
+            "title": "怎麼看這產業？（電子零組件業（電子零組件與伺服器） 景氣位階 ＆ 同業估值對標）",
             "bullets": [
-              "【產業分類與景氣位階】隸屬於「電子零組件與伺服器」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
-              "【官方採樣同業估值】對標同業：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均本益比 25.2x、平均股價淨值比 8.90x）。"
+              "【產業分類與景氣位階】隸屬於「電子零組件業（電子零組件與伺服器）」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。",
+              "【官方採樣同業估值】對標同業：台達電(2308) PE 33.8x / PB 9.18x、廣達(2382) PE 11.2x / PB 3.26x、研華(2395) PE 31.0x / PB 8.49x、奇鋐(3017) PE 31.3x / PB 16.60x（同業平均本益比 24.2x、平均股價淨值比 8.47x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「電子零組件與伺服器」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。 【官方採樣同業估值】對標同業：台達電(2308) PE 35.0x / PB 9.51x、廣達(2382) PE 11.3x / PB 3.31x、研華(2395) PE 31.2x / PB 8.56x、奇鋐(3017) PE 33.4x / PB 17.71x（同業平均本益比 25.2x、平均股價淨值比 8.90x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「電子零組件業（電子零組件與伺服器）」。台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。 【官方採樣同業估值】對標同業：台達電(2308) PE 33.8x / PB 9.18x、廣達(2382) PE 11.2x / PB 3.26x、研華(2395) PE 31.0x / PB 8.49x、奇鋐(3017) PE 31.3x / PB 16.60x（同業平均本益比 24.2x、平均股價淨值比 8.47x）。"
           },
           {
             "step_num": "觀點 2",
             "title": "怎麼看這個股？（貝爾威勒 核心業務、成長動能 ＆ 獲利護城河）",
             "bullets": [
-              "【主要業務定位】連接器59.24%、線束30.81%、其他9.94% (2024年)。",
+              "【主要業務定位】經營各式電腦、電子及通訊產品有關之電子連接器之銷售。",
               "【營收與獲利體質】營收爆發力強勁（單月年增 65.60%、累計年增 123.20%）；高毛利護城河（毛利率 55.89%、營益率 38.09%）；競拍釋出總張數達 5,856 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 55.89%、營益率 38.09%、近期累計 EPS 40.93 元 (近4季累計)。",
-              "【近期營運催化劑】7861 貝爾威勒- 近期貝爾威勒股價表現較疲弱、未能跟上大盤反彈，貝爾姐姐認為主... - 股市爆料同學會；新股掛牌》AI伺服器供電需求增，高階連接器廠貝爾威勒擬12月18日上市！前三季EPS 34.61元，12月3日競拍、承銷價暫定532元 | 魏鑫陽 | 財經。"
+              "【近期營運催化劑】7861 貝爾威勒- 這裡只摘錄先探雜誌的一小段內容與標題跟大家分享：「若新開發的... - 股市爆料同學會；年底新股抽籤紅包來了！下周7檔齊發 抽中貝爾威勒有望賺逾10萬元。"
             ],
-            "detail": "【主要業務定位】連接器59.24%、線束30.81%、其他9.94% (2024年)。 【營收與獲利體質】營收爆發力強勁（單月年增 65.60%、累計年增 123.20%）；高毛利護城河（毛利率 55.89%、營益率 38.09%）；競拍釋出總張數達 5,856 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 55.89%、營益率 38.09%、近期累計 EPS 40.93 元 (近4季累計)。 【近期營運催化劑】7861 貝爾威勒- 近期貝爾威勒股價表現較疲弱、未能跟上大盤反彈，貝爾姐姐認為主... - 股市爆料同學會；新股掛牌》AI伺服器供電需求增，高階連接器廠貝爾威勒擬12月18日上市！前三季EPS 34.61元，12月3日競拍、承銷價暫定532元 | 魏鑫陽 | 財經。"
+            "detail": "【主要業務定位】經營各式電腦、電子及通訊產品有關之電子連接器之銷售。 【營收與獲利體質】營收爆發力強勁（單月年增 65.60%、累計年增 123.20%）；高毛利護城河（毛利率 55.89%、營益率 38.09%）；競拍釋出總張數達 5,856 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 55.89%、營益率 38.09%、近期累計 EPS 40.93 元 (近4季累計)。 【近期營運催化劑】7861 貝爾威勒- 這裡只摘錄先探雜誌的一小段內容與標題跟大家分享：「若新開發的... - 股市爆料同學會；年底新股抽籤紅包來了！下周7檔齊發 抽中貝爾威勒有望賺逾10萬元。"
           },
           {
             "step_num": "觀點 3",
             "title": "為什麼這樣投？（定價安全邊際 ＆ 2 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。",
-              "【個股定價錨點與安全邊際】競拍底價 409.23 元 ｜ 暫定承銷價 532.0 元 ｜ 同業 PE 合理估值中位數 1031.4 元 ｜ 對比興櫃/二級市場最新市價 635.0 元（較底價溢價 +55.2%），本檔最高出價防線（Hard Cap）設於 584.2 元（含費成本 610.49 元/股）。",
+              "【個股定價錨點與安全邊際】競拍底價 409.23 元 ｜ 暫定承銷價 532.0 元 ｜ 同業 PE 合理估值中位數 990.5 元 ｜ 對比興櫃/二級市場最新市價 635.0 元（較底價溢價 +55.2%），本檔最高出價防線（Hard Cap）設於 584.2 元（含費成本 610.49 元/股）。",
               "【100 萬預算配置結論】最適投標總張數【2 張】（A單 584.68 元 ／ B單 562.26 元 ／ C單 540.12 元），加權含費總成本 599.68 元/股，預估潛在總淨利 NT$ +65,059 元（淨報酬率 +5.4%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 409.23 元 ｜ 暫定承銷價 532.0 元 ｜ 同業 PE 合理估值中位數 1031.4 元 ｜ 對比興櫃/二級市場最新市價 635.0 元（較底價溢價 +55.2%），本檔最高出價防線（Hard Cap）設於 584.2 元（含費成本 610.49 元/股）。 【100 萬預算配置結論】最適投標總張數【2 張】（A單 584.68 元 ／ B單 562.26 元 ／ C單 540.12 元），加權含費總成本 599.68 元/股，預估潛在總淨利 NT$ +65,059 元（淨報酬率 +5.4%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 409.23 元 ｜ 暫定承銷價 532.0 元 ｜ 同業 PE 合理估值中位數 990.5 元 ｜ 對比興櫃/二級市場最新市價 635.0 元（較底價溢價 +55.2%），本檔最高出價防線（Hard Cap）設於 584.2 元（含費成本 610.49 元/股）。 【100 萬預算配置結論】最適投標總張數【2 張】（A單 584.68 元 ／ B單 562.26 元 ／ C單 540.12 元），加權含費總成本 599.68 元/股，預估潛在總淨利 NT$ +65,059 元（淨報酬率 +5.4%）。"
           }
         ]
       },
       "summary_overview": "【貝爾威勒 (7861)】為集中交易市場之「初上市」競拍案，由元大證券主辦。本次競拍數量共 5,856 張，最低投標底價為 409.23 元（每標單最低預估保證金加處理費約 NT$ 205,015 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 CMoney、Storm.mg、TVBS新聞 等共 5 則近期新聞焦點：(1) 7861 貝爾威勒- 近期貝爾威勒股價表現較疲弱、未能跟上大盤反彈，貝爾姐姐認為主... - 股市爆料同學會（CMoney）；(2) 新股掛牌》AI伺服器供電需求增，高階連接器廠貝爾威勒擬12月18日上市！前三季EPS 34.61元，12月3日競拍、承銷價暫定532元 | 魏鑫陽 | 財經（Storm.mg）；(3) AI伺服器點火！貝爾威勒12/18掛牌上市 申購價暫定532元（TVBS新聞）；(4) 貝爾威勒12/18掛牌上市 AI雙引擎帶動成長（自由時報）。",
+      "summary_news_digest": "綜合 CMoney、Yahoo股市、鉅亨網 等共 5 則近期新聞焦點：(1) 7861 貝爾威勒- 這裡只摘錄先探雜誌的一小段內容與標題跟大家分享：「若新開發的... - 股市爆料同學會（CMoney）；(2) 年底新股抽籤紅包來了！下周7檔齊發 抽中貝爾威勒有望賺逾10萬元（Yahoo股市）；(3) 貝爾威勒預計12/18掛牌上市 明年營收估成長3成（鉅亨網）；(4) 貝爾威勒攻EBO！18日上市 瞄準擴展光束光學技術（UDN）。",
       "summary_mode": "extractive",
-      "change_badge": "🆕 新增競拍標的"
+      "change_badge": "🔔 狀態變動：即將開始投標 ➔ 投標進行中"
     },
     {
       "security_name": "登豐",
@@ -1824,10 +1837,10 @@
       "underwriter": "兆豐",
       "award_fee_rate": "5",
       "total_award_amount": "0",
-      "status_code": "upcoming",
-      "status_label": "即將開始投標",
-      "days_left": 1,
-      "countdown_text": "距離開始投標還有 1 天",
+      "status_code": "bidding",
+      "status_label": "投標進行中",
+      "days_left": 4,
+      "countdown_text": "距離截標還有 4 天",
       "estimated_min_bid_value": 16000,
       "estimated_min_margin": 8400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -1875,20 +1888,28 @@
       },
       "news": [
         {
+          "title": "1564張中籤現賺10.3萬！7檔新股下周抽籤「小資族也抽得起」 登豐中籤報酬率逼96%",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NT3N6ZktYQ1NFSU10UDVLTl9WeFN0dVJhXzFTZER6UnhrWVJZMTk5TzJNSktPeGdlNDU2Qm9Vc0o3am5qWUdjdDNISQ?oc=5",
+          "source": "FTNN新聞",
+          "published_at": "2026/12/02 21:54",
+          "sort_time": "2026-12-02T21:54:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "討論牆 | 登豐12/3起競拍；看好整合式電源方案商機",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GeFVTNHN6dXpqTmpwd29MRE16OHFfaUF1SE1TczBJRHU0R2l0VHQ5eGFQNHBTRjB2bFNhNGNIX3hsQTlaYkM2czYtN1JaWUpCWnNrR0lOTDdLWmstX2dvaEZ1S1I?oc=5",
+          "source": "LINE TODAY",
+          "published_at": "2026/12/01 20:09",
+          "sort_time": "2026-12-01T20:09:18+08:00",
+          "snippet": ""
+        },
+        {
           "title": "登豐12/3起競價拍賣　底價每股16元",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OU3Y3YzFTTFZ1NEJiYzlOdnl3ZnltTk5hV0Z1cUt3aVlEN1Vqa1JTRzdROFhDYWdVYTRQY2lZMThSZUxCTzNEek1oQnZMbVVlRUhacmxJUVV6UdIBX0FVX3lxTE9QRnBfcW9qXzVjTGhMc0pRR1hXZkZUeHdBQ0IwZ2hNUl9lekw4OUd0aVM2dFFHV3hMQkEzdVo4MFRnM3FwSDA4WEtyR2ZVTWVKMkp5SUVocXZ2amV0MXRJ?oc=5",
           "source": "經濟日報",
-          "published_at": "2026/12/01 18:13",
-          "sort_time": "2026-12-01T18:13:33+08:00",
+          "published_at": "2026/12/01 18:07",
+          "sort_time": "2026-12-01T18:07:05+08:00",
           "snippet": "登豐12/3起競價拍賣 底價每股16元"
-        },
-        {
-          "title": "《興櫃股》IC設計新兵 登豐上櫃前競拍底價16元",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVlFNNmtvYTF1S21La0p2dFlsOXZUeHRoMVhORlBuQUZoeVNXY3pzZFM2OHVpZkduSm5nRG5QcXl1c0hBSWFGSm9ZQUh2UHlRR2NNREVvX3otbHZqRUtidVQzWXh0ODhqUUdpeGNkeHNqZmdPVWhSdEpYQnZ5c0RpWkc0NGpTdWRt?oc=5",
-          "source": "富聯網",
-          "published_at": "2026/12/01 17:20",
-          "sort_time": "2026-12-01T17:20:00+08:00",
-          "snippet": ""
         },
         {
           "title": "登豐12/3起競拍；看好整合式電源方案商機- 新聞",
@@ -1905,33 +1926,25 @@
           "published_at": "2026/11/30 18:36",
           "sort_time": "2026-11-30T18:36:41+08:00",
           "snippet": ""
-        },
-        {
-          "title": "登豐微電子切入NVIDIA DGX Spark與50系列顯卡 前三季EPS 1.92元毛利率創高",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HYzR5eHBjanJ2cF81dUY3NmN5cmRwZHJtSnpWWGxtUndLV01oQU1pZUJ0NmhkTVpXM3RSa05Ba0hnZUE5YXZra05sakRCQ2s?oc=5",
-          "source": "鉅亨網",
-          "published_at": "2026/11/23 14:50",
-          "sort_time": "2026-11-23T14:50:04+08:00",
-          "snippet": ""
         }
       ],
       "valuation": {
         "min_price": 16.0,
-        "market_price": 40.45,
+        "market_price": 37.0,
         "market_price_source": "Yahoo股市 (7872.TWO)",
-        "spread_to_min_pct": 152.8,
+        "spread_to_min_pct": 131.2,
         "estimated_underwriting_price": 18.9,
         "underwriting_price_is_exact": false,
         "annualized_eps_label": "2.94 元（近四季累計實際 EPS）",
-        "pe_range_label": "18.5x ~ 32.3x",
-        "pe_fair_low": 54.4,
+        "pe_range_label": "18.4x ~ 32.4x",
+        "pe_fair_low": 54.1,
         "pe_fair_mid": 73.5,
-        "pe_fair_high": 95.0,
-        "consensus_low": 40.5,
-        "consensus_mid": 57.0,
+        "pe_fair_high": 95.3,
+        "consensus_low": 37.0,
+        "consensus_mid": 55.2,
         "consensus_high": 73.5,
-        "suggested_bid_low": 34.4,
-        "suggested_bid_high": 37.2,
+        "suggested_bid_low": 31.4,
+        "suggested_bid_high": 34.0,
         "factset": {
           "has_factset": false,
           "target_mean": 0.0,
@@ -1988,27 +2001,27 @@
         },
         "sector_macro": {
           "sector_name": "半導體業",
-          "data_date": "1151130",
-          "pe_low": 18.5,
+          "data_date": "1151202",
+          "pe_low": 18.4,
           "pe_mid": 25.0,
-          "pe_high": 32.3,
+          "pe_high": 32.4,
           "avg_pe": 25.0,
-          "avg_pb": 5.22,
-          "avg_yield": 1.07,
+          "avg_pb": 5.25,
+          "avg_yield": 1.06,
           "sampled_peers": [
-            "台積電(2330) PE 23.2x / PB 8.45x",
-            "日月光投控(3711) PE 32.3x / PB 5.88x",
+            "台積電(2330) PE 23.5x / PB 8.56x",
+            "日月光投控(3711) PE 32.4x / PB 5.89x",
             "京元電子(2449) PE 25.8x / PB 3.80x",
-            "力成(6239) PE 18.5x / PB 2.77x",
-            "創意(3443) PE 113.0x / PB 47.67x"
+            "力成(6239) PE 18.4x / PB 2.76x",
+            "創意(3443) PE 128.9x / PB 54.35x"
           ],
           "cycle_note": "AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。"
         },
         "methodology_lines": [
           "【MOPS 承銷報告定價依據】主辦承銷商（兆豐）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 16.0 元，推估暫定公開申購承銷價約 18.9 元。",
-          "【二級市場/興櫃即時比價】目前市場參考價為 40.45 元（較競拍底價 16.0 元溢價 +152.8%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 34.4 ～ 37.2 元）。",
-          "【同業本益比估值模型】以滾動年化 EPS 2.94 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（18.5x～32.3x，中位 25.0x）推算，基本面合理價值區間約 54.4 ～ 95.0 元（中位數 73.5 元）。",
-          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台積電(2330) PE 23.2x / PB 8.45x、日月光投控(3711) PE 32.3x / PB 5.88x、京元電子(2449) PE 25.8x / PB 3.80x、力成(6239) PE 18.5x / PB 2.77x（同業平均 PE 25.0x、平均 PB 5.22x、平均殖利率 1.07%）。AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。",
+          "【二級市場/興櫃即時比價】目前市場參考價為 37.0 元（較競拍底價 16.0 元溢價 +131.2%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 31.4 ～ 34.0 元）。",
+          "【同業本益比估值模型】以滾動年化 EPS 2.94 元（近四季累計實際 EPS） × 官方採樣同業合理本益比（18.4x～32.4x，中位 25.0x）推算，基本面合理價值區間約 54.1 ～ 95.3 元（中位數 73.5 元）。",
+          "【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：台積電(2330) PE 23.5x / PB 8.56x、日月光投控(3711) PE 32.4x / PB 5.89x、京元電子(2449) PE 25.8x / PB 3.80x、力成(6239) PE 18.4x / PB 2.76x（同業平均 PE 25.0x、平均 PB 5.25x、平均殖利率 1.06%）。AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。",
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
@@ -2016,56 +2029,56 @@
         "budget_twd": 1000000,
         "heat_level": "⚡ 中高熱度攻守兼備型",
         "heat_score": 66,
-        "target_ref_price": 40.45,
-        "target_ref_label": "興櫃/二級市場最新市價 40.45 元",
-        "hard_cap_price": 37.2,
-        "hard_cap_with_fee": 38.87,
-        "total_lots": 26,
-        "weighted_avg_bid": 35.99,
-        "weighted_all_in_cost": 37.65,
-        "total_initial_margin_twd": 469010,
-        "total_settlement_twd": 978923,
-        "total_est_profit_twd": 68149,
-        "total_roi_pct": 7.0,
+        "target_ref_price": 37.0,
+        "target_ref_label": "興櫃/二級市場最新市價 37.0 元",
+        "hard_cap_price": 34.0,
+        "hard_cap_with_fee": 35.53,
+        "total_lots": 29,
+        "weighted_avg_bid": 32.98,
+        "weighted_all_in_cost": 34.5,
+        "total_initial_margin_twd": 479390,
+        "total_settlement_twd": 1000617,
+        "total_est_profit_twd": 67663,
+        "total_roi_pct": 6.8,
         "tranches": [
           {
             "tranche_name": "A 單【必中核心單】",
             "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
-            "bid_price": 37.38,
-            "all_in_cost_per_share": 39.12,
-            "lots": 7,
-            "bid_principal_twd": 261660,
-            "win_fee_twd": 12175,
-            "initial_margin_twd": 131230,
-            "settlement_twd": 273835,
-            "est_net_profit_twd": 8069,
-            "est_roi_pct": 2.9
+            "bid_price": 34.38,
+            "all_in_cost_per_share": 35.98,
+            "lots": 8,
+            "bid_principal_twd": 275040,
+            "win_fee_twd": 12777,
+            "initial_margin_twd": 137920,
+            "settlement_twd": 287817,
+            "est_net_profit_twd": 6881,
+            "est_roi_pct": 2.4
           },
           {
             "tranche_name": "B 單【主戰中樞單】",
             "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
-            "bid_price": 36.26,
-            "all_in_cost_per_share": 37.92,
-            "lots": 12,
-            "bid_principal_twd": 435120,
-            "win_fee_twd": 19980,
-            "initial_margin_twd": 217960,
-            "settlement_twd": 455100,
-            "est_net_profit_twd": 28164,
-            "est_roi_pct": 6.2
+            "bid_price": 33.26,
+            "all_in_cost_per_share": 34.79,
+            "lots": 13,
+            "bid_principal_twd": 432380,
+            "win_fee_twd": 19857,
+            "initial_margin_twd": 216590,
+            "settlement_twd": 452237,
+            "est_net_profit_twd": 26647,
+            "est_roi_pct": 5.9
           },
           {
             "tranche_name": "C 單【低接狙擊單】",
             "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
-            "bid_price": 34.12,
-            "all_in_cost_per_share": 35.71,
-            "lots": 7,
-            "bid_principal_twd": 238840,
-            "win_fee_twd": 11148,
-            "initial_margin_twd": 119820,
-            "settlement_twd": 249988,
-            "est_net_profit_twd": 31916,
-            "est_roi_pct": 12.8
+            "bid_price": 31.12,
+            "all_in_cost_per_share": 32.57,
+            "lots": 8,
+            "bid_principal_twd": 248960,
+            "win_fee_twd": 11603,
+            "initial_margin_twd": 124880,
+            "settlement_twd": 260563,
+            "est_net_profit_twd": 34135,
+            "est_roi_pct": 13.1
           }
         ],
         "reasoning_steps": [
@@ -2074,9 +2087,9 @@
             "title": "怎麼看這產業？（半導體設備與材料 景氣位階 ＆ 同業估值對標）",
             "bullets": [
               "【產業分類與景氣位階】隸屬於「半導體設備與材料」。AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。",
-              "【官方採樣同業估值】對標同業：台積電(2330) PE 23.2x / PB 8.45x、日月光投控(3711) PE 32.3x / PB 5.88x、京元電子(2449) PE 25.8x / PB 3.80x、力成(6239) PE 18.5x / PB 2.77x（同業平均本益比 25.0x、平均股價淨值比 5.22x）。"
+              "【官方採樣同業估值】對標同業：台積電(2330) PE 23.5x / PB 8.56x、日月光投控(3711) PE 32.4x / PB 5.89x、京元電子(2449) PE 25.8x / PB 3.80x、力成(6239) PE 18.4x / PB 2.76x（同業平均本益比 25.0x、平均股價淨值比 5.25x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「半導體設備與材料」。AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。 【官方採樣同業估值】對標同業：台積電(2330) PE 23.2x / PB 8.45x、日月光投控(3711) PE 32.3x / PB 5.88x、京元電子(2449) PE 25.8x / PB 3.80x、力成(6239) PE 18.5x / PB 2.77x（同業平均本益比 25.0x、平均股價淨值比 5.22x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「半導體設備與材料」。AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。 【官方採樣同業估值】對標同業：台積電(2330) PE 23.5x / PB 8.56x、日月光投控(3711) PE 32.4x / PB 5.89x、京元電子(2449) PE 25.8x / PB 3.80x、力成(6239) PE 18.4x / PB 2.76x（同業平均本益比 25.0x、平均股價淨值比 5.25x）。"
           },
           {
             "step_num": "觀點 2",
@@ -2084,26 +2097,26 @@
             "bullets": [
               "【主要業務定位】電源管理積體電路(IC)75.00%、功率元件模組25.00% (2025年)。",
               "【營收與獲利體質】近期營收動能較溫和（單月年增 -46.20%），出價宜嚴守安全邊際；利潤率結構穩健（毛利率 24.10%）；競拍釋出籌碼僅 2,028 張（供給偏少，法人與大戶搶標易推升得標均價）。最新毛利率 24.10%、營益率 6.52%、近期累計 EPS 2.94 元 (近4季累計)。",
-              "【近期營運催化劑】登豐12/3起競價拍賣　底價每股16元；《興櫃股》IC設計新兵 登豐上櫃前競拍底價16元。"
+              "【近期營運催化劑】1564張中籤現賺10.3萬！7檔新股下周抽籤「小資族也抽得起」 登豐中籤報酬率逼96%；討論牆 | 登豐12/3起競拍；看好整合式電源方案商機。"
             ],
-            "detail": "【主要業務定位】電源管理積體電路(IC)75.00%、功率元件模組25.00% (2025年)。 【營收與獲利體質】近期營收動能較溫和（單月年增 -46.20%），出價宜嚴守安全邊際；利潤率結構穩健（毛利率 24.10%）；競拍釋出籌碼僅 2,028 張（供給偏少，法人與大戶搶標易推升得標均價）。最新毛利率 24.10%、營益率 6.52%、近期累計 EPS 2.94 元 (近4季累計)。 【近期營運催化劑】登豐12/3起競價拍賣　底價每股16元；《興櫃股》IC設計新兵 登豐上櫃前競拍底價16元。"
+            "detail": "【主要業務定位】電源管理積體電路(IC)75.00%、功率元件模組25.00% (2025年)。 【營收與獲利體質】近期營收動能較溫和（單月年增 -46.20%），出價宜嚴守安全邊際；利潤率結構穩健（毛利率 24.10%）；競拍釋出籌碼僅 2,028 張（供給偏少，法人與大戶搶標易推升得標均價）。最新毛利率 24.10%、營益率 6.52%、近期累計 EPS 2.94 元 (近4季累計)。 【近期營運催化劑】1564張中籤現賺10.3萬！7檔新股下周抽籤「小資族也抽得起」 登豐中籤報酬率逼96%；討論牆 | 登豐12/3起競拍；看好整合式電源方案商機。"
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 26 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 29 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
-              "【個股定價錨點與安全邊際】競拍底價 16.0 元 ｜ 暫定承銷價 18.9 元 ｜ 同業 PE 合理估值中位數 73.5 元 ｜ 對比興櫃/二級市場最新市價 40.45 元（較底價溢價 +152.8%），本檔最高出價防線（Hard Cap）設於 37.2 元（含費成本 38.87 元/股）。",
-              "【100 萬預算配置結論】最適投標總張數【26 張】（A單 37.38 元 ／ B單 36.26 元 ／ C單 34.12 元），加權含費總成本 37.65 元/股，預估潛在總淨利 NT$ +68,149 元（淨報酬率 +7.0%）。"
+              "【個股定價錨點與安全邊際】競拍底價 16.0 元 ｜ 暫定承銷價 18.9 元 ｜ 同業 PE 合理估值中位數 73.5 元 ｜ 對比興櫃/二級市場最新市價 37.0 元（較底價溢價 +131.2%），本檔最高出價防線（Hard Cap）設於 34.0 元（含費成本 35.53 元/股）。",
+              "【100 萬預算配置結論】最適投標總張數【29 張】（A單 34.38 元 ／ B單 33.26 元 ／ C單 31.12 元），加權含費總成本 34.5 元/股，預估潛在總淨利 NT$ +67,663 元（淨報酬率 +6.8%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 16.0 元 ｜ 暫定承銷價 18.9 元 ｜ 同業 PE 合理估值中位數 73.5 元 ｜ 對比興櫃/二級市場最新市價 40.45 元（較底價溢價 +152.8%），本檔最高出價防線（Hard Cap）設於 37.2 元（含費成本 38.87 元/股）。 【100 萬預算配置結論】最適投標總張數【26 張】（A單 37.38 元 ／ B單 36.26 元 ／ C單 34.12 元），加權含費總成本 37.65 元/股，預估潛在總淨利 NT$ +68,149 元（淨報酬率 +7.0%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 16.0 元 ｜ 暫定承銷價 18.9 元 ｜ 同業 PE 合理估值中位數 73.5 元 ｜ 對比興櫃/二級市場最新市價 37.0 元（較底價溢價 +131.2%），本檔最高出價防線（Hard Cap）設於 34.0 元（含費成本 35.53 元/股）。 【100 萬預算配置結論】最適投標總張數【29 張】（A單 34.38 元 ／ B單 33.26 元 ／ C單 31.12 元），加權含費總成本 34.5 元/股，預估潛在總淨利 NT$ +67,663 元（淨報酬率 +6.8%）。"
           }
         ]
       },
       "summary_overview": "【登豐 (7872)】為櫃檯買賣之「初上櫃」競拍案，由兆豐證券主辦。本次競拍數量共 2,028 張，最低投標底價為 16 元（每標單最低預估保證金加處理費約 NT$ 8,400 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 經濟日報、富聯網、MoneyDJ 等共 5 則近期新聞焦點：(1) 登豐12/3起競價拍賣　底價每股16元（經濟日報）；(2) 《興櫃股》IC設計新兵 登豐上櫃前競拍底價16元（富聯網）；(3) 登豐12/3起競拍；看好整合式電源方案商機- 新聞（MoneyDJ）；(4) 登豐初上櫃前現增282萬股、每股發行價格暫定18.88元，公開申購期間12/8~10（台視全球資訊網）。",
+      "summary_news_digest": "綜合 FTNN新聞、LINE TODAY、經濟日報 等共 5 則近期新聞焦點：(1) 1564張中籤現賺10.3萬！7檔新股下周抽籤「小資族也抽得起」 登豐中籤報酬率逼96%（FTNN新聞）；(2) 討論牆 | 登豐12/3起競拍；看好整合式電源方案商機（LINE TODAY）；(3) 登豐12/3起競價拍賣　底價每股16元（經濟日報）；(4) 登豐12/3起競拍；看好整合式電源方案商機- 新聞（MoneyDJ）。",
       "summary_mode": "extractive",
-      "change_badge": "🆕 新增競拍標的"
+      "change_badge": "🔔 狀態變動：即將開始投標 ➔ 投標進行中"
     }
   ],
   "recipients": [
@@ -2114,42 +2127,51 @@
   ],
   "changes": {
     "has_changes": true,
-    "new_items": [
+    "new_items": [],
+    "status_changed_items": [
       {
         "security_code": "7801",
         "security_name": "華芸科技",
-        "status_label": "即將開始投標"
+        "old_status_code": "upcoming",
+        "old_status_label": "即將開始投標",
+        "new_status_code": "bidding",
+        "new_status_label": "投標進行中"
       },
       {
         "security_code": "7901",
         "security_name": "大大寬頻",
-        "status_label": "即將開始投標"
+        "old_status_code": "upcoming",
+        "old_status_label": "即將開始投標",
+        "new_status_code": "bidding",
+        "new_status_label": "投標進行中"
       },
       {
         "security_code": "4565",
         "security_name": "宏偉",
-        "status_label": "即將開始投標"
+        "old_status_code": "upcoming",
+        "old_status_label": "即將開始投標",
+        "new_status_code": "bidding",
+        "new_status_label": "投標進行中"
       },
       {
         "security_code": "7843",
         "security_name": "英柏得",
-        "status_label": "即將開始投標"
+        "old_status_code": "upcoming",
+        "old_status_label": "即將開始投標",
+        "new_status_code": "bidding",
+        "new_status_label": "投標進行中"
       },
       {
         "security_code": "7861",
         "security_name": "貝爾威勒",
-        "status_label": "即將開始投標"
+        "old_status_code": "upcoming",
+        "old_status_label": "即將開始投標",
+        "new_status_code": "bidding",
+        "new_status_label": "投標進行中"
       },
       {
         "security_code": "7872",
         "security_name": "登豐",
-        "status_label": "即將開始投標"
-      }
-    ],
-    "status_changed_items": [
-      {
-        "security_code": "8058",
-        "security_name": "耐特",
         "old_status_code": "upcoming",
         "old_status_label": "即將開始投標",
         "new_status_code": "bidding",
@@ -2157,13 +2179,12 @@
       }
     ],
     "summary_list": [
-      "🔔 狀態變動：耐特 (8058) 由「即將開始投標」轉為「投標進行中」",
-      "🆕 新增競拍標的：華芸科技 (7801) — 目前狀態「即將開始投標」",
-      "🆕 新增競拍標的：大大寬頻 (7901) — 目前狀態「即將開始投標」",
-      "🆕 新增競拍標的：宏偉 (4565) — 目前狀態「即將開始投標」",
-      "🆕 新增競拍標的：英柏得 (7843) — 目前狀態「即將開始投標」",
-      "🆕 新增競拍標的：貝爾威勒 (7861) — 目前狀態「即將開始投標」",
-      "🆕 新增競拍標的：登豐 (7872) — 目前狀態「即將開始投標」"
+      "🔔 狀態變動：華芸科技 (7801) 由「即將開始投標」轉為「投標進行中」",
+      "🔔 狀態變動：大大寬頻 (7901) 由「即將開始投標」轉為「投標進行中」",
+      "🔔 狀態變動：宏偉 (4565) 由「即將開始投標」轉為「投標進行中」",
+      "🔔 狀態變動：英柏得 (7843) 由「即將開始投標」轉為「投標進行中」",
+      "🔔 狀態變動：貝爾威勒 (7861) 由「即將開始投標」轉為「投標進行中」",
+      "🔔 狀態變動：登豐 (7872) 由「即將開始投標」轉為「投標進行中」"
     ]
   }
 }
