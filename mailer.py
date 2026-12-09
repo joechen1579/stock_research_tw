@@ -640,7 +640,7 @@ def render_email_html(
                 </table>
             </summary>
             <div style="padding:14px 16px;background:#f8fafc;border-top:1px solid #cbd5e1;font-size:13px;color:#334155;line-height:1.6;">
-                <div style="margin-bottom:6px;"><strong style="color:#1e293b;">【Check 1｜產業週期 ＆ 官方同業 PE 對標】</strong>串接證交所與櫃買中心 OpenAPI 即時抓取採樣同業真實本益比（PE）、股價淨值比（PB）與殖利率，結合近四季滾動年化 EPS 推算合理價值區間。</div>
+                <div style="margin-bottom:6px;"><strong style="color:#1e293b;">【Check 1｜產業週期 ＆ 官方同業 PE 對標】</strong>以官方產業別（與 Goodinfo 同源）＋櫃買「產業價值鏈」細分環節＋公司主要業務描述，找出業務相近的上市櫃同業並取其官方本益比（PE）、股價淨值比（PB）與殖利率，結合近四季滾動年化 EPS 推算合理價值區間；相似同業少於 3 家時不提供同業本益比。</div>
                 <div style="margin-bottom:6px;"><strong style="color:#1e293b;">【Check 2｜基本面爆發力 ＆ 籌碼稀缺度評級】</strong>檢核單月/累計營收 YoY、毛利率與營益率護城河，並對照競拍總張數（≤2,200 張屬稀缺易搶標；≥3,500 張屬供給充裕有利低接）給予熱度評級。</div>
                 <div style="margin-bottom:6px;"><strong style="color:#1e293b;">【Check 3｜5% 總摩擦成本 ＆ 最高出價防線 Hard Cap】</strong>美國標得標須加計約 4.5% 得標手續費、每單 400 元處理費與約 0.44% 賣出證交稅費（總摩擦成本約 5%）。AI 嚴格設定「含費總成本 ≤ 目標參考價 × 92%」為最高出價防線。</div>
                 <div><strong style="color:#1e293b;">【Check 4｜100 萬三階梯拆單、防撞尾數 ＆ 掛牌出場紀律】</strong>將 100 萬預算拆為 A單（必中核心）、B單（主戰中樞）、C單（低接狙擊），並加上 <code>.68 / .38 / .26 / .12</code> 尾數越過 <code>.00 / .50</code> 散戶整數排隊牆；IPO 掛牌首五日無漲跌幅限制，達目標價分批停利 50%~70%。</div>

@@ -181,10 +181,10 @@
           <div class="bg-white p-3.5 rounded-xl border border-slate-200/90 space-y-1.5">
             <div class="font-extrabold text-slate-900 flex items-center gap-1.5">
               <span class="px-2 py-0.5 rounded bg-slate-200 text-slate-800 text-[11px]">Check 1</span>
-              <span>產業景氣位階 ＆ 官方同業本益比對標（方案 A）</span>
+              <span>產業景氣位階 ＆ 同業本益比對標</span>
             </div>
             <p class="text-slate-600 leading-relaxed">
-              串接<strong class="text-slate-800">證交所 (`BWIBBU_ALL`) 與櫃買中心 OpenAPI</strong> 即時抓取採樣同業之真實本益比（PE）、股價淨值比（PB）與殖利率，並結合 MOPS／Goodinfo 官方產業分類與近四季滾動年化 EPS，推算基本面合理價值區間，檢核競拍底價是否具備足夠折價保護。
+              以<strong class="text-slate-800">官方產業別（與 Goodinfo 產業別同源）＋ 櫃買中心「產業價值鏈」細分環節 ＋ 公司主要業務描述</strong>找出業務相近的上市櫃同業（至多 8 家），再由證交所 (`BWIBBU_ALL`) 與櫃買中心 OpenAPI 取其當日本益比（PE）、股價淨值比（PB）與殖利率，搭配近四季滾動年化 EPS 推算合理價值區間。<strong class="text-slate-800">若有獲利的相似同業少於 3 家，則不提供同業本益比</strong>，並在該檔卡片中說明原因。
             </p>
           </div>
 
@@ -744,22 +744,27 @@
       const v = item.valuation || {};
       const minPrice = Number(item.min_price || v.min_price || 0);
       const estUnderwrite = v.estimated_underwriting_price || (minPrice ? (minPrice * 1.18).toFixed(1) : '—');
-      const peFairRange = (v.pe_fair_low && v.pe_fair_high)
-        ? `${v.pe_fair_low} ~ ${v.pe_fair_high} 元 (中位 ${v.pe_fair_mid} 元)`
-        : '依 MOPS 公開說明書同業比價表為準';
-      const epsBasis = v.annualized_eps_label || '依最新財報推算';
-      const peRangeLabel = v.pe_range_label || '同業合理PE';
-
       const sm = v.sector_macro || {};
+      // 舊版資料沒有 has_peers 欄位：其同業為固定名單，不視為有效同業
+      const hasPeers = sm.has_peers === true && Array.isArray(sm.sampled_peers) && sm.sampled_peers.length > 0;
+      const epsBasis = v.annualized_eps_label || '依最新財報推算';
+      const peFairRange = !hasPeers
+        ? '不提供（未找到足夠相似的同業）'
+        : (v.pe_fair_low && v.pe_fair_high)
+          ? `${v.pe_fair_low} ~ ${v.pe_fair_high} 元 (中位 ${v.pe_fair_mid} 元)`
+          : '尚無完整 EPS 可推算';
+      const peRangeLabel = hasPeers && v.pe_range_label ? `同業 PE ${v.pe_range_label}` : '同業 PE';
+
       // 同業採樣：每檔同業獨立一個標籤（不截斷、可自動換行）
-      const peerChipsHtml = Array.isArray(sm.sampled_peers) && sm.sampled_peers.length > 0
-        ? sm.sampled_peers.slice(0, 6).map(p =>
+      const peerChipsHtml = hasPeers
+        ? sm.sampled_peers.map(p =>
             `<span class="inline-block px-2 py-1 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs">${p}</span>`
           ).join('')
-        : '<span class="text-xs text-slate-500">依證交所/櫃買同業均值估算</span>';
-      const peerStatsHtml = sm.avg_pe
+        : '';
+      const peerStatsHtml = hasPeers
         ? [
             ['同業平均 PE', `${sm.avg_pe}x`],
+            ['PE 中位數', `${sm.median_pe}x`],
             ['平均 PB', `${sm.avg_pb || '—'}x`],
             ['平均殖利率', `${sm.avg_yield || '—'}%`],
           ].map(([label, val]) => `
@@ -767,7 +772,20 @@
               <span class="text-xs text-slate-500">${label}</span>
               <span class="font-bold text-slate-900">${val}</span>
             </div>`).join('')
-        : '<span class="text-slate-500">官方同業估值模型</span>';
+        : '';
+      const noPeerNote = sm.peer_note
+        || '未找到足夠相似的上市櫃同業，因此不提供同業本益比。請以公開說明書中承銷商選定的採樣同業為準。';
+      const peerBlockHtml = hasPeers
+        ? `<div class="text-sm text-slate-500 font-medium">同業本益比（證交所/櫃買官方數據${sm.data_date ? `，${sm.data_date}` : ''}）</div>
+              <div class="flex flex-wrap items-baseline gap-x-6 gap-y-1.5 mt-1.5 text-sm">${peerStatsHtml}</div>
+              <div class="mt-2.5 pt-2.5 border-t border-slate-100">
+                <div class="text-sm text-slate-500 mb-1.5 font-medium">採樣同業（${sm.peer_count || sm.sampled_peers.length} 家）</div>
+                <div class="flex flex-wrap gap-2">${peerChipsHtml}</div>
+                <div class="text-xs text-slate-500 mt-2 break-words">選取依據：${sm.peer_basis || '—'}</div>
+              </div>`
+        : `<div class="text-sm text-slate-500 font-medium">同業本益比</div>
+              <div class="font-bold text-slate-900 mt-1">不提供同業本益比</div>
+              <div class="text-sm text-slate-600 mt-1 break-words">${noPeerNote}</div>`;
 
       const sino = v.sinotrade || {};
       const sinoArticles = (sino.articles || []);
@@ -804,18 +822,13 @@
           <!-- Valuation Breakdown：同業本益比估值區間 + 官方採樣同業即時估值（公開申購價已移至外層大 Toggle 列表） -->
           <div class="grid grid-cols-1 gap-3 text-sm">
             <div class="bg-white p-3.5 rounded-lg border border-slate-200">
-              <div class="text-sm text-slate-500 font-medium">同業本益比合理估值區間 (${peRangeLabel})</div>
+              <div class="text-sm text-slate-500 font-medium">同業本益比合理估值區間（${peRangeLabel}）</div>
               <div class="font-extrabold text-base text-slate-900 mt-1 break-words">${peFairRange}</div>
-              <div class="text-sm text-slate-500 mt-1 break-words">計算基準：年化 EPS ${epsBasis}</div>
+              ${hasPeers ? `<div class="text-sm text-slate-500 mt-1 break-words">計算基準：年化 EPS ${epsBasis} × 同業 PE 第 25～75 百分位</div>` : ''}
             </div>
 
             <div class="bg-white p-3.5 rounded-lg border border-slate-200">
-              <div class="text-sm text-slate-500 font-medium">官方採樣同業即時估值</div>
-              <div class="flex flex-wrap items-baseline gap-x-6 gap-y-1.5 mt-1.5 text-sm">${peerStatsHtml}</div>
-              <div class="mt-2.5 pt-2.5 border-t border-slate-100">
-                <div class="text-sm text-slate-500 mb-1.5 font-medium">採樣同業</div>
-                <div class="flex flex-wrap gap-2">${peerChipsHtml}</div>
-              </div>
+              ${peerBlockHtml}
             </div>
           </div>
 

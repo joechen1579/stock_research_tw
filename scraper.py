@@ -11,6 +11,7 @@ TWSE 競價拍賣公告爬蟲、公司基本面/財務數據爬蟲與新聞摘�
 import datetime
 import html
 import json
+import math
 import os
 import re
 import ssl
@@ -513,7 +514,13 @@ def fetch_company_profile_and_financials(
 
     # Step 6: 合成精準的「Goodinfo / 官方產業類別 ＋ 細分業務領域」（絕不顯示籠統的「櫃檯買賣企業」）
     combined_biz = " ".join([profile["business_scope"], profile["revenue_mix"]]).strip()
-    sub_tag = _infer_sub_industry_tag(combined_biz)
+    # 細分領域優先採用櫃買「產業價值鏈」中與主要業務最相符的環節；查無資料才退回關鍵字推論
+    chain_segments = _fetch_value_chain_segments(base_code) or []
+    if chain_segments:
+        best_seg = max(chain_segments, key=lambda seg: _description_overlap(seg["segment"], combined_biz))
+        sub_tag = best_seg["segment"]
+    else:
+        sub_tag = _infer_sub_industry_tag(combined_biz)
     official_ind = profile["official_industry"]
     if official_ind and sub_tag and sub_tag not in official_ind:
         profile["industry"] = f"{official_ind}（{sub_tag}）"
@@ -800,97 +807,275 @@ def _load_official_twse_tpex_pe_map() -> Dict[str, Dict[str, Any]]:
     return _GLOBAL_OFFICIAL_PE_MAP
 
 
-def fetch_official_sector_pe_and_peers(industry_text: str, business_text: str = "") -> Dict[str, Any]:
+_GLOBAL_COMPANY_INDUSTRY_MAP: Dict[str, Dict[str, Any]] = {}
+_VALUE_CHAIN_MEMBERS_CACHE: Dict[str, Dict[str, List[str]]] = {}
+_VALUE_CHAIN_SEGMENTS_CACHE: Dict[str, List[Dict[str, str]]] = {}
+
+VALUE_CHAIN_BASE_URL = "https://ic.tpex.org.tw/"
+PEER_MIN_COUNT = 3  # 少於此家數即視為「找不到足夠相似同業」，不提供同業本益比
+PEER_MAX_COUNT = 8
+PEER_PE_MAX = 100.0  # 本益比超過此值（或虧損無本益比）者不列入同業採樣
+
+
+def _load_official_company_industry_map() -> Dict[str, Dict[str, Any]]:
     """
-    依股票之精準產業與主要業務，對接證交所/櫃買中心官方當日同業真實本益比 (PE)、股價淨值比 (PB) 與殖利率，
-    並提供產業景氣週期判讀（方案 A：官方原始總經與產業估值數據）。
+    從證交所 / 櫃買中心 OpenAPI 一次載入全體上市、上櫃、興櫃公司的官方產業別代碼與實收資本額。
+    官方產業別即 Goodinfo「產業別」欄位的資料來源（Goodinfo 本身有 Cloudflare 防爬，無法直接抓取）。
     """
-    combined = f"{industry_text} {business_text}"
-    pe_map = _load_official_twse_tpex_pe_map()
+    global _GLOBAL_COMPANY_INDUSTRY_MAP
+    if _GLOBAL_COMPANY_INDUSTRY_MAP:
+        return _GLOBAL_COMPANY_INDUSTRY_MAP
 
-    # 根據細分產業挑選最具代表性的台股上市櫃採樣同業代號與產業景氣觀點
-    if any(k in combined for k in ["廠務", "高科技廠房", "無塵室", "二次配"]):
-        peer_codes = ["2404", "6196", "6139", "5536", "6613"]  # 漢唐、帆宣、亞翔、聖暉*、朋億*
-        sector_name = "其他電子業（半導體廠務工程）"
-        cycle_note = "受惠晶圓代工龍頭擴充先進封裝 (CoWoS) 與海外建廠資本支出擴張，廠務工程在手訂單維持高檔，屬景氣擴張順風期。"
-        fallback_pe = (16.0, 20.0, 24.0)
-    elif any(k in combined for k in ["電梯", "昇降機", "電機", "重電", "配電", "沖床", "機械"]):
-        peer_codes = ["4506", "1514", "1513", "1504", "4571"]  # 崇友、亞力、中興電、東元、鈞興-KY
-        sector_name = "電機機械（電梯與機電設備）"
-        cycle_note = "受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。"
-        fallback_pe = (15.0, 19.0, 23.0)
-    elif any(k in combined for k in ["複合材料", "工程塑膠", "母粒", "樹脂", "塑膠", "特用化學"]):
-        peer_codes = ["4766", "1717", "1323", "1319", "4763"]  # 南寶、長興、永裕、東陽、材料-KY
-        sector_name = "其他電子業 / 高性能複合材料"
-        cycle_note = "隨 AI 伺服器輕量化機構件、車用電子與半導體載具對高機能工程塑膠需求回溫，高毛利客製化複合材料優於傳統泛用塑化。"
-        fallback_pe = (14.0, 17.5, 21.0)
-    elif any(k in combined for k in ["半導體", "IC", "晶圓", "封測", "晶片", "IP"]):
-        peer_codes = ["2330", "3711", "2449", "6239", "3443"]
-        sector_name = "半導體業"
-        cycle_note = "AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。"
-        fallback_pe = (18.0, 22.0, 26.0)
-    elif any(k in combined for k in ["生技", "新藥", "醫療", "醫材", "製藥"]):
-        peer_codes = ["1795", "4105", "4162", "6446", "4128"]
-        sector_name = "生技醫療業"
-        cycle_note = "醫材與高毛利保健/特用醫藥受景氣波動影響低，估值主要錨定營收成長率與國際取證進度。"
-        fallback_pe = (16.0, 20.0, 25.0)
-    else:
-        peer_codes = ["2308", "2382", "2395", "3017", "6669"]
-        sector_name = industry_text or "電子與精密製造業"
-        cycle_note = "台灣製造業外銷訂單與電子零組件出口維持溫和擴張，建議以同業平均本益比中位數作為定價核心。"
-        fallback_pe = (14.0, 17.5, 21.0)
-
-    sampled_peers = []
-    valid_pes = []
-    valid_pbs = []
-    valid_yields = []
-    data_date = ""
-
-    for code in peer_codes:
-        item = pe_map.get(code)
-        if not item:
+    sources = [
+        ("https://openapi.twse.com.tw/v1/opendata/t187ap03_L", "公司代號", "公司簡稱", "產業別", "實收資本額", "上市"),
+        ("https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O", "SecuritiesCompanyCode", "CompanyAbbreviation", "SecuritiesIndustryCode", "Paidin.Capital.NTDollars", "上櫃"),
+        ("https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_R", "SecuritiesCompanyCode", "CompanyAbbreviation", "SecuritiesIndustryCode", "Paidin.Capital.NTDollars", "興櫃"),
+    ]
+    result: Dict[str, Dict[str, Any]] = {}
+    for url, k_code, k_name, k_ind, k_cap, market in sources:
+        try:
+            rows = json.loads(_http_get(url, timeout=15).decode("utf-8", "ignore"))
+        except Exception as e:
+            print(f"[WARN] 官方公司基本資料 ({market}) 讀取失敗: {e}")
             continue
-        if item.get("date") and not data_date:
-            data_date = item["date"]
-        pe_val = item.get("pe", 0.0)
-        pb_val = item.get("pb", 0.0)
-        yld_val = item.get("yield", 0.0)
-        if 4.0 <= pe_val <= 65.0:
-            valid_pes.append(pe_val)
-        if 0.3 <= pb_val <= 20.0:
-            valid_pbs.append(pb_val)
-        if 0.0 < yld_val <= 15.0:
-            valid_yields.append(yld_val)
-        if pe_val > 0 or pb_val > 0:
-            sampled_peers.append(
-                f"{item['name']}({code}) PE {pe_val:.1f}x / PB {pb_val:.2f}x"
-            )
+        for r in rows:
+            code = str(r.get(k_code, "")).strip()
+            if not code or code in result:
+                continue
+            result[code] = {
+                "name": str(r.get(k_name, "")).strip(),
+                "industry_code": str(r.get(k_ind, "")).strip(),
+                "capital": parse_float(str(r.get(k_cap, "0"))),
+                "market": market,
+            }
+    _GLOBAL_COMPANY_INDUSTRY_MAP = result
+    return _GLOBAL_COMPANY_INDUSTRY_MAP
 
-    if len(valid_pes) >= 2:
-        valid_pes_sorted = sorted(valid_pes)
-        avg_pe = round(sum(valid_pes) / len(valid_pes), 1)
-        pe_low = round(max(10.0, min(valid_pes_sorted[0], avg_pe * 0.85)), 1)
-        pe_high = round(min(40.0, max(valid_pes_sorted[-1], avg_pe * 1.15)), 1)
-        pe_mid = avg_pe
-    else:
-        pe_low, pe_mid, pe_high = fallback_pe
-        avg_pe = pe_mid
 
-    avg_pb = round(sum(valid_pbs) / len(valid_pbs), 2) if valid_pbs else 2.8
-    avg_yield = round(sum(valid_yields) / len(valid_yields), 2) if valid_yields else 3.5
+def _norm_segment_name(text: str) -> str:
+    return re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", text or "")).replace("\xa0", ""))
 
-    return {
-        "sector_name": sector_name,
-        "data_date": data_date or "最新交易日",
-        "pe_low": pe_low,
-        "pe_mid": pe_mid,
-        "pe_high": pe_high,
-        "avg_pe": avg_pe,
-        "avg_pb": avg_pb,
-        "avg_yield": avg_yield,
-        "sampled_peers": sampled_peers,
-        "cycle_note": cycle_note,
+
+def _fetch_value_chain_segments(base_code: str) -> Optional[List[Dict[str, str]]]:
+    """查詢櫃買中心「產業價值鏈資訊平台」中，該公司所屬的產業鏈與細分環節（例如：半導體 > 電源管理IC）。"""
+    if base_code in _VALUE_CHAIN_SEGMENTS_CACHE:
+        return [dict(seg) for seg in _VALUE_CHAIN_SEGMENTS_CACHE[base_code]]
+    try:
+        raw = _http_get(
+            f"{VALUE_CHAIN_BASE_URL}company_chain.php?stk_code={urllib.parse.quote(base_code)}", timeout=15
+        ).decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"[WARN] 產業價值鏈 ({base_code}) 讀取失敗: {e}")
+        return None  # 連線失敗（與「查無所屬環節」的空清單區分）
+    segments: List[Dict[str, str]] = []
+    seen = set()
+    for m in re.finditer(r'introduce\.php\?ic=(\w+)"[^>]*>([^<]+)</a>(.*?)</h4>', raw, flags=re.S):
+        ic_code = m.group(1)
+        chain = _norm_segment_name(m.group(2))
+        segment = _norm_segment_name(m.group(3)).lstrip(">")
+        if not segment or (ic_code, segment) in seen:
+            continue
+        seen.add((ic_code, segment))
+        segments.append({"ic": ic_code, "chain": chain, "segment": segment})
+    _VALUE_CHAIN_SEGMENTS_CACHE[base_code] = [dict(seg) for seg in segments]
+    return segments
+
+
+def _fetch_value_chain_members(ic_code: str) -> Dict[str, List[str]]:
+    """抓取某條產業鏈底下每個細分環節的成員公司代號（含上市、上櫃、興櫃）。"""
+    if ic_code in _VALUE_CHAIN_MEMBERS_CACHE:
+        return _VALUE_CHAIN_MEMBERS_CACHE[ic_code]
+    members: Dict[str, List[str]] = {}
+    try:
+        raw = _http_get(f"{VALUE_CHAIN_BASE_URL}introduce.php?ic={ic_code}", timeout=20).decode("utf-8", "ignore")
+        blocks = re.split(r'<div id="companyList_\w+"\s+title="', raw)[1:]
+        for block in blocks:
+            title, _, body = block.partition('"')
+            name = _norm_segment_name(title)
+            codes = members.setdefault(name, [])
+            for code in re.findall(r"stk_code=(\w+)", body):
+                if code not in codes:
+                    codes.append(code)
+        # 部分產業鏈（如半導體、醫療器材）在環節底下還有子環節（如：IC設計 > 電源管理IC）
+        for m in re.finditer(r'<b>([^<]+)</b>\s*<table id="sc_company_\w+"(.*?)</table>', raw, flags=re.S):
+            codes = members.setdefault(_norm_segment_name(m.group(1)), [])
+            for code in re.findall(r"stk_code=(\w+)", m.group(2)):
+                if code not in codes:
+                    codes.append(code)
+    except Exception as e:
+        print(f"[WARN] 產業價值鏈成員 ({ic_code}) 讀取失敗: {e}")
+        return {}
+    _VALUE_CHAIN_MEMBERS_CACHE[ic_code] = members
+    return members
+
+
+def _description_overlap(segment_name: str, description: str) -> float:
+    """細分環節名稱與公司主要業務描述的相符程度（以相鄰兩字為單位，0～1）。"""
+    name = re.sub(r"[\s/、，,（）()及與之]", "", segment_name or "")
+    if len(name) < 2 or not description:
+        return 0.0
+    grams = {name[i : i + 2] for i in range(len(name) - 1)}
+    return sum(1 for g in grams if g in description) / len(grams)
+
+
+def _percentile(sorted_vals: List[float], q: float) -> float:
+    if len(sorted_vals) == 1:
+        return sorted_vals[0]
+    pos = (len(sorted_vals) - 1) * q
+    lo = int(pos)
+    hi = min(lo + 1, len(sorted_vals) - 1)
+    return sorted_vals[lo] + (sorted_vals[hi] - sorted_vals[lo]) * (pos - lo)
+
+
+def _sector_cycle_note(text: str) -> str:
+    """依業務關鍵字給出產業景氣觀點；對不上任何主題時不硬套敘述。"""
+    notes = [
+        (["廠務", "高科技廠房", "無塵室", "二次配"], "受惠晶圓代工龍頭擴充先進封裝 (CoWoS) 與海外建廠資本支出擴張，廠務工程在手訂單維持高檔，屬景氣擴張順風期。"),
+        (["電梯", "昇降機"], "受惠台灣老舊大樓電梯汰舊換新法規、廠辦建案交屋潮與長期維保剛性需求，現金流與毛利率具備高度防禦性。"),
+        (["複合材料", "工程塑膠", "母粒", "樹脂", "特用化學"], "隨 AI 伺服器輕量化機構件、車用電子與半導體載具對高機能工程塑膠需求回溫，高毛利客製化複合材料優於傳統泛用塑化。"),
+        (["半導體", "晶圓", "封測", "晶片"], "AI 算力與先進製程需求強勁，台灣半導體出口與設備進口年增率處於擴張週期。"),
+        (["生技", "新藥", "醫療", "醫材", "製藥"], "醫材與高毛利保健/特用醫藥受景氣波動影響低，估值主要錨定營收成長率與國際取證進度。"),
+    ]
+    for keywords, note in notes:
+        if any(k in text for k in keywords):
+            return note
+    return "本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。"
+
+
+def fetch_official_sector_pe_and_peers(
+    industry_text: str,
+    business_text: str = "",
+    base_code: str = "",
+    official_industry: str = "",
+) -> Dict[str, Any]:
+    """
+    找出與標的「真正同業」的上市櫃公司，並取其證交所/櫃買中心當日官方本益比 (PE)、股價淨值比 (PB) 與殖利率。
+
+    同業認定方式：
+    1. 以櫃買中心「產業價值鏈資訊平台」查出標的所屬的細分環節（如：半導體 > 電源管理IC）。
+    2. 用公司主要業務描述挑出與描述相符的核心環節（都對不上時採用全部所屬環節）。
+    3. 取同環節的上市櫃公司，優先選官方產業別（即 Goodinfo 產業別）相同、其次股本規模相近者，至多 8 家。
+    4. 有效同業少於 3 家時，不提供同業本益比（不再套用預設產業或預設倍數）。
+    """
+    description = f"{business_text}"
+    pe_map = _load_official_twse_tpex_pe_map()
+    company_map = _load_official_company_industry_map()
+    target = company_map.get(base_code) or {}
+    target_ind = target.get("industry_code", "")
+    target_cap = target.get("capital", 0.0)
+
+    result: Dict[str, Any] = {
+        "sector_name": official_industry or industry_text or "",
+        "data_date": "",
+        "has_peers": False,
+        "peer_count": 0,
+        "peer_basis": "",
+        "peer_note": "",
+        "pe_low": 0.0,
+        "pe_mid": 0.0,
+        "pe_high": 0.0,
+        "avg_pe": 0.0,
+        "median_pe": 0.0,
+        "avg_pb": 0.0,
+        "avg_yield": 0.0,
+        "sampled_peers": [],
+        "cycle_note": _sector_cycle_note(f"{official_industry or industry_text} {business_text}"),
     }
+
+    segments = _fetch_value_chain_segments(base_code) if base_code else []
+    if segments is None or not pe_map:
+        result["peer_note"] = (
+            "本次更新時無法連線至櫃買中心產業價值鏈或證交所/櫃買本益比資料來源，暫時無法比對同業，"
+            "因此不提供同業本益比（下次更新時會重新嘗試）。"
+        )
+        return result
+    if not segments:
+        result["peer_note"] = (
+            "此標的未被櫃買中心「產業價值鏈資訊平台」歸入任何細分產業環節，無法確認業務相近的上市櫃同業，"
+            "因此不提供同業本益比。請以公開說明書中承銷商選定的採樣同業為準。"
+        )
+        return result
+
+    # 用公司描述挑出核心環節；描述完全對不上任何環節名稱時，採用全部所屬環節
+    for seg in segments:
+        seg["overlap"] = _description_overlap(seg["segment"], description)
+    core_segments = [seg for seg in segments if seg["overlap"] >= 0.5] or segments
+
+    candidates: Dict[str, Dict[str, Any]] = {}
+    for seg in core_segments:
+        for code in _fetch_value_chain_members(seg["ic"]).get(seg["segment"], []):
+            if code == base_code:
+                continue
+            quote = pe_map.get(code)
+            if not quote or not (0.0 < quote.get("pe", 0.0) <= PEER_PE_MAX):
+                continue
+            cand = candidates.setdefault(code, {"code": code, "quote": quote, "shared": 0.0})
+            cand["shared"] += 1.0 + seg["overlap"]
+
+    def _rank_key(cand: Dict[str, Any]):
+        info = company_map.get(cand["code"]) or {}
+        same_industry = 1 if target_ind and info.get("industry_code") == target_ind else 0
+        cap = info.get("capital", 0.0)
+        size_gap = abs(math.log(cap / target_cap)) if cap > 0 and target_cap > 0 else 99.0
+        return (-same_industry, -cand["shared"], size_gap, cand["code"])
+
+    ranked = sorted(candidates.values(), key=_rank_key)
+    # 同產業別的同業已足夠時，只採用同產業別者，避免混入僅在價值鏈上沾邊的跨產業公司
+    same_ind = [c for c in ranked if target_ind and (company_map.get(c["code"]) or {}).get("industry_code") == target_ind]
+    pool = same_ind if len(same_ind) >= PEER_MIN_COUNT else ranked
+    peers = pool[:PEER_MAX_COUNT]
+
+    seg_label = "、".join(f"{seg['chain']} > {seg['segment']}" for seg in core_segments[:3])
+    if len(core_segments) > 3:
+        seg_label += f" 等 {len(core_segments)} 個環節"
+
+    if len(peers) < PEER_MIN_COUNT:
+        result["peer_note"] = (
+            f"在產業價值鏈「{seg_label}」中，有獲利且具官方本益比的上市櫃同業僅 {len(peers)} 家"
+            f"（少於 {PEER_MIN_COUNT} 家），樣本不足以代表同業水準，因此不提供同業本益比。"
+            "請以公開說明書中承銷商選定的採樣同業為準。"
+        )
+        return result
+
+    pes = sorted(c["quote"]["pe"] for c in peers)
+    pbs = [c["quote"]["pb"] for c in peers if 0.0 < c["quote"].get("pb", 0.0) <= 30.0]
+    yields = [c["quote"]["yield"] for c in peers if 0.0 < c["quote"].get("yield", 0.0) <= 20.0]
+    if len(pes) >= 4:
+        pe_low, pe_high = _percentile(pes, 0.25), _percentile(pes, 0.75)
+    else:
+        pe_low, pe_high = pes[0], pes[-1]
+
+    uses_same_industry = pool is same_ind
+    basis_industry = (
+        f"官方產業別「{official_industry or '同標的'}」（同 Goodinfo 產業別）＋ "
+        if uses_same_industry
+        else ""
+    )
+    result.update(
+        {
+            "has_peers": True,
+            "peer_count": len(peers),
+            "peer_basis": (
+                f"{basis_industry}產業價值鏈「{seg_label}」同環節之上市櫃公司，"
+                + (f"取股本規模最接近的 {len(peers)} 家" if len(pool) > len(peers) else f"共 {len(peers)} 家")
+                + f"（排除虧損或本益比逾 {PEER_PE_MAX:.0f} 倍者）"
+                + ("" if uses_same_industry else "；同官方產業別的同業不足，已納入同環節的跨產業別公司")
+            ),
+            "data_date": next((c["quote"].get("date") for c in peers if c["quote"].get("date")), "") or "最新交易日",
+            "pe_low": round(pe_low, 1),
+            "pe_mid": round(_percentile(pes, 0.5), 1),
+            "pe_high": round(pe_high, 1),
+            "avg_pe": round(sum(pes) / len(pes), 1),
+            "median_pe": round(_percentile(pes, 0.5), 1),
+            "avg_pb": round(sum(pbs) / len(pbs), 2) if pbs else 0.0,
+            "avg_yield": round(sum(yields) / len(yields), 2) if yields else 0.0,
+            "sampled_peers": [
+                f"{c['quote']['name']}({c['code']}) PE {c['quote']['pe']:.1f}x / PB {c['quote']['pb']:.2f}x"
+                for c in peers
+            ],
+        }
+    )
+    return result
 
 
 def fetch_mops_prospectus_info(base_code: str, roc_year: int) -> Dict[str, str]:
@@ -1178,8 +1363,11 @@ def build_valuation_and_consensus(
 
     sector_macro = fetch_official_sector_pe_and_peers(
         company_profile.get("industry", ""),
-        company_profile.get("business_scope", ""),
+        " ".join([company_profile.get("business_scope", ""), company_profile.get("revenue_mix", "")]),
+        base_code=base_code,
+        official_industry=company_profile.get("official_industry", ""),
     )
+    has_peers = bool(sector_macro.get("has_peers"))
     pe_low = sector_macro["pe_low"]
     pe_mid = sector_macro["pe_mid"]
     pe_high = sector_macro["pe_high"]
@@ -1223,10 +1411,7 @@ def build_valuation_and_consensus(
         suggested_bid_low = round(min_price * 1.06, 1)
         suggested_bid_high = round(min_price * 1.18, 1)
 
-    peer_summary_str = (
-        "、".join(str(p) for p in sector_macro.get("sampled_peers", [])[:4])
-        or "依證交所產業分類同業均值估算"
-    )
+    peer_summary_str = "、".join(str(p) for p in sector_macro.get("sampled_peers", []))
 
     methodology_lines = [
         f"【MOPS 承銷報告定價依據】主辦承銷商（{underwriter}）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 {min_price} 元，推估暫定公開申購承銷價約 {estimated_underwriting_price} 元。",
@@ -1236,11 +1421,20 @@ def build_valuation_and_consensus(
             else f"【預估投標參考區間】依競拍底價 {min_price} 元與暫定承銷價估算，合理投標觀察區間約 {suggested_bid_low} ～ {suggested_bid_high} 元。"
         ),
         (
-            f"【同業本益比估值模型】以滾動年化 EPS {eps_basis_label} × 官方採樣同業合理本益比（{pe_low:.1f}x～{pe_high:.1f}x，中位 {pe_mid:.1f}x）推算，基本面合理價值區間約 {pe_fair_low} ～ {pe_fair_high} 元（中位數 {pe_fair_mid} 元）。"
-            if annualized_eps > 0
-            else "【同業本益比估值模型】因興櫃財報期別揭露限制，建議直接點下方 MOPS 公開說明書或 Goodinfo! 查閱最近期完整損益與同業比價表。"
+            f"【同業本益比估值模型】以滾動年化 EPS {eps_basis_label} × 同業本益比區間（{pe_low:.1f}x～{pe_high:.1f}x，中位數 {pe_mid:.1f}x）推算，基本面合理價值區間約 {pe_fair_low} ～ {pe_fair_high} 元（中位數 {pe_fair_mid} 元）。"
+            if annualized_eps > 0 and has_peers
+            else (
+                "【同業本益比估值模型】未找到足夠相似的上市櫃同業，本檔不以同業本益比推算合理價值。"
+                if not has_peers
+                else "【同業本益比估值模型】因興櫃財報期別揭露限制，尚無完整 EPS 可推算，建議直接點下方 MOPS 公開說明書或 Goodinfo! 查閱最近期完整損益與同業比價表。"
+            )
         ),
-        f"【證交所/櫃買同業真實本益比 ＆ 產業景氣（方案 A）】採樣代表同業即時估值：{peer_summary_str}（同業平均 PE {sector_macro['avg_pe']:.1f}x、平均 PB {sector_macro['avg_pb']:.2f}x、平均殖利率 {sector_macro['avg_yield']:.2f}%）。{sector_macro['cycle_note']}",
+        (
+            f"【同業本益比（證交所/櫃買官方數據）】同業選取依據：{sector_macro['peer_basis']}。採樣同業：{peer_summary_str}（平均 PE {sector_macro['avg_pe']:.1f}x、中位數 PE {sector_macro['median_pe']:.1f}x、平均 PB {sector_macro['avg_pb']:.2f}x、平均殖利率 {sector_macro['avg_yield']:.2f}%）。"
+            if has_peers
+            else f"【同業本益比】{sector_macro['peer_note']}"
+        ),
+        f"【產業景氣】{sector_macro['cycle_note']}",
     ]
 
     if sino_info["articles"]:
@@ -1265,7 +1459,7 @@ def build_valuation_and_consensus(
         "estimated_underwriting_price": estimated_underwriting_price,
         "underwriting_price_is_exact": bool(underwriting_price_Mentioned),
         "annualized_eps_label": eps_basis_label,
-        "pe_range_label": f"{pe_low:.1f}x ~ {pe_high:.1f}x",
+        "pe_range_label": f"{pe_low:.1f}x ~ {pe_high:.1f}x" if has_peers else "",
         "pe_fair_low": pe_fair_low,
         "pe_fair_mid": pe_fair_mid,
         "pe_fair_high": pe_fair_high,
@@ -1491,10 +1685,15 @@ def build_ai_bidding_strategy(
     total_roi_pct = round((total_est_profit_twd / total_settlement_twd) * 100.0, 1) if total_settlement_twd > 0 else 0.0
 
     sector_macro = valuation.get("sector_macro") or {}
-    macro_note = sector_macro.get("cycle_note") or "處於產業結構性成長週期。"
-    peer_avg_pe = sector_macro.get("avg_pe") or 18.0
-    peer_avg_pb = sector_macro.get("avg_pb") or 2.8
-    peer_list_str = "、".join(str(p) for p in (sector_macro.get("sampled_peers") or [])[:4]) or "依證交所同業均值估算"
+    macro_note = sector_macro.get("cycle_note") or ""
+    peer_list_str = "、".join(str(p) for p in (sector_macro.get("sampled_peers") or [])[:4])
+    if sector_macro.get("has_peers"):
+        peer_line = (
+            f"【同業估值對標】依{sector_macro.get('peer_basis', '')}。對標同業：{peer_list_str} 等 {sector_macro.get('peer_count', 0)} 家"
+            f"（平均本益比 {sector_macro.get('avg_pe', 0.0):.1f}x、中位數 {sector_macro.get('median_pe', 0.0):.1f}x、平均股價淨值比 {sector_macro.get('avg_pb', 0.0):.2f}x）。"
+        )
+    else:
+        peer_line = f"【同業估值對標】{sector_macro.get('peer_note') or '未找到足夠相似的上市櫃同業，不提供同業本益比。'}"
 
     # 萃取個股近期關鍵基本面新聞亮點（例如在手訂單、高階應用占比等）
     catalyst_titles = []
@@ -1511,7 +1710,7 @@ def build_ai_bidding_strategy(
     # 精簡為 3 大「個股專屬」核心觀點（通用競拍規則與拆單邏輯已移至頁面頂端之大框架 Toggle List）
     step1_bullets = [
         f"【產業分類與景氣位階】隸屬於「{industry}」。{macro_note}",
-        f"【官方採樣同業估值】對標同業：{peer_list_str}（同業平均本益比 {peer_avg_pe:.1f}x、平均股價淨值比 {peer_avg_pb:.2f}x）。",
+        peer_line,
     ]
 
     step2_bullets = [
