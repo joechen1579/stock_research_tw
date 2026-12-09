@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:48:21 (TST)",
+  "updated_at": "2026-12-09 16:48:32 (TST)",
   "reference_date": "2026/12/09",
   "source_url": "https://www.twse.com.tw/zh/announcement/auction.html",
   "stats": {
@@ -139,14 +139,6 @@
         "consensus_low": 115.0,
         "consensus_mid": 115.0,
         "consensus_high": 115.0,
-        "has_target": true,
-        "target_basis": "僅單一來源：新聞報導之暫定承銷價（非市場共識）",
-        "target_sources": [
-          {
-            "label": "新聞報導之暫定承銷價",
-            "price": 115.0
-          }
-        ],
         "suggested_bid_low": 95.2,
         "suggested_bid_high": 106.0,
         "factset": {
@@ -193,6 +185,12 @@
               "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LVjRxdGNTaUZjU2VWX0g5d1gyVTctSDJRSkZrWHI5VUYtdGtKR2RCZGFJWGYwbGtNMXhReHR3MnJJN0x2YXZJS2RKNE5yS0xPdjZRcUM0U3FCZXRjSnkxQ2JfS1BnaVB6MlgxMFBnNExSNDlJcUE?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
               "published_at": "Wed, 29 Apr 2026"
+            },
+            {
+              "title": "《未上市個股》營收95%源自美國！ 寵物大廠禾碩康-KY12月下旬掛牌｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ESjk0ajRnZWxjU2RkcW5NMFh4NUZUeFNhQ1Q3UEFHdEFwSVBYd1FjZE5nNkFqWi1LNHk3YjRTdTBZcl9GMWdjMFY3b285NmhhYy1udklJMzVYbV83bm9qbkR3RmY5R1dvMlpIa3pfS1UwQXo5RFE?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Mon, 23 Nov 2026"
             }
           ],
           "extracted_targets": []
@@ -220,18 +218,15 @@
           "【同業本益比估值模型】未找到足夠相似的上市櫃同業，本檔不以同業本益比推算合理價值。",
           "【同業本益比】此標的未被櫃買中心「產業價值鏈資訊平台」歸入任何細分產業環節，無法確認業務相近的上市櫃同業，因此不提供同業本益比。請以公開說明書中承銷商選定的採樣同業為準。",
           "【產業景氣】本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
-          "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 4 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
+          "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
-      "bid_prediction": null,
       "ai_strategy": {
         "budget_twd": 1000000,
         "heat_level": "⚡ 中高熱度攻守兼備型",
         "heat_score": 74,
         "target_ref_price": 115.0,
-        "target_ref_label": "參考價 115.0 元（僅單一來源：新聞報導之暫定承銷價（非市場共識））",
-        "has_target": true,
-        "target_basis": "僅單一來源：新聞報導之暫定承銷價（非市場共識）",
+        "target_ref_label": "市場共識與同業PE合理中位價 115.0 元（區間 115.0~115.0 元）",
         "hard_cap_price": 106.0,
         "hard_cap_with_fee": 110.77,
         "total_lots": 9,
@@ -307,16 +302,12 @@
             "title": "為什麼這樣投？（定價安全邊際 ＆ 9 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
-              "【個股定價錨點與安全邊際】競拍底價 89.84 元 ｜ 暫定承銷價 115.0 元 ｜ 對比參考價 115.0 元（僅單一來源：新聞報導之暫定承銷價（非市場共識））（較底價溢價 +28.0%），本檔最高出價防線（Hard Cap）設於 106.0 元（含費成本 110.77 元/股）。",
-              "【最低得標價預測】此標的查無投標前興櫃價（或歷史樣本不足），無法套用回測模型，三張單沿用固定倍數規則。",
+              "【個股定價錨點與安全邊際】競拍底價 89.84 元 ｜ 暫定承銷價 115.0 元 ｜ 對比市場共識與同業PE合理中位價 115.0 元（區間 115.0~115.0 元）（較底價溢價 +28.0%），本檔最高出價防線（Hard Cap）設於 106.0 元（含費成本 110.77 元/股）。",
               "【100 萬預算配置結論】最適投標總張數【9 張】（A單 106.38 元 ／ B單 101.26 元 ／ C單 95.12 元），加權含費總成本 105.59 元/股，預估潛在總淨利 NT$ +80,094 元（淨報酬率 +8.4%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 89.84 元 ｜ 暫定承銷價 115.0 元 ｜ 對比參考價 115.0 元（僅單一來源：新聞報導之暫定承銷價（非市場共識））（較底價溢價 +28.0%），本檔最高出價防線（Hard Cap）設於 106.0 元（含費成本 110.77 元/股）。 【最低得標價預測】此標的查無投標前興櫃價（或歷史樣本不足），無法套用回測模型，三張單沿用固定倍數規則。 【100 萬預算配置結論】最適投標總張數【9 張】（A單 106.38 元 ／ B單 101.26 元 ／ C單 95.12 元），加權含費總成本 105.59 元/股，預估潛在總淨利 NT$ +80,094 元（淨報酬率 +8.4%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 89.84 元 ｜ 暫定承銷價 115.0 元 ｜ 對比市場共識與同業PE合理中位價 115.0 元（區間 115.0~115.0 元）（較底價溢價 +28.0%），本檔最高出價防線（Hard Cap）設於 106.0 元（含費成本 110.77 元/股）。 【100 萬預算配置結論】最適投標總張數【9 張】（A單 106.38 元 ／ B單 101.26 元 ／ C單 95.12 元），加權含費總成本 105.59 元/股，預估潛在總淨利 NT$ +80,094 元（淨報酬率 +8.4%）。"
           }
-        ],
-        "exit_note": "",
-        "pricing_method": "fixed_rule",
-        "bid_prediction": null
+        ]
       },
       "summary_overview": "【禾碩康-KY (7874)】為集中交易市場之「第一上市初上市」競拍案，由凱基證券主辦。本次競拍數量共 2,475 張，最低投標底價為 89.84 元（每標單最低預估保證金加處理費約 NT$ 45,320 元）。投標期間為 2026/12/07 至 2026/12/09，預計於 2026/12/11 開標、2026/12/22 撥券掛牌。",
       "summary_news_digest": "綜合 鏡週刊Mirror Media、鉅亨網、Yahoo股市 等共 5 則近期新聞焦點：(1) 禾碩康-KY毛利率連升3年 前3季EPS7.42元（鏡週刊Mirror Media）；(2) 禾碩康-KY擬12/22掛牌IPO 上市前2475張競拍今起登場（鉅亨網）；(3) 毛孩經濟旺！禾碩康-KY預計12/22掛牌上市 暫定承銷價115元（Yahoo股市）；(4) 凱基證券輔導禾碩康-KY 上市案 雙引擎搶攻全球寵物商機（UDN）。",
@@ -357,13 +348,13 @@
       "company_profile": {
         "base_code": "6599",
         "base_name": "普達系統",
-        "official_industry": "電腦及週邊設備業",
-        "industry": "電腦及週邊設備業（工業電腦）",
-        "business_scope": "端點銷售系統 POS System、工業電腦顯示器 IPC Display",
+        "official_industry": "",
+        "industry": "工業電腦",
+        "business_scope": "",
         "revenue_mix": "",
-        "capital_text": "2.10 億元",
-        "chairman": "翁宗斌",
-        "founded_date": "98/06/15",
+        "capital_text": "",
+        "chairman": "",
+        "founded_date": "",
         "website": "",
         "goodinfo_url": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=6599",
         "profit_period": "115.3Q",
@@ -374,21 +365,20 @@
         "roa": "",
         "bps": "",
         "debt_ratio": "",
-        "latest_month_label": "115/11",
-        "latest_month_revenue": "1.32 億元",
-        "latest_month_yoy": "18.11%",
-        "accumulated_revenue": "11.55 億元",
-        "accumulated_yoy": "-5.26%",
+        "latest_month_label": "",
+        "latest_month_revenue": "",
+        "latest_month_yoy": "",
+        "accumulated_revenue": "",
+        "accumulated_yoy": "",
         "latest_quarter_label": "115.3Q",
         "latest_quarter_revenue": "3.28 億元",
         "latest_quarter_net_income": "10 百萬元",
         "latest_quarter_eps": "0.49 元",
         "recent_4q_eps": "1.22 元 (近2季累計)",
-        "summary_text": "【所屬產業】普達系統（6599）隸屬於「電腦及週邊設備業（工業電腦）」\n【主要業務】端點銷售系統 POS System、工業電腦顯示器 IPC Display\n【營收規模】最新 (115/11) 單月營收 1.32 億元（年增 18.11%） ｜ 累計營收 11.55 億元（年增 -5.26%） ｜ 最新季報 (115.3Q) 單季營收 3.28 億元、稅後淨利 10 百萬元\n【利潤率指標 (115.3Q)】毛利率 23.61% ｜ 營益率 3.96% ｜ 稅前淨利率 4.15%\n【每股獲利與淨值】最新單季 EPS 0.49 元 ｜ 近四季累計 EPS 1.22 元 (近2季累計)",
+        "summary_text": "【所屬產業】普達系統（6599）隸屬於「工業電腦」\n【營收規模】最新季報 (115.3Q) 單季營收 3.28 億元、稅後淨利 10 百萬元\n【利潤率指標 (115.3Q)】毛利率 23.61% ｜ 營益率 3.96% ｜ 稅前淨利率 4.15%\n【每股獲利與淨值】最新單季 EPS 0.49 元 ｜ 近四季累計 EPS 1.22 元 (近2季累計)",
         "summary_lines": [
-          "【所屬產業】普達系統（6599）隸屬於「電腦及週邊設備業（工業電腦）」",
-          "【主要業務】端點銷售系統 POS System、工業電腦顯示器 IPC Display",
-          "【營收規模】最新 (115/11) 單月營收 1.32 億元（年增 18.11%） ｜ 累計營收 11.55 億元（年增 -5.26%） ｜ 最新季報 (115.3Q) 單季營收 3.28 億元、稅後淨利 10 百萬元",
+          "【所屬產業】普達系統（6599）隸屬於「工業電腦」",
+          "【營收規模】最新季報 (115.3Q) 單季營收 3.28 億元、稅後淨利 10 百萬元",
           "【利潤率指標 (115.3Q)】毛利率 23.61% ｜ 營益率 3.96% ｜ 稅前淨利率 4.15%",
           "【每股獲利與淨值】最新單季 EPS 0.49 元 ｜ 近四季累計 EPS 1.22 元 (近2季累計)"
         ]
@@ -438,7 +428,7 @@
       "valuation": {
         "min_price": 20.9,
         "market_price": 34.4,
-        "market_price_source": "Yahoo股市 (6599.TWO)",
+        "market_price_source": "Yahoo股市 (6599.TW)",
         "spread_to_min_pct": 64.6,
         "estimated_underwriting_price": 24.7,
         "underwriting_price_is_exact": false,
@@ -450,18 +440,6 @@
         "consensus_low": 28.8,
         "consensus_mid": 31.6,
         "consensus_high": 34.4,
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
-        "target_sources": [
-          {
-            "label": "興櫃/二級市場市價",
-            "price": 34.4
-          },
-          {
-            "label": "同業本益比合理價中位數",
-            "price": 28.8
-          }
-        ],
         "suggested_bid_low": 29.2,
         "suggested_bid_high": 31.6,
         "factset": {
@@ -519,11 +497,11 @@
           "extracted_targets": []
         },
         "sector_macro": {
-          "sector_name": "電腦及週邊設備業",
+          "sector_name": "工業電腦",
           "data_date": "1151208",
           "has_peers": true,
           "peer_count": 8,
-          "peer_basis": "官方產業別「電腦及週邊設備業」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 工業電腦」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）",
+          "peer_basis": "官方產業別「同標的」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 工業電腦」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）",
           "peer_note": "",
           "pe_low": 9.4,
           "pe_mid": 11.8,
@@ -548,159 +526,103 @@
           "【MOPS 承銷報告定價依據】主辦承銷商（凱基）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 20.9 元，推估暫定公開申購承銷價約 24.7 元。",
           "【二級市場/興櫃即時比價】目前市場參考價為 34.4 元（較競拍底價 20.9 元溢價 +64.6%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 29.2 ～ 31.6 元）。",
           "【同業本益比估值模型】以滾動年化 EPS 2.44 元（由興櫃近 2 期財報年化推算） × 同業本益比區間（9.4x～18.9x，中位數 11.8x）推算，基本面合理價值區間約 22.9 ～ 46.1 元（中位數 28.8 元）。",
-          "【同業本益比（證交所/櫃買官方數據）】同業選取依據：官方產業別「電腦及週邊設備業」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 工業電腦」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。採樣同業：鑫創電子(6680) PE 60.8x / PB 2.52x、宸曜(6922) PE 18.0x / PB 4.71x、維田(6570) PE 13.6x / PB 1.74x、營邦(3693) PE 21.5x / PB 3.60x、和暢科技(6825) PE 10.0x / PB 1.08x、鼎翰(3611) PE 8.7x / PB 1.27x、倫飛(2364) PE 7.8x / PB 2.56x、茂訊(3213) PE 9.6x / PB 1.44x（平均 PE 18.8x、中位數 PE 11.8x、平均 PB 2.37x、平均殖利率 4.83%）。",
+          "【同業本益比（證交所/櫃買官方數據）】同業選取依據：官方產業別「同標的」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 工業電腦」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。採樣同業：鑫創電子(6680) PE 60.8x / PB 2.52x、宸曜(6922) PE 18.0x / PB 4.71x、維田(6570) PE 13.6x / PB 1.74x、營邦(3693) PE 21.5x / PB 3.60x、和暢科技(6825) PE 10.0x / PB 1.08x、鼎翰(3611) PE 8.7x / PB 1.27x、倫飛(2364) PE 7.8x / PB 2.56x、茂訊(3213) PE 9.6x / PB 1.44x（平均 PE 18.8x、中位數 PE 11.8x、平均 PB 2.37x、平均殖利率 4.83%）。",
           "【產業景氣】本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
-      "bid_prediction": {
-        "predicted_post_listing": 27.76,
-        "breakeven_bid": 26.45,
-        "predicted_lowest_win": 26.31,
-        "predicted_low_band": 22.27,
-        "predicted_high_band": 32.26,
-        "emerging_price": 35.61,
-        "news_count": 27,
-        "tiers": {
-          "A": {
-            "price": 27.12,
-            "win_prob_pct": 68.0
-          },
-          "B": {
-            "price": 28.92,
-            "win_prob_pct": 75.0
-          },
-          "C": {
-            "price": 32.32,
-            "win_prob_pct": 89.0
-          }
-        }
-      },
       "ai_strategy": {
         "budget_twd": 1000000,
-        "heat_level": "⚡ 中高熱度攻守兼備型",
-        "heat_score": 68,
+        "heat_level": "🛡️ 溫和價值防禦型",
+        "heat_score": 56,
         "target_ref_price": 34.4,
         "target_ref_label": "興櫃/二級市場最新市價 34.4 元",
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
         "hard_cap_price": 31.6,
         "hard_cap_with_fee": 33.02,
-        "total_lots": 33,
-        "weighted_avg_bid": 29.4,
-        "weighted_all_in_cost": 30.76,
-        "total_initial_margin_twd": 486380,
-        "total_settlement_twd": 1015226,
-        "total_est_profit_twd": 114978,
-        "total_roi_pct": 11.3,
+        "total_lots": 32,
+        "weighted_avg_bid": 30.54,
+        "weighted_all_in_cost": 31.95,
+        "total_initial_margin_twd": 489770,
+        "total_settlement_twd": 1022312,
+        "total_est_profit_twd": 73645,
+        "total_roi_pct": 7.2,
         "tranches": [
           {
-            "tranche_name": "A 單【貼近最低得標價】",
-            "role_desc": "模型預測最低得標價 26.31 元再加 3%，成本最低但可能落標",
-            "bid_price": 27.12,
-            "all_in_cost_per_share": 28.38,
-            "lots": 10,
-            "bid_principal_twd": 271200,
-            "win_fee_twd": 12604,
-            "initial_margin_twd": 136000,
-            "settlement_twd": 283804,
-            "est_net_profit_twd": 58682,
-            "est_roi_pct": 20.7,
-            "win_prob_pct": 68.0,
-            "expected_roi_pct": 14.1
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
+            "bid_price": 32.38,
+            "all_in_cost_per_share": 33.88,
+            "lots": 9,
+            "bid_principal_twd": 291420,
+            "win_fee_twd": 13514,
+            "initial_margin_twd": 146110,
+            "settlement_twd": 304934,
+            "est_net_profit_twd": 3304,
+            "est_roi_pct": 1.1
           },
           {
-            "tranche_name": "B 單【中庸】",
-            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
-            "bid_price": 28.92,
-            "all_in_cost_per_share": 30.25,
-            "lots": 13,
-            "bid_principal_twd": 375960,
-            "win_fee_twd": 17318,
-            "initial_margin_twd": 188380,
-            "settlement_twd": 393278,
-            "est_net_profit_twd": 51954,
-            "est_roi_pct": 13.2,
-            "win_prob_pct": 75.0,
-            "expected_roi_pct": 9.9
+            "tranche_name": "B 單【主戰中樞單】",
+            "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
+            "bid_price": 30.26,
+            "all_in_cost_per_share": 31.65,
+            "lots": 14,
+            "bid_principal_twd": 423640,
+            "win_fee_twd": 19464,
+            "initial_margin_twd": 212220,
+            "settlement_twd": 443104,
+            "est_net_profit_twd": 36377,
+            "est_roi_pct": 8.2
           },
           {
-            "tranche_name": "C 單【確定得標】",
-            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
-            "bid_price": 32.32,
-            "all_in_cost_per_share": 33.81,
-            "lots": 10,
-            "bid_principal_twd": 323200,
-            "win_fee_twd": 14944,
-            "initial_margin_twd": 162000,
-            "settlement_twd": 338144,
-            "est_net_profit_twd": 4342,
-            "est_roi_pct": 1.3,
-            "win_prob_pct": 89.0,
-            "expected_roi_pct": 1.2
+            "tranche_name": "C 單【低接狙擊單】",
+            "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
+            "bid_price": 29.12,
+            "all_in_cost_per_share": 30.47,
+            "lots": 9,
+            "bid_principal_twd": 262080,
+            "win_fee_twd": 12194,
+            "initial_margin_twd": 131440,
+            "settlement_twd": 274274,
+            "est_net_profit_twd": 33964,
+            "est_roi_pct": 12.4
           }
         ],
         "reasoning_steps": [
           {
             "step_num": "觀點 1",
-            "title": "怎麼看這產業？（電腦及週邊設備業（工業電腦） 景氣位階 ＆ 同業估值對標）",
+            "title": "怎麼看這產業？（工業電腦 景氣位階 ＆ 同業估值對標）",
             "bullets": [
-              "【產業分類與景氣位階】隸屬於「電腦及週邊設備業（工業電腦）」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
-              "【同業估值對標】依官方產業別「電腦及週邊設備業」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 工業電腦」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：鑫創電子(6680) PE 60.8x / PB 2.52x、宸曜(6922) PE 18.0x / PB 4.71x、維田(6570) PE 13.6x / PB 1.74x、營邦(3693) PE 21.5x / PB 3.60x 等 8 家（平均本益比 18.8x、中位數 11.8x、平均股價淨值比 2.37x）。"
+              "【產業分類與景氣位階】隸屬於「工業電腦」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
+              "【同業估值對標】依官方產業別「同標的」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 工業電腦」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：鑫創電子(6680) PE 60.8x / PB 2.52x、宸曜(6922) PE 18.0x / PB 4.71x、維田(6570) PE 13.6x / PB 1.74x、營邦(3693) PE 21.5x / PB 3.60x 等 8 家（平均本益比 18.8x、中位數 11.8x、平均股價淨值比 2.37x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「電腦及週邊設備業（工業電腦）」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。 【同業估值對標】依官方產業別「電腦及週邊設備業」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 工業電腦」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：鑫創電子(6680) PE 60.8x / PB 2.52x、宸曜(6922) PE 18.0x / PB 4.71x、維田(6570) PE 13.6x / PB 1.74x、營邦(3693) PE 21.5x / PB 3.60x 等 8 家（平均本益比 18.8x、中位數 11.8x、平均股價淨值比 2.37x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「工業電腦」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。 【同業估值對標】依官方產業別「同標的」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 工業電腦」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：鑫創電子(6680) PE 60.8x / PB 2.52x、宸曜(6922) PE 18.0x / PB 4.71x、維田(6570) PE 13.6x / PB 1.74x、營邦(3693) PE 21.5x / PB 3.60x 等 8 家（平均本益比 18.8x、中位數 11.8x、平均股價淨值比 2.37x）。"
           },
           {
             "step_num": "觀點 2",
             "title": "怎麼看這個股？（普達系統 核心業務、成長動能 ＆ 獲利護城河）",
             "bullets": [
-              "【主要業務定位】端點銷售系統 POS System、工業電腦顯示器 IPC Display。",
-              "【營收與獲利體質】營收維持穩健雙位數成長（單月年增 18.11%、累計年增 -5.26%）；利潤率結構穩健（毛利率 23.61%）；競拍釋出總張數為 2,380 張（籌碼供給適中）。最新毛利率 23.61%、營益率 3.96%、近期累計 EPS 1.22 元 (近2季累計)。",
+              "【主要業務定位】詳見公開說明書。",
+              "【營收與獲利體質】近期營收動能較溫和（單月年增 ），出價宜嚴守安全邊際；利潤率結構穩健（毛利率 23.61%）；競拍釋出總張數為 2,380 張（籌碼供給適中）。最新毛利率 23.61%、營益率 3.96%、近期累計 EPS 1.22 元 (近2季累計)。",
               "【近期營運催化劑】普達系統初上櫃前現增350萬股案，每股暫定25.50元、公開申購期間12/16~18；《興櫃股》普達系統11月營收為1.32億元，年增18.11%。"
             ],
-            "detail": "【主要業務定位】端點銷售系統 POS System、工業電腦顯示器 IPC Display。 【營收與獲利體質】營收維持穩健雙位數成長（單月年增 18.11%、累計年增 -5.26%）；利潤率結構穩健（毛利率 23.61%）；競拍釋出總張數為 2,380 張（籌碼供給適中）。最新毛利率 23.61%、營益率 3.96%、近期累計 EPS 1.22 元 (近2季累計)。 【近期營運催化劑】普達系統初上櫃前現增350萬股案，每股暫定25.50元、公開申購期間12/16~18；《興櫃股》普達系統11月營收為1.32億元，年增18.11%。"
+            "detail": "【主要業務定位】詳見公開說明書。 【營收與獲利體質】近期營收動能較溫和（單月年增 ），出價宜嚴守安全邊際；利潤率結構穩健（毛利率 23.61%）；競拍釋出總張數為 2,380 張（籌碼供給適中）。最新毛利率 23.61%、營益率 3.96%、近期累計 EPS 1.22 元 (近2季累計)。 【近期營運催化劑】普達系統初上櫃前現增350萬股案，每股暫定25.50元、公開申購期間12/16~18；《興櫃股》普達系統11月營收為1.32億元，年增18.11%。"
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 33 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 32 張百萬資金配置理由）",
             "bullets": [
-              "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
+              "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。",
               "【個股定價錨點與安全邊際】競拍底價 20.9 元 ｜ 暫定承銷價 24.7 元 ｜ 同業 PE 合理估值中位數 28.8 元 ｜ 對比興櫃/二級市場最新市價 34.4 元（較底價溢價 +64.6%），本檔最高出價防線（Hard Cap）設於 31.6 元（含費成本 33.02 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 26.31 元（八成落在 22.27～32.26 元）。依據：投標前興櫃均價 35.61 元、競拍 2,380 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 27 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【33 張】（A單 27.12 元 ／ B單 28.92 元 ／ C單 32.32 元），加權含費總成本 30.76 元/股，預估潛在總淨利 NT$ +114,978 元（淨報酬率 +11.3%）。"
+              "【100 萬預算配置結論】最適投標總張數【32 張】（A單 32.38 元 ／ B單 30.26 元 ／ C單 29.12 元），加權含費總成本 31.95 元/股，預估潛在總淨利 NT$ +73,645 元（淨報酬率 +7.2%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 20.9 元 ｜ 暫定承銷價 24.7 元 ｜ 同業 PE 合理估值中位數 28.8 元 ｜ 對比興櫃/二級市場最新市價 34.4 元（較底價溢價 +64.6%），本檔最高出價防線（Hard Cap）設於 31.6 元（含費成本 33.02 元/股）。 【最低得標價預測】回測模型預測最低得標價約 26.31 元（八成落在 22.27～32.26 元）。依據：投標前興櫃均價 35.61 元、競拍 2,380 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 27 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【33 張】（A單 27.12 元 ／ B單 28.92 元 ／ C單 32.32 元），加權含費總成本 30.76 元/股，預估潛在總淨利 NT$ +114,978 元（淨報酬率 +11.3%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。 【個股定價錨點與安全邊際】競拍底價 20.9 元 ｜ 暫定承銷價 24.7 元 ｜ 同業 PE 合理估值中位數 28.8 元 ｜ 對比興櫃/二級市場最新市價 34.4 元（較底價溢價 +64.6%），本檔最高出價防線（Hard Cap）設於 31.6 元（含費成本 33.02 元/股）。 【100 萬預算配置結論】最適投標總張數【32 張】（A單 32.38 元 ／ B單 30.26 元 ／ C單 29.12 元），加權含費總成本 31.95 元/股，預估潛在總淨利 NT$ +73,645 元（淨報酬率 +7.2%）。"
           }
-        ],
-        "exit_note": "掛牌後 3 日內賣出的回測：近期回測中得標者的平均實際報酬為 A 單 -6.1%（79% 虧損）、B 單 -10.5%（86% 虧損）、C 單 -18.7%（88% 虧損）；掛牌後 3 日均價的中位數只有投標前興櫃價的 82%（近 20 檔 78%）。本檔預估掛牌後均價約 27.76 元，損益兩平出價上限約 26.45 元，三張單出價都高於此價。",
-        "pricing_method": "backtest_model",
-        "bid_prediction": {
-          "predicted_post_listing": 27.76,
-          "breakeven_bid": 26.45,
-          "predicted_lowest_win": 26.31,
-          "predicted_low_band": 22.27,
-          "predicted_high_band": 32.26,
-          "emerging_price": 35.61,
-          "news_count": 27,
-          "tiers": {
-            "A": {
-              "price": 27.12,
-              "win_prob_pct": 68.0
-            },
-            "B": {
-              "price": 28.92,
-              "win_prob_pct": 75.0
-            },
-            "C": {
-              "price": 32.32,
-              "win_prob_pct": 89.0
-            }
-          }
-        }
+        ]
       },
       "summary_overview": "【普達系統 (6599)】為櫃檯買賣之「初上櫃」競拍案，由凱基證券主辦。本次競拍數量共 2,380 張，最低投標底價為 20.9 元（每標單最低預估保證金加處理費約 NT$ 10,850 元）。投標期間為 2026/12/11 至 2026/12/15，預計於 2026/12/17 開標、2026/12/29 撥券掛牌。",
       "summary_news_digest": "綜合 台視全球資訊網、富聯網、ETtoday財經雲 等共 5 則近期新聞焦點：(1) 普達系統初上櫃前現增350萬股案，每股暫定25.50元、公開申購期間12/16~18（台視全球資訊網）；(2) 《興櫃股》普達系統11月營收為1.32億元，年增18.11%（富聯網）；(3) 仁寶小金雞普達系統前三季每股賺1.22元　預計12月下旬上櫃（ETtoday財經雲）；(4) 仁寶小金雞來了！普達系統預計12月下旬上櫃（Yahoo股市）。",
-      "summary_mode": "extractive"
+      "summary_mode": "extractive",
+      "change_badge": "🆕 新增競拍標的"
     },
     {
       "security_name": "科明",
@@ -807,11 +729,11 @@
           "snippet": "科明儀器預計12月底上櫃 看好2027年眼科三大業務續成長"
         },
         {
-          "title": "《DJ專訪1》科明新品上市，2027營收拚雙位數成長",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZ21HcVlkMzE1YlBoVFRXMWw3cFJiaW5xLXhWMTloM3VMbnJ3YVdZdFRSWjNiRzFfcWZWRkZVc3pxTExGTExacGJDTVROMnQtLUdibnNzQXdjTEpWclZKY20wbmxfRFBqYlBxZ3pyVGFlMk9ibWdEX0JRUDZvWWl4cUZwNkFSdjYtSVhYSV9KUDVZbFZLSVkxbnRVSHd2YmlfU19aRTN4MmV6bzFJYWlLTzljaER3N3ZzNGhzdWctX0dUWmV6dGNVTVRQUjJyNDNLT0FLM3lfVHdWeGltNzNKcVY5Nk5WaWI0X1JBQ1pkRlBzM0JLRG9SR1NDbERCcGRjblBmQWxzUFdHQjI5dWhydmRHWW53VDkyWlNHUDZHR2pJQy1QWUhr?oc=5",
-          "source": "Yahoo股市",
-          "published_at": "2026/11/26 16:00",
-          "sort_time": "2026-11-26T16:00:00+08:00",
+          "title": "《DJ專訪3》科明跨足近視防控；拚建立自有品牌- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3o4VFNrdU5DSV92NU16aWZWWjc5YkhXT0F1SlBkcmRCSEt1RDlrRnNkOE5ON0U5TzJjZkptaE5ncl9kVjFLSGdXVzRuUVRZaFFNb29zSkQ0MTBoS3lNTWViUXRvRWZTS3BzU195T2FCdkY0ejA2MVVBT2F2Z3VIVENWZkQxdFdMLWNIeWh4Y2Jndw?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026/11/27 11:21",
+          "sort_time": "2026-11-27T11:21:00+08:00",
           "snippet": ""
         }
       ],
@@ -830,18 +752,6 @@
         "consensus_low": 62.0,
         "consensus_mid": 67.3,
         "consensus_high": 72.7,
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
-        "target_sources": [
-          {
-            "label": "興櫃/二級市場市價",
-            "price": 62.0
-          },
-          {
-            "label": "同業本益比合理價中位數",
-            "price": 72.7
-          }
-        ],
         "suggested_bid_low": 52.7,
         "suggested_bid_high": 57.0,
         "factset": {
@@ -884,10 +794,10 @@
               "published_at": "Mon, 09 Nov 2026"
             },
             {
-              "title": "《興櫃股》科明6月將送件申請上櫃 今年營運按讚｜新聞快訊｜豐雲學堂 - 永豐金證券",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14eHBNclVTWUJTTnRkd0xSVFJDQXVaUU1wWUdkU2RlZ0xJdjRtUTFRZU5nbHlRQWpmUXZRWVNJb2tCcTRDLVk2YmNKTTQ5dkRKUk5nYXg0WWpQVWFNeUtidkpGdFAtX1ktMzJ3Z3pidGM2WmRyR3c?oc=5",
+              "title": "科明營收／8月5,443萬元、年增15% 大型手術設備添旺｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GT3kyZDkzb1M0Uk9vQTZJUDhoY21uWlhhN2dMMnB5QmFKT2Z2YWg3YTcwbGFkVWJaeFlNWmtoRVh3OExYb2NvbUdTU1BnaU5hNEJROUxtaVNmX3psZzhkd2kyaVEzUnlBMUQ0OXd0RTN0dF9oN1E?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
-              "published_at": "Tue, 19 May 2026"
+              "published_at": "Wed, 09 Sep 2026"
             },
             {
               "title": "科明力拚11月轉上櫃｜新聞快訊｜豐雲學堂 - 永豐金證券",
@@ -933,91 +843,60 @@
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
-      "bid_prediction": {
-        "predicted_post_listing": 47.46,
-        "breakeven_bid": 45.22,
-        "predicted_lowest_win": 46.8,
-        "predicted_low_band": 39.62,
-        "predicted_high_band": 57.4,
-        "emerging_price": 61.04,
-        "news_count": 22,
-        "tiers": {
-          "A": {
-            "price": 48.32,
-            "win_prob_pct": 68.0
-          },
-          "B": {
-            "price": 51.42,
-            "win_prob_pct": 75.0
-          },
-          "C": {
-            "price": 57.42,
-            "win_prob_pct": 89.0
-          }
-        }
-      },
       "ai_strategy": {
         "budget_twd": 1000000,
         "heat_level": "🔥 高熱度積極搶標型",
         "heat_score": 84,
         "target_ref_price": 62.0,
         "target_ref_label": "興櫃/二級市場最新市價 62.0 元",
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
         "hard_cap_price": 57.0,
         "hard_cap_with_fee": 59.56,
-        "total_lots": 19,
-        "weighted_avg_bid": 52.34,
-        "weighted_all_in_cost": 54.75,
-        "total_initial_margin_twd": 498390,
-        "total_settlement_twd": 1040326,
-        "total_est_profit_twd": 132490,
-        "total_roi_pct": 12.7,
+        "total_lots": 17,
+        "weighted_avg_bid": 55.63,
+        "weighted_all_in_cost": 58.2,
+        "total_initial_margin_twd": 474060,
+        "total_settlement_twd": 989478,
+        "total_est_profit_twd": 59885,
+        "total_roi_pct": 6.1,
         "tranches": [
           {
-            "tranche_name": "A 單【貼近最低得標價】",
-            "role_desc": "模型預測最低得標價 46.8 元再加 3%，成本最低但可能落標",
-            "bid_price": 48.32,
-            "all_in_cost_per_share": 50.56,
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
+            "bid_price": 57.38,
+            "all_in_cost_per_share": 60.03,
             "lots": 6,
-            "bid_principal_twd": 289920,
-            "win_fee_twd": 13446,
-            "initial_margin_twd": 145360,
-            "settlement_twd": 303366,
-            "est_net_profit_twd": 66997,
-            "est_roi_pct": 22.1,
-            "win_prob_pct": 68.0,
-            "expected_roi_pct": 15.0
+            "bid_principal_twd": 344280,
+            "win_fee_twd": 15893,
+            "initial_margin_twd": 172540,
+            "settlement_twd": 360173,
+            "est_net_profit_twd": 10190,
+            "est_roi_pct": 2.8
           },
           {
-            "tranche_name": "B 單【中庸】",
-            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
-            "bid_price": 51.42,
-            "all_in_cost_per_share": 53.79,
-            "lots": 7,
-            "bid_principal_twd": 359940,
-            "win_fee_twd": 16597,
-            "initial_margin_twd": 180370,
-            "settlement_twd": 376537,
-            "est_net_profit_twd": 55553,
-            "est_roi_pct": 14.8,
-            "win_prob_pct": 75.0,
-            "expected_roi_pct": 11.1
+            "tranche_name": "B 單【主戰中樞單】",
+            "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
+            "bid_price": 55.26,
+            "all_in_cost_per_share": 57.8,
+            "lots": 8,
+            "bid_principal_twd": 442080,
+            "win_fee_twd": 20294,
+            "initial_margin_twd": 221440,
+            "settlement_twd": 462374,
+            "est_net_profit_twd": 31444,
+            "est_roi_pct": 6.8
           },
           {
-            "tranche_name": "C 單【確定得標】",
-            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
-            "bid_price": 57.42,
-            "all_in_cost_per_share": 60.07,
-            "lots": 6,
-            "bid_principal_twd": 344520,
-            "win_fee_twd": 15903,
-            "initial_margin_twd": 172660,
-            "settlement_twd": 360423,
-            "est_net_profit_twd": 9940,
-            "est_roi_pct": 2.8,
-            "win_prob_pct": 89.0,
-            "expected_roi_pct": 2.5
+            "tranche_name": "C 單【低接狙擊單】",
+            "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
+            "bid_price": 53.12,
+            "all_in_cost_per_share": 55.64,
+            "lots": 3,
+            "bid_principal_twd": 159360,
+            "win_fee_twd": 7571,
+            "initial_margin_twd": 80080,
+            "settlement_twd": 166931,
+            "est_net_profit_twd": 18251,
+            "est_roi_pct": 10.9
           }
         ],
         "reasoning_steps": [
@@ -1042,45 +921,20 @@
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 19 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 17 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。",
               "【個股定價錨點與安全邊際】競拍底價 38.46 元 ｜ 暫定承銷價 45.4 元 ｜ 同業 PE 合理估值中位數 72.7 元 ｜ 對比興櫃/二級市場最新市價 62.0 元（較底價溢價 +61.2%），本檔最高出價防線（Hard Cap）設於 57.0 元（含費成本 59.56 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 46.8 元（八成落在 39.62～57.4 元）。依據：投標前興櫃均價 61.04 元、競拍 1,818 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 22 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【19 張】（A單 48.32 元 ／ B單 51.42 元 ／ C單 57.42 元），加權含費總成本 54.75 元/股，預估潛在總淨利 NT$ +132,490 元（淨報酬率 +12.7%）。"
+              "【100 萬預算配置結論】最適投標總張數【17 張】（A單 57.38 元 ／ B單 55.26 元 ／ C單 53.12 元），加權含費總成本 58.2 元/股，預估潛在總淨利 NT$ +59,885 元（淨報酬率 +6.1%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 38.46 元 ｜ 暫定承銷價 45.4 元 ｜ 同業 PE 合理估值中位數 72.7 元 ｜ 對比興櫃/二級市場最新市價 62.0 元（較底價溢價 +61.2%），本檔最高出價防線（Hard Cap）設於 57.0 元（含費成本 59.56 元/股）。 【最低得標價預測】回測模型預測最低得標價約 46.8 元（八成落在 39.62～57.4 元）。依據：投標前興櫃均價 61.04 元、競拍 1,818 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 22 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【19 張】（A單 48.32 元 ／ B單 51.42 元 ／ C單 57.42 元），加權含費總成本 54.75 元/股，預估潛在總淨利 NT$ +132,490 元（淨報酬率 +12.7%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 38.46 元 ｜ 暫定承銷價 45.4 元 ｜ 同業 PE 合理估值中位數 72.7 元 ｜ 對比興櫃/二級市場最新市價 62.0 元（較底價溢價 +61.2%），本檔最高出價防線（Hard Cap）設於 57.0 元（含費成本 59.56 元/股）。 【100 萬預算配置結論】最適投標總張數【17 張】（A單 57.38 元 ／ B單 55.26 元 ／ C單 53.12 元），加權含費總成本 58.2 元/股，預估潛在總淨利 NT$ +59,885 元（淨報酬率 +6.1%）。"
           }
-        ],
-        "exit_note": "掛牌後 3 日內賣出的回測：近期回測中得標者的平均實際報酬為 A 單 -6.1%（79% 虧損）、B 單 -10.5%（86% 虧損）、C 單 -18.7%（88% 虧損）；掛牌後 3 日均價的中位數只有投標前興櫃價的 82%（近 20 檔 78%）。本檔預估掛牌後均價約 47.46 元，損益兩平出價上限約 45.22 元，三張單出價都高於此價。",
-        "pricing_method": "backtest_model",
-        "bid_prediction": {
-          "predicted_post_listing": 47.46,
-          "breakeven_bid": 45.22,
-          "predicted_lowest_win": 46.8,
-          "predicted_low_band": 39.62,
-          "predicted_high_band": 57.4,
-          "emerging_price": 61.04,
-          "news_count": 22,
-          "tiers": {
-            "A": {
-              "price": 48.32,
-              "win_prob_pct": 68.0
-            },
-            "B": {
-              "price": 51.42,
-              "win_prob_pct": 75.0
-            },
-            "C": {
-              "price": 57.42,
-              "win_prob_pct": 89.0
-            }
-          }
-        }
+        ]
       },
       "summary_overview": "【科明 (7881)】為櫃檯買賣之「初上櫃」競拍案，由元大證券主辦。本次競拍數量共 1,818 張，最低投標底價為 38.46 元（每標單最低預估保證金加處理費約 NT$ 19,630 元）。投標期間為 2026/12/11 至 2026/12/15，預計於 2026/12/17 開標、2026/12/29 撥券掛牌。",
       "summary_news_digest": "綜合 台灣好新聞、富聯網、經濟日報 等共 5 則近期新聞焦點：(1) 科明強化三大產品線 搶攻眼科醫材商機（台灣好新聞）；(2) 《興櫃股》科明11月營收為0.66億元，年增23.20%（富聯網）；(3) 科明將掛牌 三業務衝鋒（經濟日報）；(4) 科明儀器預計12月底上櫃　看好2027年眼科三大業務續成長（ETtoday財經雲）。",
-      "summary_mode": "extractive"
+      "summary_mode": "extractive",
+      "change_badge": "🆕 新增競拍標的"
     },
     {
       "security_name": "吉晟生",
@@ -1210,18 +1064,6 @@
         "consensus_low": 20.3,
         "consensus_mid": 32.7,
         "consensus_high": 45.1,
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
-        "target_sources": [
-          {
-            "label": "興櫃/二級市場市價",
-            "price": 45.15
-          },
-          {
-            "label": "同業本益比合理價中位數",
-            "price": 20.3
-          }
-        ],
         "suggested_bid_low": 38.4,
         "suggested_bid_high": 41.5,
         "factset": {
@@ -1313,91 +1155,60 @@
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
-      "bid_prediction": {
-        "predicted_post_listing": 35.5,
-        "breakeven_bid": 33.82,
-        "predicted_lowest_win": 31.69,
-        "predicted_low_band": 28.0,
-        "predicted_high_band": 38.87,
-        "emerging_price": 45.61,
-        "news_count": 15,
-        "tiers": {
-          "A": {
-            "price": 32.72,
-            "win_prob_pct": 68.0
-          },
-          "B": {
-            "price": 34.82,
-            "win_prob_pct": 75.0
-          },
-          "C": {
-            "price": 38.92,
-            "win_prob_pct": 89.0
-          }
-        }
-      },
       "ai_strategy": {
         "budget_twd": 1000000,
         "heat_level": "⚡ 中高熱度攻守兼備型",
         "heat_score": 69,
         "target_ref_price": 45.15,
         "target_ref_label": "興櫃/二級市場最新市價 45.15 元",
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
         "hard_cap_price": 41.5,
         "hard_cap_with_fee": 43.37,
-        "total_lots": 27,
-        "weighted_avg_bid": 35.41,
-        "weighted_all_in_cost": 37.05,
-        "total_initial_margin_twd": 479270,
-        "total_settlement_twd": 1000366,
-        "total_est_profit_twd": 213321,
-        "total_roi_pct": 21.3,
+        "total_lots": 24,
+        "weighted_avg_bid": 40.25,
+        "weighted_all_in_cost": 42.12,
+        "total_initial_margin_twd": 484250,
+        "total_settlement_twd": 1010775,
+        "total_est_profit_twd": 68056,
+        "total_roi_pct": 6.7,
         "tranches": [
           {
-            "tranche_name": "A 單【貼近最低得標價】",
-            "role_desc": "模型預測最低得標價 31.69 元再加 3%，成本最低但可能落標",
-            "bid_price": 32.72,
-            "all_in_cost_per_share": 34.24,
-            "lots": 8,
-            "bid_principal_twd": 261760,
-            "win_fee_twd": 12179,
-            "initial_margin_twd": 131280,
-            "settlement_twd": 273939,
-            "est_net_profit_twd": 85672,
-            "est_roi_pct": 31.3,
-            "win_prob_pct": 68.0,
-            "expected_roi_pct": 21.3
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
+            "bid_price": 42.38,
+            "all_in_cost_per_share": 44.34,
+            "lots": 7,
+            "bid_principal_twd": 296660,
+            "win_fee_twd": 13750,
+            "initial_margin_twd": 148730,
+            "settlement_twd": 310410,
+            "est_net_profit_twd": 4249,
+            "est_roi_pct": 1.4
           },
           {
-            "tranche_name": "B 單【中庸】",
-            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
-            "bid_price": 34.82,
-            "all_in_cost_per_share": 36.42,
-            "lots": 11,
-            "bid_principal_twd": 383020,
-            "win_fee_twd": 17636,
-            "initial_margin_twd": 191910,
-            "settlement_twd": 400656,
-            "est_net_profit_twd": 93809,
-            "est_roi_pct": 23.4,
-            "win_prob_pct": 75.0,
-            "expected_roi_pct": 17.5
+            "tranche_name": "B 單【主戰中樞單】",
+            "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
+            "bid_price": 40.26,
+            "all_in_cost_per_share": 42.11,
+            "lots": 10,
+            "bid_principal_twd": 402600,
+            "win_fee_twd": 18517,
+            "initial_margin_twd": 201700,
+            "settlement_twd": 421117,
+            "est_net_profit_twd": 28396,
+            "est_roi_pct": 6.7
           },
           {
-            "tranche_name": "C 單【確定得標】",
-            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
-            "bid_price": 38.92,
-            "all_in_cost_per_share": 40.72,
-            "lots": 8,
-            "bid_principal_twd": 311360,
-            "win_fee_twd": 14411,
-            "initial_margin_twd": 156080,
-            "settlement_twd": 325771,
-            "est_net_profit_twd": 33840,
-            "est_roi_pct": 10.4,
-            "win_prob_pct": 89.0,
-            "expected_roi_pct": 9.3
+            "tranche_name": "C 單【低接狙擊單】",
+            "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
+            "bid_price": 38.12,
+            "all_in_cost_per_share": 39.89,
+            "lots": 7,
+            "bid_principal_twd": 266840,
+            "win_fee_twd": 12408,
+            "initial_margin_twd": 133820,
+            "settlement_twd": 279248,
+            "est_net_profit_twd": 35411,
+            "est_roi_pct": 12.7
           }
         ],
         "reasoning_steps": [
@@ -1422,45 +1233,20 @@
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 27 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 24 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
               "【個股定價錨點與安全邊際】競拍底價 28.0 元 ｜ 暫定承銷價 33.0 元 ｜ 同業 PE 合理估值中位數 20.3 元 ｜ 對比興櫃/二級市場最新市價 45.15 元（較底價溢價 +61.2%），本檔最高出價防線（Hard Cap）設於 41.5 元（含費成本 43.37 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 31.69 元（八成落在 28.0～38.87 元）。依據：投標前興櫃均價 45.61 元、競拍 5,256 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 15 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【27 張】（A單 32.72 元 ／ B單 34.82 元 ／ C單 38.92 元），加權含費總成本 37.05 元/股，預估潛在總淨利 NT$ +213,321 元（淨報酬率 +21.3%）。"
+              "【100 萬預算配置結論】最適投標總張數【24 張】（A單 42.38 元 ／ B單 40.26 元 ／ C單 38.12 元），加權含費總成本 42.12 元/股，預估潛在總淨利 NT$ +68,056 元（淨報酬率 +6.7%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 28.0 元 ｜ 暫定承銷價 33.0 元 ｜ 同業 PE 合理估值中位數 20.3 元 ｜ 對比興櫃/二級市場最新市價 45.15 元（較底價溢價 +61.2%），本檔最高出價防線（Hard Cap）設於 41.5 元（含費成本 43.37 元/股）。 【最低得標價預測】回測模型預測最低得標價約 31.69 元（八成落在 28.0～38.87 元）。依據：投標前興櫃均價 45.61 元、競拍 5,256 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 15 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【27 張】（A單 32.72 元 ／ B單 34.82 元 ／ C單 38.92 元），加權含費總成本 37.05 元/股，預估潛在總淨利 NT$ +213,321 元（淨報酬率 +21.3%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 28.0 元 ｜ 暫定承銷價 33.0 元 ｜ 同業 PE 合理估值中位數 20.3 元 ｜ 對比興櫃/二級市場最新市價 45.15 元（較底價溢價 +61.2%），本檔最高出價防線（Hard Cap）設於 41.5 元（含費成本 43.37 元/股）。 【100 萬預算配置結論】最適投標總張數【24 張】（A單 42.38 元 ／ B單 40.26 元 ／ C單 38.12 元），加權含費總成本 42.12 元/股，預估潛在總淨利 NT$ +68,056 元（淨報酬率 +6.7%）。"
           }
-        ],
-        "exit_note": "掛牌後 3 日內賣出的回測：近期回測中得標者的平均實際報酬為 A 單 -6.1%（79% 虧損）、B 單 -10.5%（86% 虧損）、C 單 -18.7%（88% 虧損）；掛牌後 3 日均價的中位數只有投標前興櫃價的 82%（近 20 檔 78%）。本檔預估掛牌後均價約 35.5 元，損益兩平出價上限約 33.82 元，三張單中不高於此價的有：A 單。",
-        "pricing_method": "backtest_model",
-        "bid_prediction": {
-          "predicted_post_listing": 35.5,
-          "breakeven_bid": 33.82,
-          "predicted_lowest_win": 31.69,
-          "predicted_low_band": 28.0,
-          "predicted_high_band": 38.87,
-          "emerging_price": 45.61,
-          "news_count": 15,
-          "tiers": {
-            "A": {
-              "price": 32.72,
-              "win_prob_pct": 68.0
-            },
-            "B": {
-              "price": 34.82,
-              "win_prob_pct": 75.0
-            },
-            "C": {
-              "price": 38.92,
-              "win_prob_pct": 89.0
-            }
-          }
-        }
+        ]
       },
       "summary_overview": "【吉晟生 (7762)】為櫃檯買賣之「初上櫃」競拍案，由宏遠證券主辦。本次競拍數量共 5,256 張，最低投標底價為 28 元（每標單最低預估保證金加處理費約 NT$ 14,400 元）。投標期間為 2026/12/11 至 2026/12/15，預計於 2026/12/17 開標、2026/12/29 撥券掛牌。",
       "summary_news_digest": "綜合 富聯網、生技投資第一站-Genet觀點、鉅亨網 等共 5 則近期新聞焦點：(1) 《興櫃股》吉晟生11月營收為0.22億元，年減4.15%（富聯網）；(2) 【12/8日股價跌幅】吉晟生(-7.01%)、杏國(-6.58%)、泰合(-6.21%)（生技投資第一站-Genet觀點）；(3) 吉晟生技12月下旬上櫃 明年三大動能支撐成長（鉅亨網）；(4) 瞄準核藥高成長趨勢，吉晟生12月下旬轉上櫃- 新聞（MoneyDJ）。",
-      "summary_mode": "extractive"
+      "summary_mode": "extractive",
+      "change_badge": "🆕 新增競拍標的"
     },
     {
       "security_name": "華芸科技",
@@ -1543,14 +1329,6 @@
           "snippet": ""
         },
         {
-          "title": "華芸科技12月18日轉上櫃 競拍底價每股40元、12月3日開跑",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmRXJjZ2xvdkZjaXpiNEJUYnZsUUR5MmtTbmp0WEp3bHI2akFtRzQydFNJVUhUdXA5dXd0MUlSZjFNQnUwSzhxRjhobFR3T2N6NXRjLUNKZlY0Y2k1X3dLeWNVdjRqWW1DVXhKRnFpaFU3SlByVV84UEpn?oc=5",
-          "source": "BigGo 財經",
-          "published_at": "2026/12/02 19:26",
-          "sort_time": "2026-12-02T19:26:00+08:00",
-          "snippet": ""
-        },
-        {
           "title": "群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92U25XaUdTU2Z3SVJhVjRQQ0J0YjZMc2VjNEUzTVFzUGg5Zjc2bTdjMVJoY3hlZ3hrNi1YLWVyUk5wcHdYVl9TRGJKWUVLVFpTaUpsTHd2cXZRbjjSAWBBVV95cUxPTnlVME5Ra3pfSUxqZ1V0bk5oUFNBa0tpQ3hkWnhyRV9iUDVuN0dXbnB5U04xVEotVktvQmVLblVuNVFxYXBSUjhCRHdkZU9LQWNZYlJmWWdGdVpKRHFOcnY?oc=5",
           "source": "經濟日報",
@@ -1573,6 +1351,14 @@
           "published_at": "2026/11/30 17:01",
           "sort_time": "2026-11-30T17:01:57+08:00",
           "snippet": ""
+        },
+        {
+          "title": "華芸科技4.2億買IBC總部台北科辦掀AI生態系卡位戰- 商情",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KOVpScHhoYmFVYy1TdkNyaGI2MVAtb3d6OFQ2NVIySGF4UDFlNzRIVUpNSlp0WEh4S1NMcGR3VFJOSmUzT2Q4QWtEc1YxSm1udkowd2pDYTU0bngtUkZn?oc=5",
+          "source": "工商時報",
+          "published_at": "2026/06/10 15:00",
+          "sort_time": "2026-06-10T15:00:00+08:00",
+          "snippet": ""
         }
       ],
       "valuation": {
@@ -1590,18 +1376,6 @@
         "consensus_low": 58.3,
         "consensus_mid": 96.1,
         "consensus_high": 133.8,
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
-        "target_sources": [
-          {
-            "label": "興櫃/二級市場市價",
-            "price": 58.3
-          },
-          {
-            "label": "同業本益比合理價中位數",
-            "price": 133.8
-          }
-        ],
         "suggested_bid_low": 49.6,
         "suggested_bid_high": 53.6,
         "factset": {
@@ -1687,91 +1461,60 @@
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 4 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
-      "bid_prediction": {
-        "predicted_post_listing": 40.33,
-        "breakeven_bid": 38.42,
-        "predicted_lowest_win": 41.8,
-        "predicted_low_band": 40.0,
-        "predicted_high_band": 51.27,
-        "emerging_price": 52.23,
-        "news_count": 15,
-        "tiers": {
-          "A": {
-            "price": 43.12,
-            "win_prob_pct": 68.0
-          },
-          "B": {
-            "price": 45.92,
-            "win_prob_pct": 75.0
-          },
-          "C": {
-            "price": 51.32,
-            "win_prob_pct": 89.0
-          }
-        }
-      },
       "ai_strategy": {
         "budget_twd": 1000000,
         "heat_level": "⚡ 中高熱度攻守兼備型",
         "heat_score": 72,
         "target_ref_price": 58.3,
         "target_ref_label": "興櫃/二級市場最新市價 58.3 元",
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
         "hard_cap_price": 53.6,
         "hard_cap_with_fee": 56.01,
-        "total_lots": 21,
-        "weighted_avg_bid": 46.66,
-        "weighted_all_in_cost": 48.82,
-        "total_initial_margin_twd": 491160,
-        "total_settlement_twd": 1025216,
-        "total_est_profit_twd": 193697,
-        "total_roi_pct": 18.9,
+        "total_lots": 18,
+        "weighted_avg_bid": 52.25,
+        "weighted_all_in_cost": 54.67,
+        "total_initial_margin_twd": 471490,
+        "total_settlement_twd": 984107,
+        "total_est_profit_twd": 60675,
+        "total_roi_pct": 6.2,
         "tranches": [
           {
-            "tranche_name": "A 單【貼近最低得標價】",
-            "role_desc": "模型預測最低得標價 41.8 元再加 3%，成本最低但可能落標",
-            "bid_price": 43.12,
-            "all_in_cost_per_share": 45.13,
-            "lots": 6,
-            "bid_principal_twd": 258720,
-            "win_fee_twd": 12042,
-            "initial_margin_twd": 129760,
-            "settlement_twd": 270762,
-            "est_net_profit_twd": 77499,
-            "est_roi_pct": 28.6,
-            "win_prob_pct": 68.0,
-            "expected_roi_pct": 19.4
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
+            "bid_price": 54.38,
+            "all_in_cost_per_share": 56.91,
+            "lots": 5,
+            "bid_principal_twd": 271900,
+            "win_fee_twd": 12636,
+            "initial_margin_twd": 136350,
+            "settlement_twd": 284536,
+            "est_net_profit_twd": 5681,
+            "est_roi_pct": 2.0
           },
           {
-            "tranche_name": "B 單【中庸】",
-            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
-            "bid_price": 45.92,
-            "all_in_cost_per_share": 48.03,
-            "lots": 9,
-            "bid_principal_twd": 413280,
-            "win_fee_twd": 18998,
-            "initial_margin_twd": 207040,
-            "settlement_twd": 432278,
-            "est_net_profit_twd": 90113,
-            "est_roi_pct": 20.8,
-            "win_prob_pct": 75.0,
-            "expected_roi_pct": 15.6
+            "tranche_name": "B 單【主戰中樞單】",
+            "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
+            "bid_price": 52.26,
+            "all_in_cost_per_share": 54.66,
+            "lots": 8,
+            "bid_principal_twd": 418080,
+            "win_fee_twd": 19214,
+            "initial_margin_twd": 209440,
+            "settlement_twd": 437294,
+            "est_net_profit_twd": 27054,
+            "est_roi_pct": 6.2
           },
           {
-            "tranche_name": "C 單【確定得標】",
-            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
-            "bid_price": 51.32,
-            "all_in_cost_per_share": 53.7,
-            "lots": 6,
-            "bid_principal_twd": 307920,
-            "win_fee_twd": 14256,
-            "initial_margin_twd": 154360,
-            "settlement_twd": 322176,
-            "est_net_profit_twd": 26085,
-            "est_roi_pct": 8.1,
-            "win_prob_pct": 89.0,
-            "expected_roi_pct": 7.2
+            "tranche_name": "C 單【低接狙擊單】",
+            "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
+            "bid_price": 50.12,
+            "all_in_cost_per_share": 52.46,
+            "lots": 5,
+            "bid_principal_twd": 250600,
+            "win_fee_twd": 11677,
+            "initial_margin_twd": 125700,
+            "settlement_twd": 262277,
+            "est_net_profit_twd": 27940,
+            "est_roi_pct": 10.7
           }
         ],
         "reasoning_steps": [
@@ -1790,50 +1533,24 @@
             "bullets": [
               "【主要業務定位】網路儲存裝置(NAS)的設計及相關軟、硬體研發及整合。",
               "【營收與獲利體質】近期營收動能較溫和（單月年增 -33.45%），出價宜嚴守安全邊際；高毛利護城河（毛利率 33.58%、營益率 -0.43%）；競拍釋出籌碼僅 1,700 張（供給偏少，法人與大戶搶標易推升得標均價）。最新毛利率 33.58%、營益率 -0.43%、近期累計 EPS 3.80 元 (近4季累計)。",
-              "【近期營運催化劑】《興櫃股》華芸科技11月營收為0.31億元，年減33.45%；華芸科技12月18日轉上櫃 競拍底價每股40元、12月3日開跑。"
+              "【近期營運催化劑】《興櫃股》華芸科技11月營收為0.31億元，年減33.45%；群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購。"
             ],
-            "detail": "【主要業務定位】網路儲存裝置(NAS)的設計及相關軟、硬體研發及整合。 【營收與獲利體質】近期營收動能較溫和（單月年增 -33.45%），出價宜嚴守安全邊際；高毛利護城河（毛利率 33.58%、營益率 -0.43%）；競拍釋出籌碼僅 1,700 張（供給偏少，法人與大戶搶標易推升得標均價）。最新毛利率 33.58%、營益率 -0.43%、近期累計 EPS 3.80 元 (近4季累計)。 【近期營運催化劑】《興櫃股》華芸科技11月營收為0.31億元，年減33.45%；華芸科技12月18日轉上櫃 競拍底價每股40元、12月3日開跑。"
+            "detail": "【主要業務定位】網路儲存裝置(NAS)的設計及相關軟、硬體研發及整合。 【營收與獲利體質】近期營收動能較溫和（單月年增 -33.45%），出價宜嚴守安全邊際；高毛利護城河（毛利率 33.58%、營益率 -0.43%）；競拍釋出籌碼僅 1,700 張（供給偏少，法人與大戶搶標易推升得標均價）。最新毛利率 33.58%、營益率 -0.43%、近期累計 EPS 3.80 元 (近4季累計)。 【近期營運催化劑】《興櫃股》華芸科技11月營收為0.31億元，年減33.45%；群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購。"
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 21 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 18 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
               "【個股定價錨點與安全邊際】競拍底價 40.0 元 ｜ 暫定承銷價 47.2 元 ｜ 同業 PE 合理估值中位數 133.8 元 ｜ 對比興櫃/二級市場最新市價 58.3 元（較底價溢價 +45.7%），本檔最高出價防線（Hard Cap）設於 53.6 元（含費成本 56.01 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 41.8 元（八成落在 40.0～51.27 元）。依據：投標前興櫃均價 52.23 元、競拍 1,700 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 15 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【21 張】（A單 43.12 元 ／ B單 45.92 元 ／ C單 51.32 元），加權含費總成本 48.82 元/股，預估潛在總淨利 NT$ +193,697 元（淨報酬率 +18.9%）。"
+              "【100 萬預算配置結論】最適投標總張數【18 張】（A單 54.38 元 ／ B單 52.26 元 ／ C單 50.12 元），加權含費總成本 54.67 元/股，預估潛在總淨利 NT$ +60,675 元（淨報酬率 +6.2%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 40.0 元 ｜ 暫定承銷價 47.2 元 ｜ 同業 PE 合理估值中位數 133.8 元 ｜ 對比興櫃/二級市場最新市價 58.3 元（較底價溢價 +45.7%），本檔最高出價防線（Hard Cap）設於 53.6 元（含費成本 56.01 元/股）。 【最低得標價預測】回測模型預測最低得標價約 41.8 元（八成落在 40.0～51.27 元）。依據：投標前興櫃均價 52.23 元、競拍 1,700 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 15 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【21 張】（A單 43.12 元 ／ B單 45.92 元 ／ C單 51.32 元），加權含費總成本 48.82 元/股，預估潛在總淨利 NT$ +193,697 元（淨報酬率 +18.9%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 40.0 元 ｜ 暫定承銷價 47.2 元 ｜ 同業 PE 合理估值中位數 133.8 元 ｜ 對比興櫃/二級市場最新市價 58.3 元（較底價溢價 +45.7%），本檔最高出價防線（Hard Cap）設於 53.6 元（含費成本 56.01 元/股）。 【100 萬預算配置結論】最適投標總張數【18 張】（A單 54.38 元 ／ B單 52.26 元 ／ C單 50.12 元），加權含費總成本 54.67 元/股，預估潛在總淨利 NT$ +60,675 元（淨報酬率 +6.2%）。"
           }
-        ],
-        "exit_note": "掛牌後 3 日內賣出的回測：近期回測中得標者的平均實際報酬為 A 單 -6.1%（79% 虧損）、B 單 -10.5%（86% 虧損）、C 單 -18.7%（88% 虧損）；掛牌後 3 日均價的中位數只有投標前興櫃價的 82%（近 20 檔 78%）。本檔預估掛牌後均價約 40.33 元，損益兩平出價上限約 38.42 元，三張單出價都高於此價。",
-        "pricing_method": "backtest_model",
-        "bid_prediction": {
-          "predicted_post_listing": 40.33,
-          "breakeven_bid": 38.42,
-          "predicted_lowest_win": 41.8,
-          "predicted_low_band": 40.0,
-          "predicted_high_band": 51.27,
-          "emerging_price": 52.23,
-          "news_count": 15,
-          "tiers": {
-            "A": {
-              "price": 43.12,
-              "win_prob_pct": 68.0
-            },
-            "B": {
-              "price": 45.92,
-              "win_prob_pct": 75.0
-            },
-            "C": {
-              "price": 51.32,
-              "win_prob_pct": 89.0
-            }
-          }
-        }
+        ]
       },
       "summary_overview": "【華芸科技 (7801)】為櫃檯買賣之「初上櫃」競拍案，由群益證券主辦。本次競拍數量共 1,700 張，最低投標底價為 40 元（每標單最低預估保證金加處理費約 NT$ 20,400 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 富聯網、BigGo 財經、經濟日報 等共 5 則近期新聞焦點：(1) 《興櫃股》華芸科技11月營收為0.31億元，年減33.45%（富聯網）；(2) 華芸科技12月18日轉上櫃 競拍底價每股40元、12月3日開跑（BigGo 財經）；(3) 群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購（經濟日報）；(4) 華碩和威剛都是大股東 華芸科技12/18上櫃 明起競拍 底價40元（鉅亨網）。",
+      "summary_news_digest": "綜合 富聯網、經濟日報、鉅亨網 等共 5 則近期新聞焦點：(1) 《興櫃股》華芸科技11月營收為0.31億元，年減33.45%（富聯網）；(2) 群益金鼎證券主辦華芸科技上櫃 12月3日起競拍12月8日起申購（經濟日報）；(3) 華碩和威剛都是大股東 華芸科技12/18上櫃 明起競拍 底價40元（鉅亨網）；(4) 華芸科技初上櫃前現增250萬股案，每股暫定45.20元、公開申購期間12/8~10(更正)（台視全球資訊網）。",
       "summary_mode": "extractive"
     },
     {
@@ -1909,11 +1626,11 @@
       },
       "news": [
         {
-          "title": "《興櫃股》大大寬頻擬現增600萬股 每股承銷價53.17元",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlFDRmlheC14Ynd4SEs3ZFpXd3R1SW1yS0Q0bzNubzg1UDU2aXB4TVRPX2RmVTF2REJNVDF0QjJ4Skdxbm5SZ3lkamU0dUNnUEN0ZjRZSFAzSXBhams4eUpaTkpuMTNFRFBWWkZFZ1NpbE1rc0c0b2UyanEtaGVHZzRuU1draUZq?oc=5",
+          "title": "《興櫃股》大大寬頻11月營收為0.80億元，年增4.57%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWV1am5EWkh2LV82Zkx0X1Z0NHVOcDM1RTdrZXpwNE1McGUyZjZ5X2tqZTVsLTFqTVI2dE5aVGE3aFpTS015QmNrVFBSWGlnWWpKaTQ3T1BQNUxCLVhVLUd6Zko1LUZIYU1ySmx5QzYyQ0JVcGp4OUY4bXYxam1hTVBxZ2l1a0Y4?oc=5",
           "source": "富聯網",
-          "published_at": "2026/12/09 16:42",
-          "sort_time": "2026-12-09T16:42:00+08:00",
+          "published_at": "2026/12/09 16:30",
+          "sort_time": "2026-12-09T16:30:00+08:00",
           "snippet": ""
         },
         {
@@ -1925,11 +1642,19 @@
           "snippet": ""
         },
         {
-          "title": "大大寬頻競拍登場 底價48.6元",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LRTAtSlBKVzJQMlM4a1ZVc0JncjVhNG40UUs4WUV5SFhfb3hXRWM5Z0RuaERVc2MzbW5TcE83OExWbVhqOHpsRGpVM1NWV1NYVlBPdGVLcjdlRWfSAWBBVV95cUxQQkxEVFZCQ1FRbllBWWswc3BrOVRtWU9HcHJpWjgxbkl6QWFON3Q0MWpEMEcweGpKZ2EzbUljSXZqQm9obHh4aVhTb0lvbW9DU3puaGJ4YkozYXo2aFZObDI?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026/12/02 11:37",
-          "sort_time": "2026-12-02T11:37:48+08:00",
+          "title": "大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NSm96RkppWTB1WXV5QUQ3c1R6aHVKczUtTURJeXRhRFVZaklvQ1JCZXpsVTc2S1RNUlJnMWRCN2lkdmtXdlVyVExhTUlqWFE?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026/12/02 14:42",
+          "sort_time": "2026-12-02T14:42:30+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "大大寬頻下月上市",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yWlFwNG4wZVlDTmJtWGRadDdCOVBHYUhNZ241NHNsd2JKWGhkYWx2RGtzOVBGa1NrMTh6R2lBSjdpQl9TSUE2QmxtbWJHRDBr0gFWQVVfeXFMTktSOW42YUFGc3BvREIzREg2NlgtdFUzSnJENVk4TGZJWEwtV3pwYWZRMVlsd3JhXzcwbTR6bktFRzE2Y2swWlNYUzJaMTZXX3dIV001NXc?oc=5",
+          "source": "UDN",
+          "published_at": "2026/11/18 16:00",
+          "sort_time": "2026-11-18T16:00:00+08:00",
           "snippet": ""
         },
         {
@@ -1938,14 +1663,6 @@
           "source": "工商時報",
           "published_at": "2026/11/18 16:00",
           "sort_time": "2026-11-18T16:00:00+08:00",
-          "snippet": ""
-        },
-        {
-          "title": "有線電視解緊箍3／大大寬頻結盟中華電跨界突圍 上市在即再引注目",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UZ1NOclRnU05TSjV3cUFQdTJGeTNWNHNiaUdVamdqZFlsV2dOdjdVY0p4eG1kVm52dUJRaFJINWcxZDVoOFVXbGtwTWNKb1lRMS1zazM5eW9Lbms?oc=5",
-          "source": "鏡週刊Mirror Media",
-          "published_at": "2026/10/18 15:00",
-          "sort_time": "2026-10-18T15:00:00+08:00",
           "snippet": ""
         }
       ],
@@ -1964,18 +1681,6 @@
         "consensus_low": 71.5,
         "consensus_mid": 119.0,
         "consensus_high": 166.4,
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
-        "target_sources": [
-          {
-            "label": "興櫃/二級市場市價",
-            "price": 71.5
-          },
-          {
-            "label": "同業本益比合理價中位數",
-            "price": 166.4
-          }
-        ],
         "suggested_bid_low": 60.8,
         "suggested_bid_high": 65.8,
         "factset": {
@@ -2065,91 +1770,60 @@
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
-      "bid_prediction": {
-        "predicted_post_listing": 53.26,
-        "breakeven_bid": 50.74,
-        "predicted_lowest_win": 49.94,
-        "predicted_low_band": 48.6,
-        "predicted_high_band": 61.25,
-        "emerging_price": 68.78,
-        "news_count": 25,
-        "tiers": {
-          "A": {
-            "price": 51.52,
-            "win_prob_pct": 68.0
-          },
-          "B": {
-            "price": 54.82,
-            "win_prob_pct": 75.0
-          },
-          "C": {
-            "price": 61.32,
-            "win_prob_pct": 89.0
-          }
-        }
-      },
       "ai_strategy": {
         "budget_twd": 1000000,
         "heat_level": "🛡️ 溫和價值防禦型",
         "heat_score": 57,
         "target_ref_price": 71.5,
         "target_ref_label": "興櫃/二級市場最新市價 71.5 元",
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
         "hard_cap_price": 65.8,
         "hard_cap_with_fee": 68.76,
-        "total_lots": 17,
-        "weighted_avg_bid": 55.76,
-        "weighted_all_in_cost": 58.34,
-        "total_initial_margin_twd": 475170,
-        "total_settlement_twd": 991797,
-        "total_est_profit_twd": 218355,
-        "total_roi_pct": 22.0,
+        "total_lots": 15,
+        "weighted_avg_bid": 63.52,
+        "weighted_all_in_cost": 66.46,
+        "total_initial_margin_twd": 477610,
+        "total_settlement_twd": 996897,
+        "total_est_profit_twd": 70885,
+        "total_roi_pct": 7.1,
         "tranches": [
           {
-            "tranche_name": "A 單【貼近最低得標價】",
-            "role_desc": "模型預測最低得標價 49.94 元再加 3%，成本最低但可能落標",
-            "bid_price": 51.52,
-            "all_in_cost_per_share": 53.92,
-            "lots": 5,
-            "bid_principal_twd": 257600,
-            "win_fee_twd": 11992,
-            "initial_margin_twd": 129200,
-            "settlement_twd": 269592,
-            "est_net_profit_twd": 86335,
-            "est_roi_pct": 32.0,
-            "win_prob_pct": 68.0,
-            "expected_roi_pct": 21.8
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
+            "bid_price": 66.38,
+            "all_in_cost_per_share": 69.47,
+            "lots": 4,
+            "bid_principal_twd": 265520,
+            "win_fee_twd": 12348,
+            "initial_margin_twd": 133160,
+            "settlement_twd": 277868,
+            "est_net_profit_twd": 6874,
+            "est_roi_pct": 2.5
           },
           {
-            "tranche_name": "B 單【中庸】",
-            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
-            "bid_price": 54.82,
-            "all_in_cost_per_share": 57.34,
+            "tranche_name": "B 單【主戰中樞單】",
+            "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
+            "bid_price": 63.26,
+            "all_in_cost_per_share": 66.16,
             "lots": 7,
-            "bid_principal_twd": 383740,
-            "win_fee_twd": 17668,
-            "initial_margin_twd": 192270,
-            "settlement_twd": 401408,
-            "est_net_profit_twd": 96890,
-            "est_roi_pct": 24.1,
-            "win_prob_pct": 75.0,
-            "expected_roi_pct": 18.1
+            "bid_principal_twd": 442820,
+            "win_fee_twd": 20327,
+            "initial_margin_twd": 221810,
+            "settlement_twd": 463147,
+            "est_net_profit_twd": 35151,
+            "est_roi_pct": 7.6
           },
           {
-            "tranche_name": "C 單【確定得標】",
-            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
-            "bid_price": 61.32,
-            "all_in_cost_per_share": 64.16,
-            "lots": 5,
-            "bid_principal_twd": 306600,
-            "win_fee_twd": 14197,
-            "initial_margin_twd": 153700,
-            "settlement_twd": 320797,
-            "est_net_profit_twd": 35130,
-            "est_roi_pct": 11.0,
-            "win_prob_pct": 89.0,
-            "expected_roi_pct": 9.8
+            "tranche_name": "C 單【低接狙擊單】",
+            "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
+            "bid_price": 61.12,
+            "all_in_cost_per_share": 63.97,
+            "lots": 4,
+            "bid_principal_twd": 244480,
+            "win_fee_twd": 11402,
+            "initial_margin_twd": 122640,
+            "settlement_twd": 255882,
+            "est_net_profit_twd": 28860,
+            "est_roi_pct": 11.3
           }
         ],
         "reasoning_steps": [
@@ -2168,50 +1842,24 @@
             "bullets": [
               "【主要業務定位】寬頻服務。",
               "【營收與獲利體質】近期營收動能較溫和（單月年增 4.57%），出價宜嚴守安全邊際；高毛利護城河（毛利率 56.02%、營益率 33.63%）；競拍釋出總張數達 4,320 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 56.02%、營益率 33.63%、近期累計 EPS 7.02 元 (近4季累計)。",
-              "【近期營運催化劑】《興櫃股》大大寬頻擬現增600萬股 每股承銷價53.17元；準上市：大大寬頻(7901)初次上市現增600萬股，承銷價每股53.17元。"
+              "【近期營運催化劑】《興櫃股》大大寬頻11月營收為0.80億元，年增4.57%；準上市：大大寬頻(7901)初次上市現增600萬股，承銷價每股53.17元。"
             ],
-            "detail": "【主要業務定位】寬頻服務。 【營收與獲利體質】近期營收動能較溫和（單月年增 4.57%），出價宜嚴守安全邊際；高毛利護城河（毛利率 56.02%、營益率 33.63%）；競拍釋出總張數達 4,320 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 56.02%、營益率 33.63%、近期累計 EPS 7.02 元 (近4季累計)。 【近期營運催化劑】《興櫃股》大大寬頻擬現增600萬股 每股承銷價53.17元；準上市：大大寬頻(7901)初次上市現增600萬股，承銷價每股53.17元。"
+            "detail": "【主要業務定位】寬頻服務。 【營收與獲利體質】近期營收動能較溫和（單月年增 4.57%），出價宜嚴守安全邊際；高毛利護城河（毛利率 56.02%、營益率 33.63%）；競拍釋出總張數達 4,320 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 56.02%、營益率 33.63%、近期累計 EPS 7.02 元 (近4季累計)。 【近期營運催化劑】《興櫃股》大大寬頻11月營收為0.80億元，年增4.57%；準上市：大大寬頻(7901)初次上市現增600萬股，承銷價每股53.17元。"
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 17 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 15 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。",
               "【個股定價錨點與安全邊際】競拍底價 48.6 元 ｜ 暫定承銷價 57.3 元 ｜ 同業 PE 合理估值中位數 166.4 元 ｜ 對比興櫃/二級市場最新市價 71.5 元（較底價溢價 +47.1%），本檔最高出價防線（Hard Cap）設於 65.8 元（含費成本 68.76 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 49.94 元（八成落在 48.6～61.25 元）。依據：投標前興櫃均價 68.78 元、競拍 4,320 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 25 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【17 張】（A單 51.52 元 ／ B單 54.82 元 ／ C單 61.32 元），加權含費總成本 58.34 元/股，預估潛在總淨利 NT$ +218,355 元（淨報酬率 +22.0%）。"
+              "【100 萬預算配置結論】最適投標總張數【15 張】（A單 66.38 元 ／ B單 63.26 元 ／ C單 61.12 元），加權含費總成本 66.46 元/股，預估潛在總淨利 NT$ +70,885 元（淨報酬率 +7.1%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。 【個股定價錨點與安全邊際】競拍底價 48.6 元 ｜ 暫定承銷價 57.3 元 ｜ 同業 PE 合理估值中位數 166.4 元 ｜ 對比興櫃/二級市場最新市價 71.5 元（較底價溢價 +47.1%），本檔最高出價防線（Hard Cap）設於 65.8 元（含費成本 68.76 元/股）。 【最低得標價預測】回測模型預測最低得標價約 49.94 元（八成落在 48.6～61.25 元）。依據：投標前興櫃均價 68.78 元、競拍 4,320 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 25 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【17 張】（A單 51.52 元 ／ B單 54.82 元 ／ C單 61.32 元），加權含費總成本 58.34 元/股，預估潛在總淨利 NT$ +218,355 元（淨報酬率 +22.0%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。 【個股定價錨點與安全邊際】競拍底價 48.6 元 ｜ 暫定承銷價 57.3 元 ｜ 同業 PE 合理估值中位數 166.4 元 ｜ 對比興櫃/二級市場最新市價 71.5 元（較底價溢價 +47.1%），本檔最高出價防線（Hard Cap）設於 65.8 元（含費成本 68.76 元/股）。 【100 萬預算配置結論】最適投標總張數【15 張】（A單 66.38 元 ／ B單 63.26 元 ／ C單 61.12 元），加權含費總成本 66.46 元/股，預估潛在總淨利 NT$ +70,885 元（淨報酬率 +7.1%）。"
           }
-        ],
-        "exit_note": "掛牌後 3 日內賣出的回測：近期回測中得標者的平均實際報酬為 A 單 -6.1%（79% 虧損）、B 單 -10.5%（86% 虧損）、C 單 -18.7%（88% 虧損）；掛牌後 3 日均價的中位數只有投標前興櫃價的 82%（近 20 檔 78%）。本檔預估掛牌後均價約 53.26 元，損益兩平出價上限約 50.74 元，三張單出價都高於此價。",
-        "pricing_method": "backtest_model",
-        "bid_prediction": {
-          "predicted_post_listing": 53.26,
-          "breakeven_bid": 50.74,
-          "predicted_lowest_win": 49.94,
-          "predicted_low_band": 48.6,
-          "predicted_high_band": 61.25,
-          "emerging_price": 68.78,
-          "news_count": 25,
-          "tiers": {
-            "A": {
-              "price": 51.52,
-              "win_prob_pct": 68.0
-            },
-            "B": {
-              "price": 54.82,
-              "win_prob_pct": 75.0
-            },
-            "C": {
-              "price": 61.32,
-              "win_prob_pct": 89.0
-            }
-          }
-        }
+        ]
       },
       "summary_overview": "【大大寬頻 (7901)】為集中交易市場之「初上市」競拍案，由國泰證券主辦。本次競拍數量共 4,320 張，最低投標底價為 48.6 元（每標單最低預估保證金加處理費約 NT$ 24,700 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 富聯網、經濟日報、工商時報 等共 5 則近期新聞焦點：(1) 《興櫃股》大大寬頻擬現增600萬股 每股承銷價53.17元（富聯網）；(2) 準上市：大大寬頻(7901)初次上市現增600萬股，承銷價每股53.17元（富聯網）；(3) 大大寬頻競拍登場 底價48.6元（經濟日報）；(4) 大大寬頻首家民營固網上市- 日報（工商時報）。",
+      "summary_news_digest": "綜合 富聯網、鉅亨網、UDN 等共 5 則近期新聞焦點：(1) 《興櫃股》大大寬頻11月營收為0.80億元，年增4.57%（富聯網）；(2) 準上市：大大寬頻(7901)初次上市現增600萬股，承銷價每股53.17元（富聯網）；(3) 大大寬頻12月3日展開競拍每股底價48.6元 12月18日上市（鉅亨網）；(4) 大大寬頻下月上市（UDN）。",
       "summary_mode": "extractive"
     },
     {
@@ -2287,14 +1935,6 @@
       },
       "news": [
         {
-          "title": "《興櫃股》宏偉現增發行價每股72元",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZlRDcDFZWndIeTFNck9aZDFLSUhhalZDbTF6M294QTdzOEhSMlRvb1c4REoyWk1ITThVWndXN3BITk1FTzZYbTZ0WGd1c2NOZ00wQnpSM3ZJYzc4b1IxZ01fV3lVT0JEaHloczFURXYxZEx0a2RrRmlTazNNZHhQcWdQZWdxcmIy?oc=5",
-          "source": "富聯網",
-          "published_at": "2026/12/09 16:50",
-          "sort_time": "2026-12-09T16:50:00+08:00",
-          "snippet": ""
-        },
-        {
           "title": "太執著宏偉目標易偏離正軌？揭開科技演進的墊腳石法則- 書房",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5OWpGWEt3QU1BV1JKSlRIcldkY3RnNWtBTUZqay0tc2tfZ0M1TEpDcEtRb2RfN195NWIzZ2dqQ0EzR3R4UThjUTRsZ2V6Mm5BcjFzb0xRQXktc2M5M0dn?oc=5",
           "source": "工商時報",
@@ -2308,6 +1948,14 @@
           "source": "MoneyDJ",
           "published_at": "2026/12/07 10:27",
           "sort_time": "2026-12-07T10:27:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "宏偉11月營收1.92億元年增71.58% 1—11月達19.78億元",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nREhWUWk5NHB6R2F1SnNiZDI3cVhCeGN3LVZoT3ZQYk5yVGhJc2VfMVY0TW1DT0Y3WUc5c2hNT21OaXM1UnIyOXVUTlRvWTg?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026/12/05 04:18",
+          "sort_time": "2026-12-05T04:18:14+08:00",
           "snippet": ""
         },
         {
@@ -2342,22 +1990,6 @@
         "consensus_low": 90.0,
         "consensus_mid": 105.7,
         "consensus_high": 132.8,
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
-        "target_sources": [
-          {
-            "label": "興櫃/二級市場市價",
-            "price": 94.3
-          },
-          {
-            "label": "同業本益比合理價中位數",
-            "price": 132.8
-          },
-          {
-            "label": "永豐報告目標價",
-            "price": 90.0
-          }
-        ],
         "suggested_bid_low": 80.2,
         "suggested_bid_high": 86.8,
         "factset": {
@@ -2451,91 +2083,60 @@
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告，並從報告中萃取出參考定價：90.0 元（已納入上方共識價格計算）。"
         ]
       },
-      "bid_prediction": {
-        "predicted_post_listing": 77.56,
-        "breakeven_bid": 73.89,
-        "predicted_lowest_win": 68.55,
-        "predicted_low_band": 60.0,
-        "predicted_high_band": 84.08,
-        "emerging_price": 99.59,
-        "news_count": 17,
-        "tiers": {
-          "A": {
-            "price": 70.72,
-            "win_prob_pct": 68.0
-          },
-          "B": {
-            "price": 75.22,
-            "win_prob_pct": 75.0
-          },
-          "C": {
-            "price": 84.12,
-            "win_prob_pct": 89.0
-          }
-        }
-      },
       "ai_strategy": {
         "budget_twd": 1000000,
         "heat_level": "🔥 高熱度積極搶標型",
         "heat_score": 79,
         "target_ref_price": 94.3,
         "target_ref_label": "興櫃/二級市場最新市價 94.3 元",
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
         "hard_cap_price": 86.8,
         "hard_cap_with_fee": 90.71,
-        "total_lots": 13,
-        "weighted_avg_bid": 76.57,
-        "weighted_all_in_cost": 80.11,
-        "total_initial_margin_twd": 299838,
-        "total_settlement_twd": 1041456,
-        "total_est_profit_twd": 179049,
-        "total_roi_pct": 17.2,
+        "total_lots": 11,
+        "weighted_avg_bid": 84.64,
+        "weighted_all_in_cost": 88.56,
+        "total_initial_margin_twd": 280518,
+        "total_settlement_twd": 974157,
+        "total_est_profit_twd": 58578,
+        "total_roi_pct": 6.0,
         "tranches": [
           {
-            "tranche_name": "A 單【貼近最低得標價】",
-            "role_desc": "模型預測最低得標價 68.55 元再加 3%，成本最低但可能落標",
-            "bid_price": 70.72,
-            "all_in_cost_per_share": 74.0,
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
+            "bid_price": 87.38,
+            "all_in_cost_per_share": 91.41,
             "lots": 4,
-            "bid_principal_twd": 282880,
-            "win_fee_twd": 13130,
-            "initial_margin_twd": 85264,
-            "settlement_twd": 296010,
-            "est_net_profit_twd": 79530,
-            "est_roi_pct": 26.9,
-            "win_prob_pct": 68.0,
-            "expected_roi_pct": 18.3
+            "bid_principal_twd": 349520,
+            "win_fee_twd": 16128,
+            "initial_margin_twd": 105256,
+            "settlement_twd": 365648,
+            "est_net_profit_twd": 9892,
+            "est_roi_pct": 2.7
           },
           {
-            "tranche_name": "B 單【中庸】",
-            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
-            "bid_price": 75.22,
-            "all_in_cost_per_share": 78.68,
+            "tranche_name": "B 單【主戰中樞單】",
+            "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
+            "bid_price": 84.26,
+            "all_in_cost_per_share": 88.13,
             "lots": 5,
-            "bid_principal_twd": 376100,
-            "win_fee_twd": 17324,
-            "initial_margin_twd": 113230,
-            "settlement_twd": 393424,
-            "est_net_profit_twd": 76001,
-            "est_roi_pct": 19.3,
-            "win_prob_pct": 75.0,
-            "expected_roi_pct": 14.5
+            "bid_principal_twd": 421300,
+            "win_fee_twd": 19358,
+            "initial_margin_twd": 126790,
+            "settlement_twd": 440658,
+            "est_net_profit_twd": 28767,
+            "est_roi_pct": 6.5
           },
           {
-            "tranche_name": "C 單【確定得標】",
-            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
-            "bid_price": 84.12,
-            "all_in_cost_per_share": 88.01,
-            "lots": 4,
-            "bid_principal_twd": 336480,
-            "win_fee_twd": 15542,
-            "initial_margin_twd": 101344,
-            "settlement_twd": 352022,
-            "est_net_profit_twd": 23518,
-            "est_roi_pct": 6.7,
-            "win_prob_pct": 89.0,
-            "expected_roi_pct": 6.0
+            "tranche_name": "C 單【低接狙擊單】",
+            "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
+            "bid_price": 80.12,
+            "all_in_cost_per_share": 83.93,
+            "lots": 2,
+            "bid_principal_twd": 160240,
+            "win_fee_twd": 7611,
+            "initial_margin_twd": 48472,
+            "settlement_twd": 167851,
+            "est_net_profit_twd": 19919,
+            "est_roi_pct": 11.9
           }
         ],
         "reasoning_steps": [
@@ -2554,50 +2155,24 @@
             "bullets": [
               "【主要業務定位】客、貨用電梯之製造加工及買賣業務、客、貨用電梯之修繕及保養業務、高低壓配電盤、各種自動門、輸送機械等之設計製造加工及買賣業務。",
               "【營收與獲利體質】營收爆發力強勁（單月年增 71.58%、累計年增 31.25%）；高毛利護城河（毛利率 48.57%、營益率 38.22%）；競拍釋出總張數達 5,617 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 48.57%、營益率 38.22%、近期累計 EPS 10.46 元 (近4季累計)。",
-              "【近期營運催化劑】《興櫃股》宏偉現增發行價每股72元；太執著宏偉目標易偏離正軌？揭開科技演進的墊腳石法則- 書房。"
+              "【近期營運催化劑】太執著宏偉目標易偏離正軌？揭開科技演進的墊腳石法則- 書房；宏偉今年營運拚高、殖利率佳；12/18上櫃- 新聞。"
             ],
-            "detail": "【主要業務定位】客、貨用電梯之製造加工及買賣業務、客、貨用電梯之修繕及保養業務、高低壓配電盤、各種自動門、輸送機械等之設計製造加工及買賣業務。 【營收與獲利體質】營收爆發力強勁（單月年增 71.58%、累計年增 31.25%）；高毛利護城河（毛利率 48.57%、營益率 38.22%）；競拍釋出總張數達 5,617 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 48.57%、營益率 38.22%、近期累計 EPS 10.46 元 (近4季累計)。 【近期營運催化劑】《興櫃股》宏偉現增發行價每股72元；太執著宏偉目標易偏離正軌？揭開科技演進的墊腳石法則- 書房。"
+            "detail": "【主要業務定位】客、貨用電梯之製造加工及買賣業務、客、貨用電梯之修繕及保養業務、高低壓配電盤、各種自動門、輸送機械等之設計製造加工及買賣業務。 【營收與獲利體質】營收爆發力強勁（單月年增 71.58%、累計年增 31.25%）；高毛利護城河（毛利率 48.57%、營益率 38.22%）；競拍釋出總張數達 5,617 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 48.57%、營益率 38.22%、近期累計 EPS 10.46 元 (近4季累計)。 【近期營運催化劑】太執著宏偉目標易偏離正軌？揭開科技演進的墊腳石法則- 書房；宏偉今年營運拚高、殖利率佳；12/18上櫃- 新聞。"
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 13 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 11 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。",
               "【個股定價錨點與安全邊際】競拍底價 60.0 元 ｜ 暫定承銷價 70.8 元 ｜ 同業 PE 合理估值中位數 132.8 元 ｜ 對比興櫃/二級市場最新市價 94.3 元（較底價溢價 +57.2%），本檔最高出價防線（Hard Cap）設於 86.8 元（含費成本 90.71 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 68.55 元（八成落在 60.0～84.08 元）。依據：投標前興櫃均價 99.59 元、競拍 5,617 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 17 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【13 張】（A單 70.72 元 ／ B單 75.22 元 ／ C單 84.12 元），加權含費總成本 80.11 元/股，預估潛在總淨利 NT$ +179,049 元（淨報酬率 +17.2%）。"
+              "【100 萬預算配置結論】最適投標總張數【11 張】（A單 87.38 元 ／ B單 84.26 元 ／ C單 80.12 元），加權含費總成本 88.56 元/股，預估潛在總淨利 NT$ +58,578 元（淨報酬率 +6.0%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 60.0 元 ｜ 暫定承銷價 70.8 元 ｜ 同業 PE 合理估值中位數 132.8 元 ｜ 對比興櫃/二級市場最新市價 94.3 元（較底價溢價 +57.2%），本檔最高出價防線（Hard Cap）設於 86.8 元（含費成本 90.71 元/股）。 【最低得標價預測】回測模型預測最低得標價約 68.55 元（八成落在 60.0～84.08 元）。依據：投標前興櫃均價 99.59 元、競拍 5,617 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 17 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【13 張】（A單 70.72 元 ／ B單 75.22 元 ／ C單 84.12 元），加權含費總成本 80.11 元/股，預估潛在總淨利 NT$ +179,049 元（淨報酬率 +17.2%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 60.0 元 ｜ 暫定承銷價 70.8 元 ｜ 同業 PE 合理估值中位數 132.8 元 ｜ 對比興櫃/二級市場最新市價 94.3 元（較底價溢價 +57.2%），本檔最高出價防線（Hard Cap）設於 86.8 元（含費成本 90.71 元/股）。 【100 萬預算配置結論】最適投標總張數【11 張】（A單 87.38 元 ／ B單 84.26 元 ／ C單 80.12 元），加權含費總成本 88.56 元/股，預估潛在總淨利 NT$ +58,578 元（淨報酬率 +6.0%）。"
           }
-        ],
-        "exit_note": "掛牌後 3 日內賣出的回測：近期回測中得標者的平均實際報酬為 A 單 -6.1%（79% 虧損）、B 單 -10.5%（86% 虧損）、C 單 -18.7%（88% 虧損）；掛牌後 3 日均價的中位數只有投標前興櫃價的 82%（近 20 檔 78%）。本檔預估掛牌後均價約 77.56 元，損益兩平出價上限約 73.89 元，三張單中不高於此價的有：A 單。",
-        "pricing_method": "backtest_model",
-        "bid_prediction": {
-          "predicted_post_listing": 77.56,
-          "breakeven_bid": 73.89,
-          "predicted_lowest_win": 68.55,
-          "predicted_low_band": 60.0,
-          "predicted_high_band": 84.08,
-          "emerging_price": 99.59,
-          "news_count": 17,
-          "tiers": {
-            "A": {
-              "price": 70.72,
-              "win_prob_pct": 68.0
-            },
-            "B": {
-              "price": 75.22,
-              "win_prob_pct": 75.0
-            },
-            "C": {
-              "price": 84.12,
-              "win_prob_pct": 89.0
-            }
-          }
-        }
+        ]
       },
       "summary_overview": "【宏偉 (4565)】為櫃檯買賣之「初上櫃」競拍案，由中國信託證券主辦。本次競拍數量共 5,617 張，最低投標底價為 60 元（每標單最低預估保證金加處理費約 NT$ 18,400 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 富聯網、工商時報、MoneyDJ 等共 5 則近期新聞焦點：(1) 《興櫃股》宏偉現增發行價每股72元（富聯網）；(2) 太執著宏偉目標易偏離正軌？揭開科技演進的墊腳石法則- 書房（工商時報）；(3) 宏偉今年營運拚高、殖利率佳；12/18上櫃- 新聞（MoneyDJ）；(4) 出版傳媒(601999.SH)：董事、總經理費宏偉辭職（TradingView）。",
+      "summary_news_digest": "綜合 工商時報、MoneyDJ、鉅亨網 等共 5 則近期新聞焦點：(1) 太執著宏偉目標易偏離正軌？揭開科技演進的墊腳石法則- 書房（工商時報）；(2) 宏偉今年營運拚高、殖利率佳；12/18上櫃- 新聞（MoneyDJ）；(3) 宏偉11月營收1.92億元年增71.58% 1—11月達19.78億元（鉅亨網）；(4) 出版傳媒(601999.SH)：董事、總經理費宏偉辭職（TradingView）。",
       "summary_mode": "extractive"
     },
     {
@@ -2728,18 +2303,6 @@
         "consensus_low": 28.6,
         "consensus_mid": 39.8,
         "consensus_high": 51.0,
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
-        "target_sources": [
-          {
-            "label": "興櫃/二級市場市價",
-            "price": 51.0
-          },
-          {
-            "label": "同業本益比合理價中位數",
-            "price": 28.6
-          }
-        ],
         "suggested_bid_low": 43.4,
         "suggested_bid_high": 46.9,
         "factset": {
@@ -2831,91 +2394,60 @@
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
-      "bid_prediction": {
-        "predicted_post_listing": 51.94,
-        "breakeven_bid": 49.48,
-        "predicted_lowest_win": 48.57,
-        "predicted_low_band": 41.12,
-        "predicted_high_band": 59.57,
-        "emerging_price": 66.44,
-        "news_count": 16,
-        "tiers": {
-          "A": {
-            "price": 50.12,
-            "win_prob_pct": 68.0
-          },
-          "B": {
-            "price": 53.32,
-            "win_prob_pct": 75.0
-          },
-          "C": {
-            "price": 59.62,
-            "win_prob_pct": 89.0
-          }
-        }
-      },
       "ai_strategy": {
         "budget_twd": 1000000,
         "heat_level": "🔥 高熱度積極搶標型",
         "heat_score": 84,
         "target_ref_price": 51.0,
         "target_ref_label": "興櫃/二級市場最新市價 51.0 元",
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
         "hard_cap_price": 46.9,
         "hard_cap_with_fee": 49.01,
-        "total_lots": 18,
-        "weighted_avg_bid": 54.18,
-        "weighted_all_in_cost": 56.69,
-        "total_initial_margin_twd": 488830,
-        "total_settlement_twd": 1020346,
-        "total_est_profit_twd": -106385,
-        "total_roi_pct": -10.4,
+        "total_lots": 21,
+        "weighted_avg_bid": 45.56,
+        "weighted_all_in_cost": 47.67,
+        "total_initial_margin_twd": 479570,
+        "total_settlement_twd": 1000994,
+        "total_est_profit_twd": 65293,
+        "total_roi_pct": 6.5,
         "tranches": [
           {
-            "tranche_name": "A 單【貼近最低得標價】",
-            "role_desc": "模型預測最低得標價 48.57 元再加 3%，成本最低但可能落標",
-            "bid_price": 50.12,
-            "all_in_cost_per_share": 52.46,
-            "lots": 5,
-            "bid_principal_twd": 250600,
-            "win_fee_twd": 11677,
-            "initial_margin_twd": 125700,
-            "settlement_twd": 262277,
-            "est_net_profit_twd": -8399,
-            "est_roi_pct": -3.2,
-            "win_prob_pct": 68.0,
-            "expected_roi_pct": -2.2
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
+            "bid_price": 47.38,
+            "all_in_cost_per_share": 49.57,
+            "lots": 7,
+            "bid_principal_twd": 331660,
+            "win_fee_twd": 15325,
+            "initial_margin_twd": 166230,
+            "settlement_twd": 346985,
+            "est_net_profit_twd": 8444,
+            "est_roi_pct": 2.4
           },
           {
-            "tranche_name": "B 單【中庸】",
-            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
-            "bid_price": 53.32,
-            "all_in_cost_per_share": 55.77,
-            "lots": 8,
-            "bid_principal_twd": 426560,
-            "win_fee_twd": 19595,
-            "initial_margin_twd": 213680,
-            "settlement_twd": 446155,
-            "est_net_profit_twd": -39950,
-            "est_roi_pct": -9.0,
-            "win_prob_pct": 75.0,
-            "expected_roi_pct": -6.8
+            "tranche_name": "B 單【主戰中樞單】",
+            "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
+            "bid_price": 45.26,
+            "all_in_cost_per_share": 47.34,
+            "lots": 10,
+            "bid_principal_twd": 452600,
+            "win_fee_twd": 20767,
+            "initial_margin_twd": 226700,
+            "settlement_twd": 473367,
+            "est_net_profit_twd": 34389,
+            "est_roi_pct": 7.3
           },
           {
-            "tranche_name": "C 單【確定得標】",
-            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
-            "bid_price": 59.62,
-            "all_in_cost_per_share": 62.38,
-            "lots": 5,
-            "bid_principal_twd": 298100,
-            "win_fee_twd": 13814,
-            "initial_margin_twd": 149450,
-            "settlement_twd": 311914,
-            "est_net_profit_twd": -58036,
-            "est_roi_pct": -18.6,
-            "win_prob_pct": 89.0,
-            "expected_roi_pct": -16.6
+            "tranche_name": "C 單【低接狙擊單】",
+            "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
+            "bid_price": 43.12,
+            "all_in_cost_per_share": 45.16,
+            "lots": 4,
+            "bid_principal_twd": 172480,
+            "win_fee_twd": 8162,
+            "initial_margin_twd": 86640,
+            "settlement_twd": 180642,
+            "est_net_profit_twd": 22460,
+            "est_roi_pct": 12.4
           }
         ],
         "reasoning_steps": [
@@ -2940,41 +2472,15 @@
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 18 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 21 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。",
               "【個股定價錨點與安全邊際】競拍底價 36.0 元 ｜ 暫定承銷價 42.5 元 ｜ 同業 PE 合理估值中位數 28.6 元 ｜ 對比興櫃/二級市場最新市價 51.0 元（較底價溢價 +41.7%），本檔最高出價防線（Hard Cap）設於 46.9 元（含費成本 49.01 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 48.57 元（八成落在 41.12～59.57 元）。依據：投標前興櫃均價 66.44 元、競拍 2,254 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 16 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【18 張】（A單 50.12 元 ／ B單 53.32 元 ／ C單 59.62 元），加權含費總成本 56.69 元/股，預估潛在總淨利 NT$ -106,385 元（淨報酬率 -10.4%）。"
+              "【100 萬預算配置結論】最適投標總張數【21 張】（A單 47.38 元 ／ B單 45.26 元 ／ C單 43.12 元），加權含費總成本 47.67 元/股，預估潛在總淨利 NT$ +65,293 元（淨報酬率 +6.5%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 36.0 元 ｜ 暫定承銷價 42.5 元 ｜ 同業 PE 合理估值中位數 28.6 元 ｜ 對比興櫃/二級市場最新市價 51.0 元（較底價溢價 +41.7%），本檔最高出價防線（Hard Cap）設於 46.9 元（含費成本 49.01 元/股）。 【最低得標價預測】回測模型預測最低得標價約 48.57 元（八成落在 41.12～59.57 元）。依據：投標前興櫃均價 66.44 元、競拍 2,254 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 16 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【18 張】（A單 50.12 元 ／ B單 53.32 元 ／ C單 59.62 元），加權含費總成本 56.69 元/股，預估潛在總淨利 NT$ -106,385 元（淨報酬率 -10.4%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 36.0 元 ｜ 暫定承銷價 42.5 元 ｜ 同業 PE 合理估值中位數 28.6 元 ｜ 對比興櫃/二級市場最新市價 51.0 元（較底價溢價 +41.7%），本檔最高出價防線（Hard Cap）設於 46.9 元（含費成本 49.01 元/股）。 【100 萬預算配置結論】最適投標總張數【21 張】（A單 47.38 元 ／ B單 45.26 元 ／ C單 43.12 元），加權含費總成本 47.67 元/股，預估潛在總淨利 NT$ +65,293 元（淨報酬率 +6.5%）。"
           }
-        ],
-        "exit_note": "掛牌後 3 日內賣出的回測：近期回測中得標者的平均實際報酬為 A 單 -6.1%（79% 虧損）、B 單 -10.5%（86% 虧損）、C 單 -18.7%（88% 虧損）；掛牌後 3 日均價的中位數只有投標前興櫃價的 82%（近 20 檔 78%）。本檔預估掛牌後均價約 51.94 元，損益兩平出價上限約 49.48 元，三張單出價都高於此價。",
-        "pricing_method": "backtest_model",
-        "bid_prediction": {
-          "predicted_post_listing": 51.94,
-          "breakeven_bid": 49.48,
-          "predicted_lowest_win": 48.57,
-          "predicted_low_band": 41.12,
-          "predicted_high_band": 59.57,
-          "emerging_price": 66.44,
-          "news_count": 16,
-          "tiers": {
-            "A": {
-              "price": 50.12,
-              "win_prob_pct": 68.0
-            },
-            "B": {
-              "price": 53.32,
-              "win_prob_pct": 75.0
-            },
-            "C": {
-              "price": 59.62,
-              "win_prob_pct": 89.0
-            }
-          }
-        }
+        ]
       },
       "summary_overview": "【英柏得 (7843)】為集中交易市場之「初上市」競拍案，由宏遠證券主辦。本次競拍數量共 2,254 張，最低投標底價為 36 元（每標單最低預估保證金加處理費約 NT$ 18,400 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
       "summary_news_digest": "綜合 富聯網、MoneyDJ、中時新聞網 等共 5 則近期新聞焦點：(1) 準上市：英柏得(7843)初次上市現增發行新股承銷價格訂每股39.09元（富聯網）；(2) 英柏得科技股份有限公司（MoneyDJ）；(3) 英柏得2027營收拚續創新高（中時新聞網）；(4) 半導體新兵要來了！英柏得科技預計12月中旬掛牌（Yahoo股市）。",
@@ -3015,11 +2521,11 @@
       "company_profile": {
         "base_code": "7861",
         "base_name": "貝爾威勒",
-        "official_industry": "",
-        "industry": "連接線",
-        "business_scope": "線束59.40%、連接器33.30%、其他7.31% (2025年)",
+        "official_industry": "電子零組件業",
+        "industry": "電子零組件業（連接線）",
+        "business_scope": "經營各式電腦、電子及通訊產品有關之電子連接器之銷售",
         "revenue_mix": "線束59.40%、連接器33.30%、其他7.31% (2025年)",
-        "capital_text": "",
+        "capital_text": "6.46 億元",
         "chairman": "徐瑞瑛",
         "founded_date": "96/07/16",
         "website": "https://www.bellwether-corp.com/",
@@ -3042,24 +2548,16 @@
         "latest_quarter_net_income": "7.60 億元",
         "latest_quarter_eps": "11.77 元",
         "recent_4q_eps": "40.93 元 (近4季累計)",
-        "summary_text": "【所屬產業】貝爾威勒（7861）隸屬於「連接線」\n【主要業務】線束59.40%、連接器33.30%、其他7.31% (2025年)\n【營收規模】最新 (115/10) 單月營收 7.52 億元（年增 65.60%） ｜ 累計營收 83.50 億元（年增 123.20%） ｜ 最新季報 (115.3Q) 單季營收 25.60 億元、稅後淨利 7.60 億元\n【利潤率指標 (115.3Q)】毛利率 55.89% ｜ 營益率 38.09% ｜ 稅前淨利率 37.88% ｜ ROE 18.59%\n【每股獲利與淨值】最新單季 EPS 11.77 元 ｜ 近四季累計 EPS 40.93 元 (近4季累計) ｜ 每股淨值 69.33 元",
+        "summary_text": "【所屬產業】貝爾威勒（7861）隸屬於「電子零組件業（連接線）」\n【主要業務】經營各式電腦、電子及通訊產品有關之電子連接器之銷售\n【營收規模】最新 (115/10) 單月營收 7.52 億元（年增 65.60%） ｜ 累計營收 83.50 億元（年增 123.20%） ｜ 最新季報 (115.3Q) 單季營收 25.60 億元、稅後淨利 7.60 億元\n【利潤率指標 (115.3Q)】毛利率 55.89% ｜ 營益率 38.09% ｜ 稅前淨利率 37.88% ｜ ROE 18.59%\n【每股獲利與淨值】最新單季 EPS 11.77 元 ｜ 近四季累計 EPS 40.93 元 (近4季累計) ｜ 每股淨值 69.33 元",
         "summary_lines": [
-          "【所屬產業】貝爾威勒（7861）隸屬於「連接線」",
-          "【主要業務】線束59.40%、連接器33.30%、其他7.31% (2025年)",
+          "【所屬產業】貝爾威勒（7861）隸屬於「電子零組件業（連接線）」",
+          "【主要業務】經營各式電腦、電子及通訊產品有關之電子連接器之銷售",
           "【營收規模】最新 (115/10) 單月營收 7.52 億元（年增 65.60%） ｜ 累計營收 83.50 億元（年增 123.20%） ｜ 最新季報 (115.3Q) 單季營收 25.60 億元、稅後淨利 7.60 億元",
           "【利潤率指標 (115.3Q)】毛利率 55.89% ｜ 營益率 38.09% ｜ 稅前淨利率 37.88% ｜ ROE 18.59%",
           "【每股獲利與淨值】最新單季 EPS 11.77 元 ｜ 近四季累計 EPS 40.93 元 (近4季累計) ｜ 每股淨值 69.33 元"
         ]
       },
       "news": [
-        {
-          "title": "《興櫃股》貝爾威勒現增發行價每股449.86元",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXc1V3BwTlgwYjNQUFRhaHlHS1FDcEZBdmZpTWN6WHZReFp0NDBfX3p1OFJoNDBTZHRYMGtrQ3ZIY0o0SGJFTHV2Vzg3NXU5eGt6TUtiOWFrMnVvNXhMY0pxTTRDTFJSMnRtN1RGMFhaT3dxeVMya1UzT3VORHRhZ2R6eWkxczhq?oc=5",
-          "source": "富聯網",
-          "published_at": "2026/12/09 17:20",
-          "sort_time": "2026-12-09T17:20:00+08:00",
-          "snippet": ""
-        },
         {
           "title": "12/14辦理貝爾威勒初上市普通股公開申購電腦抽籤說明- 股市爆料同學會",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IQ28zWjMwcHlqWnRVdUMydzd3akgya3dyczdyUWtpd0NZUVFzSVd5MjlZb0Z1dlU0SnhXMW1Kb3JPTjhWaE1LLXNHZVRGN3NfeWwwRmQ3QjY?oc=5",
@@ -3091,6 +2589,14 @@
           "published_at": "2026/12/04 16:00",
           "sort_time": "2026-12-04T16:00:00+08:00",
           "snippet": ""
+        },
+        {
+          "title": "貝爾威勒明年業績將成長三成以上 大電流與 EBO 雙箭齊發",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53TERWRGVTRHJiSTdldDN6YVBRUUVHNzR1cGRrVEQxR3NBQUs4aGtsQkZiUlphWG9EdXZRZkZ0QUJndXViOTZBYU10SDBNR3pKQVpfTFlnMV9NZ9IBX0FVX3lxTE1yVzJFWHVNbGxqYXVrUmVJR3pOZUpsbnduaHdXUjhPN1F2bzBjTFBlRnhJNElpNTVPTjBYSm10aUpiYnZ0S1RJYnN1Q1M1MEVXSXBWRGtqeG1HZUVEbm93?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026/12/01 20:14",
+          "sort_time": "2026-12-01T20:14:24+08:00",
+          "snippet": ""
         }
       ],
       "valuation": {
@@ -3108,18 +2614,6 @@
         "consensus_low": 554.0,
         "consensus_mid": 766.1,
         "consensus_high": 978.2,
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
-        "target_sources": [
-          {
-            "label": "興櫃/二級市場市價",
-            "price": 554.0
-          },
-          {
-            "label": "同業本益比合理價中位數",
-            "price": 978.2
-          }
-        ],
         "suggested_bid_low": 470.9,
         "suggested_bid_high": 509.7,
         "factset": {
@@ -3177,11 +2671,11 @@
           "extracted_targets": []
         },
         "sector_macro": {
-          "sector_name": "連接線",
+          "sector_name": "電子零組件業",
           "data_date": "1151208",
           "has_peers": true,
           "peer_count": 8,
-          "peer_basis": "官方產業別「同標的」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 連接線」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）",
+          "peer_basis": "官方產業別「電子零組件業」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 連接線」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）",
           "peer_note": "",
           "pe_low": 15.2,
           "pe_mid": 23.9,
@@ -3206,33 +2700,10 @@
           "【MOPS 承銷報告定價依據】主辦承銷商（元大）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 409.23 元，推估暫定公開申購承銷價約 482.9 元。",
           "【二級市場/興櫃即時比價】目前市場參考價為 554.0 元（較競拍底價 409.23 元溢價 +35.4%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 470.9 ～ 509.7 元）。",
           "【同業本益比估值模型】以滾動年化 EPS 40.93 元（近四季累計實際 EPS） × 同業本益比區間（15.2x～32.1x，中位數 23.9x）推算，基本面合理價值區間約 622.1 ～ 1313.9 元（中位數 978.2 元）。",
-          "【同業本益比（證交所/櫃買官方數據）】同業選取依據：官方產業別「同標的」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 連接線」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。採樣同業：好德(3114) PE 14.1x / PB 1.20x、瀚荃(8103) PE 11.6x / PB 1.38x、萬旭(6134) PE 34.7x / PB 1.69x、詮欣(6205) PE 21.1x / PB 1.61x、松普(5488) PE 82.2x / PB 0.88x、鴻呈(6913) PE 15.6x / PB 2.87x、聯穎(3550) PE 26.7x / PB 0.97x、百容(2483) PE 31.2x / PB 0.96x（平均 PE 29.7x、中位數 PE 23.9x、平均 PB 1.44x、平均殖利率 2.26%）。",
+          "【同業本益比（證交所/櫃買官方數據）】同業選取依據：官方產業別「電子零組件業」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 連接線」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。採樣同業：好德(3114) PE 14.1x / PB 1.20x、瀚荃(8103) PE 11.6x / PB 1.38x、萬旭(6134) PE 34.7x / PB 1.69x、詮欣(6205) PE 21.1x / PB 1.61x、松普(5488) PE 82.2x / PB 0.88x、鴻呈(6913) PE 15.6x / PB 2.87x、聯穎(3550) PE 26.7x / PB 0.97x、百容(2483) PE 31.2x / PB 0.96x（平均 PE 29.7x、中位數 PE 23.9x、平均 PB 1.44x、平均殖利率 2.26%）。",
           "【產業景氣】本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
-      },
-      "bid_prediction": {
-        "predicted_post_listing": 491.2,
-        "breakeven_bid": 467.98,
-        "predicted_lowest_win": 439.62,
-        "predicted_low_band": 409.23,
-        "predicted_high_band": 539.18,
-        "emerging_price": 632.32,
-        "news_count": 44,
-        "tiers": {
-          "A": {
-            "price": 453.12,
-            "win_prob_pct": 68.0
-          },
-          "B": {
-            "price": 482.12,
-            "win_prob_pct": 75.0
-          },
-          "C": {
-            "price": 540.2,
-            "win_prob_pct": 89.0
-          }
-        }
       },
       "ai_strategy": {
         "budget_twd": 1000000,
@@ -3240,124 +2711,77 @@
         "heat_score": 79,
         "target_ref_price": 554.0,
         "target_ref_label": "興櫃/二級市場最新市價 554.0 元",
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
         "hard_cap_price": 509.7,
         "hard_cap_with_fee": 532.64,
-        "total_lots": 3,
-        "weighted_avg_bid": 491.81,
-        "weighted_all_in_cost": 514.34,
-        "total_initial_margin_twd": 738920,
-        "total_settlement_twd": 1543034,
-        "total_est_profit_twd": 111652,
-        "total_roi_pct": 7.2,
+        "total_lots": 2,
+        "weighted_avg_bid": 500.47,
+        "weighted_all_in_cost": 523.39,
+        "total_initial_margin_twd": 501270,
+        "total_settlement_twd": 1046783,
+        "total_est_profit_twd": 56341,
+        "total_roi_pct": 5.4,
         "tranches": [
           {
-            "tranche_name": "A 單【貼近最低得標價】",
-            "role_desc": "模型預測最低得標價 439.62 元再加 3%，成本最低但可能落標",
-            "bid_price": 453.12,
-            "all_in_cost_per_share": 473.91,
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋防撞尾數，確保至少 1 張優先得標",
+            "bid_price": 510.68,
+            "all_in_cost_per_share": 534.06,
             "lots": 1,
-            "bid_principal_twd": 453120,
-            "win_fee_twd": 20790,
-            "initial_margin_twd": 226960,
-            "settlement_twd": 473910,
-            "est_net_profit_twd": 77652,
-            "est_roi_pct": 16.4,
-            "win_prob_pct": 68.0,
-            "expected_roi_pct": 11.2
+            "bid_principal_twd": 510680,
+            "win_fee_twd": 23381,
+            "initial_margin_twd": 255740,
+            "settlement_twd": 534061,
+            "est_net_profit_twd": 17501,
+            "est_roi_pct": 3.3
           },
           {
-            "tranche_name": "B 單【中庸】",
-            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
-            "bid_price": 482.12,
-            "all_in_cost_per_share": 504.21,
+            "tranche_name": "B 單【低接中樞單】",
+            "role_desc": "配置於建議區間中下緣＋.26 尾數，拉低整體平均持倉成本",
+            "bid_price": 490.26,
+            "all_in_cost_per_share": 512.72,
             "lots": 1,
-            "bid_principal_twd": 482120,
-            "win_fee_twd": 22095,
-            "initial_margin_twd": 241460,
-            "settlement_twd": 504215,
-            "est_net_profit_twd": 47347,
-            "est_roi_pct": 9.4,
-            "win_prob_pct": 75.0,
-            "expected_roi_pct": 7.1
-          },
-          {
-            "tranche_name": "C 單【確定得標】",
-            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
-            "bid_price": 540.2,
-            "all_in_cost_per_share": 564.91,
-            "lots": 1,
-            "bid_principal_twd": 540200,
-            "win_fee_twd": 24709,
-            "initial_margin_twd": 270500,
-            "settlement_twd": 564909,
-            "est_net_profit_twd": -13347,
-            "est_roi_pct": -2.4,
-            "win_prob_pct": 89.0,
-            "expected_roi_pct": -2.1
+            "bid_principal_twd": 490260,
+            "win_fee_twd": 22462,
+            "initial_margin_twd": 245530,
+            "settlement_twd": 512722,
+            "est_net_profit_twd": 38840,
+            "est_roi_pct": 7.6
           }
         ],
         "reasoning_steps": [
           {
             "step_num": "觀點 1",
-            "title": "怎麼看這產業？（連接線 景氣位階 ＆ 同業估值對標）",
+            "title": "怎麼看這產業？（電子零組件業（連接線） 景氣位階 ＆ 同業估值對標）",
             "bullets": [
-              "【產業分類與景氣位階】隸屬於「連接線」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
-              "【同業估值對標】依官方產業別「同標的」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 連接線」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：好德(3114) PE 14.1x / PB 1.20x、瀚荃(8103) PE 11.6x / PB 1.38x、萬旭(6134) PE 34.7x / PB 1.69x、詮欣(6205) PE 21.1x / PB 1.61x 等 8 家（平均本益比 29.7x、中位數 23.9x、平均股價淨值比 1.44x）。"
+              "【產業分類與景氣位階】隸屬於「電子零組件業（連接線）」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
+              "【同業估值對標】依官方產業別「電子零組件業」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 連接線」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：好德(3114) PE 14.1x / PB 1.20x、瀚荃(8103) PE 11.6x / PB 1.38x、萬旭(6134) PE 34.7x / PB 1.69x、詮欣(6205) PE 21.1x / PB 1.61x 等 8 家（平均本益比 29.7x、中位數 23.9x、平均股價淨值比 1.44x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「連接線」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。 【同業估值對標】依官方產業別「同標的」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 連接線」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：好德(3114) PE 14.1x / PB 1.20x、瀚荃(8103) PE 11.6x / PB 1.38x、萬旭(6134) PE 34.7x / PB 1.69x、詮欣(6205) PE 21.1x / PB 1.61x 等 8 家（平均本益比 29.7x、中位數 23.9x、平均股價淨值比 1.44x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「電子零組件業（連接線）」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。 【同業估值對標】依官方產業別「電子零組件業」（同 Goodinfo 產業別）＋ 產業價值鏈「電腦及週邊設備 > 連接線」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：好德(3114) PE 14.1x / PB 1.20x、瀚荃(8103) PE 11.6x / PB 1.38x、萬旭(6134) PE 34.7x / PB 1.69x、詮欣(6205) PE 21.1x / PB 1.61x 等 8 家（平均本益比 29.7x、中位數 23.9x、平均股價淨值比 1.44x）。"
           },
           {
             "step_num": "觀點 2",
             "title": "怎麼看這個股？（貝爾威勒 核心業務、成長動能 ＆ 獲利護城河）",
             "bullets": [
-              "【主要業務定位】線束59.40%、連接器33.30%、其他7.31% (2025年)。",
+              "【主要業務定位】經營各式電腦、電子及通訊產品有關之電子連接器之銷售。",
               "【營收與獲利體質】營收爆發力強勁（單月年增 65.60%、累計年增 123.20%）；高毛利護城河（毛利率 55.89%、營益率 38.09%）；競拍釋出總張數達 5,856 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 55.89%、營益率 38.09%、近期累計 EPS 40.93 元 (近4季累計)。",
-              "【近期營運催化劑】《興櫃股》貝爾威勒現增發行價每股449.86元；12/14辦理貝爾威勒初上市普通股公開申購電腦抽籤說明- 股市爆料同學會。"
+              "【近期營運催化劑】12/14辦理貝爾威勒初上市普通股公開申購電腦抽籤說明- 股市爆料同學會；抽中1張賺10.9萬！貝爾威勒下週申購 還有8檔新股一次看。"
             ],
-            "detail": "【主要業務定位】線束59.40%、連接器33.30%、其他7.31% (2025年)。 【營收與獲利體質】營收爆發力強勁（單月年增 65.60%、累計年增 123.20%）；高毛利護城河（毛利率 55.89%、營益率 38.09%）；競拍釋出總張數達 5,856 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 55.89%、營益率 38.09%、近期累計 EPS 40.93 元 (近4季累計)。 【近期營運催化劑】《興櫃股》貝爾威勒現增發行價每股449.86元；12/14辦理貝爾威勒初上市普通股公開申購電腦抽籤說明- 股市爆料同學會。"
+            "detail": "【主要業務定位】經營各式電腦、電子及通訊產品有關之電子連接器之銷售。 【營收與獲利體質】營收爆發力強勁（單月年增 65.60%、累計年增 123.20%）；高毛利護城河（毛利率 55.89%、營益率 38.09%）；競拍釋出總張數達 5,856 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 55.89%、營益率 38.09%、近期累計 EPS 40.93 元 (近4季累計)。 【近期營運催化劑】12/14辦理貝爾威勒初上市普通股公開申購電腦抽籤說明- 股市爆料同學會；抽中1張賺10.9萬！貝爾威勒下週申購 還有8檔新股一次看。"
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 3 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 2 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。",
               "【個股定價錨點與安全邊際】競拍底價 409.23 元 ｜ 暫定承銷價 482.9 元 ｜ 同業 PE 合理估值中位數 978.2 元 ｜ 對比興櫃/二級市場最新市價 554.0 元（較底價溢價 +35.4%），本檔最高出價防線（Hard Cap）設於 509.7 元（含費成本 532.64 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 439.62 元（八成落在 409.23～539.18 元）。依據：投標前興櫃均價 632.32 元、競拍 5,856 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 44 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【3 張】（A單 453.12 元 ／ B單 482.12 元 ／ C單 540.2 元），加權含費總成本 514.34 元/股，預估潛在總淨利 NT$ +111,652 元（淨報酬率 +7.2%）。"
+              "【100 萬預算配置結論】最適投標總張數【2 張】（A單 510.68 元 ／ B單 490.26 元 ／ C單 471.12 元），加權含費總成本 523.39 元/股，預估潛在總淨利 NT$ +56,341 元（淨報酬率 +5.4%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 409.23 元 ｜ 暫定承銷價 482.9 元 ｜ 同業 PE 合理估值中位數 978.2 元 ｜ 對比興櫃/二級市場最新市價 554.0 元（較底價溢價 +35.4%），本檔最高出價防線（Hard Cap）設於 509.7 元（含費成本 532.64 元/股）。 【最低得標價預測】回測模型預測最低得標價約 439.62 元（八成落在 409.23～539.18 元）。依據：投標前興櫃均價 632.32 元、競拍 5,856 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 44 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【3 張】（A單 453.12 元 ／ B單 482.12 元 ／ C單 540.2 元），加權含費總成本 514.34 元/股，預估潛在總淨利 NT$ +111,652 元（淨報酬率 +7.2%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 409.23 元 ｜ 暫定承銷價 482.9 元 ｜ 同業 PE 合理估值中位數 978.2 元 ｜ 對比興櫃/二級市場最新市價 554.0 元（較底價溢價 +35.4%），本檔最高出價防線（Hard Cap）設於 509.7 元（含費成本 532.64 元/股）。 【100 萬預算配置結論】最適投標總張數【2 張】（A單 510.68 元 ／ B單 490.26 元 ／ C單 471.12 元），加權含費總成本 523.39 元/股，預估潛在總淨利 NT$ +56,341 元（淨報酬率 +5.4%）。"
           }
-        ],
-        "exit_note": "掛牌後 3 日內賣出的回測：近期回測中得標者的平均實際報酬為 A 單 -6.1%（79% 虧損）、B 單 -10.5%（86% 虧損）、C 單 -18.7%（88% 虧損）；掛牌後 3 日均價的中位數只有投標前興櫃價的 82%（近 20 檔 78%）。本檔預估掛牌後均價約 491.2 元，損益兩平出價上限約 467.98 元，三張單中不高於此價的有：A 單。",
-        "pricing_method": "backtest_model",
-        "bid_prediction": {
-          "predicted_post_listing": 491.2,
-          "breakeven_bid": 467.98,
-          "predicted_lowest_win": 439.62,
-          "predicted_low_band": 409.23,
-          "predicted_high_band": 539.18,
-          "emerging_price": 632.32,
-          "news_count": 44,
-          "tiers": {
-            "A": {
-              "price": 453.12,
-              "win_prob_pct": 68.0
-            },
-            "B": {
-              "price": 482.12,
-              "win_prob_pct": 75.0
-            },
-            "C": {
-              "price": 540.2,
-              "win_prob_pct": 89.0
-            }
-          }
-        }
+        ]
       },
       "summary_overview": "【貝爾威勒 (7861)】為集中交易市場之「初上市」競拍案，由元大證券主辦。本次競拍數量共 5,856 張，最低投標底價為 409.23 元（每標單最低預估保證金加處理費約 NT$ 205,015 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
-      "summary_news_digest": "綜合 富聯網、CMoney、Yahoo股市 等共 5 則近期新聞焦點：(1) 《興櫃股》貝爾威勒現增發行價每股449.86元（富聯網）；(2) 12/14辦理貝爾威勒初上市普通股公開申購電腦抽籤說明- 股市爆料同學會（CMoney）；(3) 抽中1張賺10.9萬！貝爾威勒下週申購 還有8檔新股一次看（Yahoo股市）；(4) 抽籤紅包來了！貝爾威勒申購12/8起跑 中籤潛在獲利10.9萬元（自由財經）。",
+      "summary_news_digest": "綜合 CMoney、Yahoo股市、自由財經 等共 5 則近期新聞焦點：(1) 12/14辦理貝爾威勒初上市普通股公開申購電腦抽籤說明- 股市爆料同學會（CMoney）；(2) 抽中1張賺10.9萬！貝爾威勒下週申購 還有8檔新股一次看（Yahoo股市）；(3) 抽籤紅包來了！貝爾威勒申購12/8起跑 中籤潛在獲利10.9萬元（自由財經）；(4) 最新股票抽籤／連接器廠貝爾威勒抽中賺10萬！這檔花不到2萬「抽1張賺1張」，7檔股票申購一次看（今周刊）。",
       "summary_mode": "extractive"
     },
     {
@@ -3488,18 +2912,6 @@
         "consensus_low": 35.8,
         "consensus_mid": 37.9,
         "consensus_high": 40.0,
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
-        "target_sources": [
-          {
-            "label": "興櫃/二級市場市價",
-            "price": 35.75
-          },
-          {
-            "label": "同業本益比合理價中位數",
-            "price": 40.0
-          }
-        ],
         "suggested_bid_low": 30.4,
         "suggested_bid_high": 32.9,
         "factset": {
@@ -3591,91 +3003,60 @@
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
         ]
       },
-      "bid_prediction": {
-        "predicted_post_listing": 30.27,
-        "breakeven_bid": 28.84,
-        "predicted_lowest_win": 26.93,
-        "predicted_low_band": 22.8,
-        "predicted_high_band": 33.03,
-        "emerging_price": 38.36,
-        "news_count": 28,
-        "tiers": {
-          "A": {
-            "price": 27.82,
-            "win_prob_pct": 68.0
-          },
-          "B": {
-            "price": 29.62,
-            "win_prob_pct": 75.0
-          },
-          "C": {
-            "price": 33.12,
-            "win_prob_pct": 89.0
-          }
-        }
-      },
       "ai_strategy": {
         "budget_twd": 1000000,
         "heat_level": "⚡ 中高熱度攻守兼備型",
         "heat_score": 66,
         "target_ref_price": 35.75,
         "target_ref_label": "興櫃/二級市場最新市價 35.75 元",
-        "has_target": true,
-        "target_basis": "興櫃/二級市場最新市價",
         "hard_cap_price": 32.9,
         "hard_cap_with_fee": 34.38,
-        "total_lots": 32,
-        "weighted_avg_bid": 30.15,
-        "weighted_all_in_cost": 31.55,
-        "total_initial_margin_twd": 483620,
-        "total_settlement_twd": 1009458,
-        "total_est_profit_twd": 129508,
-        "total_roi_pct": 12.8,
+        "total_lots": 30,
+        "weighted_avg_bid": 31.99,
+        "weighted_all_in_cost": 33.47,
+        "total_initial_margin_twd": 481020,
+        "total_settlement_twd": 1004024,
+        "total_est_profit_twd": 63758,
+        "total_roi_pct": 6.4,
         "tranches": [
           {
-            "tranche_name": "A 單【貼近最低得標價】",
-            "role_desc": "模型預測最低得標價 26.93 元再加 3%，成本最低但可能落標",
-            "bid_price": 27.82,
-            "all_in_cost_per_share": 29.11,
-            "lots": 10,
-            "bid_principal_twd": 278200,
-            "win_fee_twd": 12919,
-            "initial_margin_twd": 139500,
-            "settlement_twd": 291119,
-            "est_net_profit_twd": 64808,
-            "est_roi_pct": 22.3,
-            "win_prob_pct": 68.0,
-            "expected_roi_pct": 15.2
+            "tranche_name": "A 單【必中核心單】",
+            "role_desc": "鎖定中上緣價位＋.68/.38 尾數，確保高機率優先得標建立基本倉",
+            "bid_price": 33.38,
+            "all_in_cost_per_share": 34.93,
+            "lots": 8,
+            "bid_principal_twd": 267040,
+            "win_fee_twd": 12417,
+            "initial_margin_twd": 133920,
+            "settlement_twd": 279457,
+            "est_net_profit_twd": 5285,
+            "est_roi_pct": 1.9
           },
           {
-            "tranche_name": "B 單【中庸】",
-            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
-            "bid_price": 29.62,
-            "all_in_cost_per_share": 30.99,
-            "lots": 12,
-            "bid_principal_twd": 355440,
-            "win_fee_twd": 16395,
-            "initial_margin_twd": 178120,
-            "settlement_twd": 371835,
-            "est_net_profit_twd": 55277,
-            "est_roi_pct": 14.9,
-            "win_prob_pct": 75.0,
-            "expected_roi_pct": 11.2
+            "tranche_name": "B 單【主戰中樞單】",
+            "role_desc": "配置最多張數於得標中位數＋.26 尾數，越過整數散戶牆、賺取最佳風報比",
+            "bid_price": 32.26,
+            "all_in_cost_per_share": 33.74,
+            "lots": 14,
+            "bid_principal_twd": 451640,
+            "win_fee_twd": 20724,
+            "initial_margin_twd": 226220,
+            "settlement_twd": 472364,
+            "est_net_profit_twd": 25934,
+            "est_roi_pct": 5.5
           },
           {
-            "tranche_name": "C 單【確定得標】",
-            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
-            "bid_price": 33.12,
-            "all_in_cost_per_share": 34.65,
-            "lots": 10,
-            "bid_principal_twd": 331200,
-            "win_fee_twd": 15304,
-            "initial_margin_twd": 166000,
-            "settlement_twd": 346504,
-            "est_net_profit_twd": 9423,
-            "est_roi_pct": 2.7,
-            "win_prob_pct": 89.0,
-            "expected_roi_pct": 2.4
+            "tranche_name": "C 單【低接狙擊單】",
+            "role_desc": "埋伏於區間下緣＋.12 尾數，若競拍尾盤投標冷清可撿取高折價籌碼",
+            "bid_price": 30.12,
+            "all_in_cost_per_share": 31.53,
+            "lots": 8,
+            "bid_principal_twd": 240960,
+            "win_fee_twd": 11243,
+            "initial_margin_twd": 120880,
+            "settlement_twd": 252203,
+            "est_net_profit_twd": 32539,
+            "est_roi_pct": 12.9
           }
         ],
         "reasoning_steps": [
@@ -3700,231 +3081,21 @@
           },
           {
             "step_num": "觀點 3",
-            "title": "為什麼這樣投？（定價安全邊際 ＆ 32 張百萬資金配置理由）",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 30 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
               "【個股定價錨點與安全邊際】競拍底價 16.0 元 ｜ 暫定承銷價 18.9 元 ｜ 同業 PE 合理估值中位數 40.0 元 ｜ 對比興櫃/二級市場最新市價 35.75 元（較底價溢價 +123.4%），本檔最高出價防線（Hard Cap）設於 32.9 元（含費成本 34.38 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 26.93 元（八成落在 22.8～33.03 元）。依據：投標前興櫃均價 38.36 元、競拍 2,028 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 28 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【32 張】（A單 27.82 元 ／ B單 29.62 元 ／ C單 33.12 元），加權含費總成本 31.55 元/股，預估潛在總淨利 NT$ +129,508 元（淨報酬率 +12.8%）。"
+              "【100 萬預算配置結論】最適投標總張數【30 張】（A單 33.38 元 ／ B單 32.26 元 ／ C單 30.12 元），加權含費總成本 33.47 元/股，預估潛在總淨利 NT$ +63,758 元（淨報酬率 +6.4%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 16.0 元 ｜ 暫定承銷價 18.9 元 ｜ 同業 PE 合理估值中位數 40.0 元 ｜ 對比興櫃/二級市場最新市價 35.75 元（較底價溢價 +123.4%），本檔最高出價防線（Hard Cap）設於 32.9 元（含費成本 34.38 元/股）。 【最低得標價預測】回測模型預測最低得標價約 26.93 元（八成落在 22.8～33.03 元）。依據：投標前興櫃均價 38.36 元、競拍 2,028 張、近 20 檔市場冷熱校正 -3.7%；投標前 30 天新聞 28 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【32 張】（A單 27.82 元 ／ B單 29.62 元 ／ C單 33.12 元），加權含費總成本 31.55 元/股，預估潛在總淨利 NT$ +129,508 元（淨報酬率 +12.8%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 16.0 元 ｜ 暫定承銷價 18.9 元 ｜ 同業 PE 合理估值中位數 40.0 元 ｜ 對比興櫃/二級市場最新市價 35.75 元（較底價溢價 +123.4%），本檔最高出價防線（Hard Cap）設於 32.9 元（含費成本 34.38 元/股）。 【100 萬預算配置結論】最適投標總張數【30 張】（A單 33.38 元 ／ B單 32.26 元 ／ C單 30.12 元），加權含費總成本 33.47 元/股，預估潛在總淨利 NT$ +63,758 元（淨報酬率 +6.4%）。"
           }
-        ],
-        "exit_note": "掛牌後 3 日內賣出的回測：近期回測中得標者的平均實際報酬為 A 單 -6.1%（79% 虧損）、B 單 -10.5%（86% 虧損）、C 單 -18.7%（88% 虧損）；掛牌後 3 日均價的中位數只有投標前興櫃價的 82%（近 20 檔 78%）。本檔預估掛牌後均價約 30.27 元，損益兩平出價上限約 28.84 元，三張單中不高於此價的有：A 單。",
-        "pricing_method": "backtest_model",
-        "bid_prediction": {
-          "predicted_post_listing": 30.27,
-          "breakeven_bid": 28.84,
-          "predicted_lowest_win": 26.93,
-          "predicted_low_band": 22.8,
-          "predicted_high_band": 33.03,
-          "emerging_price": 38.36,
-          "news_count": 28,
-          "tiers": {
-            "A": {
-              "price": 27.82,
-              "win_prob_pct": 68.0
-            },
-            "B": {
-              "price": 29.62,
-              "win_prob_pct": 75.0
-            },
-            "C": {
-              "price": 33.12,
-              "win_prob_pct": 89.0
-            }
-          }
-        }
+        ]
       },
       "summary_overview": "【登豐 (7872)】為櫃檯買賣之「初上櫃」競拍案，由兆豐證券主辦。本次競拍數量共 2,028 張，最低投標底價為 16 元（每標單最低預估保證金加處理費約 NT$ 8,400 元）。投標期間為 2026/12/03 至 2026/12/07，預計於 2026/12/09 開標、2026/12/18 撥券掛牌。",
       "summary_news_digest": "綜合 富聯網、知新聞、MoneyDJ 等共 5 則近期新聞焦點：(1) 準上櫃：登豐(7872)股票初次上櫃前現增發行新股承銷價格訂每股18.88元（富聯網）；(2) 電源管理IC新兵登豐今起競拍！暫定每股承銷價18.88元 12/18掛牌上櫃（知新聞）；(3) 登豐12/3起競拍；看好整合式電源方案商機- 新聞（MoneyDJ）；(4) 登豐初上櫃前現增282萬股、每股發行價格暫定18.88元，公開申購期間12/8~10（台視全球資訊網）。",
       "summary_mode": "extractive"
     }
   ],
-  "bid_model": {
-    "features": [
-      "em",
-      "lots"
-    ],
-    "feature_labels": [
-      "興櫃價相對底價的溢價",
-      "競拍張數"
-    ],
-    "coefficients": [
-      0.5199,
-      0.81,
-      -0.088
-    ],
-    "recent_adjustment_used": true,
-    "recent_adjustment": -0.0373,
-    "recent_adjustment_pct": -3.7,
-    "n_samples": 94,
-    "sample_from": "2025-08-29",
-    "sample_to": "2026-12-09",
-    "residual_sd": 0.1552,
-    "backtest_n": 57,
-    "backtest_mean_abs_err_pct": 11.9,
-    "backtest_median_abs_err_pct": 7.71,
-    "baseline_mean_abs_err_pct": 27.54,
-    "candidates": [
-      {
-        "features": [
-          "em"
-        ],
-        "feature_labels": [
-          "興櫃價相對底價的溢價"
-        ],
-        "recent": false,
-        "backtest_mean_abs_err_pct": 13.05,
-        "selected": false
-      },
-      {
-        "features": [
-          "em"
-        ],
-        "feature_labels": [
-          "興櫃價相對底價的溢價"
-        ],
-        "recent": true,
-        "backtest_mean_abs_err_pct": 12.98,
-        "selected": false
-      },
-      {
-        "features": [
-          "em",
-          "lots"
-        ],
-        "feature_labels": [
-          "興櫃價相對底價的溢價",
-          "競拍張數"
-        ],
-        "recent": false,
-        "backtest_mean_abs_err_pct": 12.8,
-        "selected": false
-      },
-      {
-        "features": [
-          "em",
-          "news"
-        ],
-        "feature_labels": [
-          "興櫃價相對底價的溢價",
-          "投標前 30 天新聞篇數"
-        ],
-        "recent": false,
-        "backtest_mean_abs_err_pct": 13.2,
-        "selected": false
-      },
-      {
-        "features": [
-          "em",
-          "lots"
-        ],
-        "feature_labels": [
-          "興櫃價相對底價的溢價",
-          "競拍張數"
-        ],
-        "recent": true,
-        "backtest_mean_abs_err_pct": 11.9,
-        "selected": true
-      },
-      {
-        "features": [
-          "em",
-          "news"
-        ],
-        "feature_labels": [
-          "興櫃價相對底價的溢價",
-          "投標前 30 天新聞篇數"
-        ],
-        "recent": true,
-        "backtest_mean_abs_err_pct": 13.36,
-        "selected": false
-      },
-      {
-        "features": [
-          "em",
-          "lots",
-          "news"
-        ],
-        "feature_labels": [
-          "興櫃價相對底價的溢價",
-          "競拍張數",
-          "投標前 30 天新聞篇數"
-        ],
-        "recent": false,
-        "backtest_mean_abs_err_pct": 12.98,
-        "selected": false
-      },
-      {
-        "features": [
-          "em",
-          "lots",
-          "news"
-        ],
-        "feature_labels": [
-          "興櫃價相對底價的溢價",
-          "競拍張數",
-          "投標前 30 天新聞篇數"
-        ],
-        "recent": true,
-        "backtest_mean_abs_err_pct": 11.91,
-        "selected": false
-      }
-    ],
-    "news_used": false,
-    "tier_backtest": {
-      "A": {
-        "n": 42,
-        "win_rate_pct": 71.4,
-        "median_overpay_pct": 9.1,
-        "realized_n": 24,
-        "realized_mean_pct": -6.1,
-        "realized_median_pct": -8.3,
-        "realized_loss_rate_pct": 79.0
-      },
-      "B": {
-        "n": 42,
-        "win_rate_pct": 81.0,
-        "median_overpay_pct": 15.6,
-        "realized_n": 28,
-        "realized_mean_pct": -10.5,
-        "realized_median_pct": -13.2,
-        "realized_loss_rate_pct": 86.0
-      },
-      "C": {
-        "n": 42,
-        "win_rate_pct": 95.2,
-        "median_overpay_pct": 33.8,
-        "realized_n": 33,
-        "realized_mean_pct": -18.7,
-        "realized_median_pct": -23.6,
-        "realized_loss_rate_pct": 88.0
-      }
-    },
-    "post_listing": {
-      "available": true,
-      "n": 87,
-      "days": 3,
-      "coefficients": [
-        -0.201,
-        1.0355
-      ],
-      "recent_adjustment": -0.067,
-      "post_to_emerging_median_pct": 81.6,
-      "post_to_emerging_recent_median_pct": 77.9,
-      "return_at_lowest_win_median_pct": 4.4,
-      "return_at_lowest_win_loss_rate_pct": 30.0,
-      "return_at_lowest_win_recent_median_pct": 4.6
-    },
-    "fitted_on": "2026-12-09",
-    "available": true,
-    "formula": "ln(最低得標價/底價) = +0.520 +0.810×ln(興櫃價/底價) -0.088×ln(競拍張數) -0.037（近 20 檔市場冷熱校正）",
-    "live_tracking": {
-      "scored_count": 0,
-      "recent": []
-    }
-  },
   "recipients": [
     "joechen1579@gmail.com",
     "xiian1012@gmail.com",
@@ -3932,9 +3103,29 @@
     "s2933115@gmail.com"
   ],
   "changes": {
-    "has_changes": false,
-    "new_items": [],
+    "has_changes": true,
+    "new_items": [
+      {
+        "security_code": "6599",
+        "security_name": "普達系統",
+        "status_label": "即將開始投標"
+      },
+      {
+        "security_code": "7881",
+        "security_name": "科明",
+        "status_label": "即將開始投標"
+      },
+      {
+        "security_code": "7762",
+        "security_name": "吉晟生",
+        "status_label": "即將開始投標"
+      }
+    ],
     "status_changed_items": [],
-    "summary_list": []
+    "summary_list": [
+      "🆕 新增競拍標的：普達系統 (6599) — 目前狀態「即將開始投標」",
+      "🆕 新增競拍標的：科明 (7881) — 目前狀態「即將開始投標」",
+      "🆕 新增競拍標的：吉晟生 (7762) — 目前狀態「即將開始投標」"
+    ]
   }
 }
