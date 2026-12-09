@@ -1815,26 +1815,6 @@ def build_ai_bidding_strategy(
         ),
     ]
 
-    # 掛牌後賣出回測說明（一行）：提醒以興櫃價估算的報酬率與「掛牌後三日內賣出」的實際結果之間的落差
-    exit_note = ""
-    post_info = (model_info or {}).get("post_listing") or {}
-    tier_bt = (model_info or {}).get("tier_backtest") or {}
-    if use_model and post_info.get("available") and model_pred.get("breakeven_bid"):
-        tier_parts = []
-        for key in ("A", "B", "C"):
-            tb = tier_bt.get(key) or {}
-            if tb.get("realized_n"):
-                tier_parts.append(f"{key} 單 {tb['realized_mean_pct']:+.1f}%（{tb['realized_loss_rate_pct']:.0f}% 虧損）")
-        below = [k for k, p in (("A", price_a), ("B", price_b), ("C", price_c)) if p <= model_pred["breakeven_bid"]]
-        exit_note = (
-            f"掛牌後 {post_info['days']} 日內賣出的回測："
-            + (f"近期回測中得標者的平均實際報酬為 {'、'.join(tier_parts)}；" if tier_parts else "")
-            + f"掛牌後 {post_info['days']} 日均價的中位數只有投標前興櫃價的 {post_info['post_to_emerging_median_pct']:.0f}%"
-            f"（近 20 檔 {post_info['post_to_emerging_recent_median_pct']:.0f}%）。"
-            f"本檔預估掛牌後均價約 {model_pred['predicted_post_listing']} 元，損益兩平出價上限約 {model_pred['breakeven_bid']} 元，"
-            + (f"三張單中不高於此價的有：{'、'.join(below)} 單。" if below else "三張單出價都高於此價。")
-        )
-
     reasoning_steps = [
         {
             "step_num": "觀點 1",
@@ -1875,7 +1855,6 @@ def build_ai_bidding_strategy(
         "total_roi_pct": total_roi_pct,
         "tranches": tranches,
         "reasoning_steps": reasoning_steps,
-        "exit_note": exit_note,
         "pricing_method": "backtest_model" if use_model else "fixed_rule",
         "bid_prediction": model_pred if use_model else None,
     }

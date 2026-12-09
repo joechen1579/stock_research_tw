@@ -440,6 +440,11 @@ def fit_post_listing(usable: List[Dict[str, Any]]) -> Dict[str, Any]:
         "recent_adjustment": round(_recent_adjustment(residuals), 4),
         "post_to_emerging_median_pct": round(_quantile(ratios, 0.5) * 100.0, 1),
         "post_to_emerging_recent_median_pct": round(_quantile(ratios[-RECENT_WINDOW:], 0.5) * 100.0, 1),
+        # 最近 RECENT_WINDOW 檔：掛牌後均價平均比投標前興櫃價低多少（頁面最上方的提醒用）
+        "recent_n": len(ratios[-RECENT_WINDOW:]),
+        "recent_mean_discount_pct": round((1.0 - sum(ratios[-RECENT_WINDOW:]) / len(ratios[-RECENT_WINDOW:])) * 100.0, 1),
+        "recent_from": recs[-min(RECENT_WINDOW, len(recs))]["listing_date"],
+        "recent_to": recs[-1]["listing_date"],
         # 即使剛好以最低得標價得標，掛牌後三日內賣出的實際報酬
         "return_at_lowest_win_median_pct": round(_quantile(at_lowest, 0.5) * 100.0, 1),
         "return_at_lowest_win_loss_rate_pct": round(sum(1 for v in at_lowest if v < 0) / len(at_lowest) * 100.0, 0),

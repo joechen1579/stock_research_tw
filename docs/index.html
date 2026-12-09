@@ -88,6 +88,8 @@
 
   <!-- Main Content -->
   <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 flex-1">
+    <!-- 每日更新的一句提醒：最近 20 檔掛牌後均價相對興櫃價的落差 -->
+    <div id="post-listing-reminder" class="hidden mb-4 bg-amber-50 border border-amber-300 rounded-xl px-4 py-3 text-sm font-bold text-slate-900"></div>
 
     <!-- KPI Cards -->
     <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
@@ -883,6 +885,13 @@
     function renderBidModelSummary() {
       const el = document.getElementById('bid-model-summary');
       const m = (globalData && globalData.bid_model) || null;
+      const reminder = document.getElementById('post-listing-reminder');
+      const pl = (m && m.post_listing) || {};
+      if (reminder && pl.available && pl.recent_mean_discount_pct !== undefined) {
+        const d = pl.recent_mean_discount_pct;
+        reminder.classList.remove('hidden');
+        reminder.textContent = `⚠️ 過去 ${pl.recent_n} 檔（掛牌日 ${pl.recent_from} ~ ${pl.recent_to}），上市櫃後 ${pl.days} 日均價平均${d >= 0 ? '低於' : '高於'}投標前興櫃價 ${Math.abs(d)}%。`;
+      }
       if (!el || !m) return;
       el.classList.remove('hidden');
       if (!m.available) {
@@ -924,7 +933,6 @@
               </div>
             </div>
             <div class="text-slate-600">回測方式：預測每一檔時只使用該檔開標之前的資料。新增變數（含新聞篇數）必須讓回測誤差下降至少 0.2 個百分點才會被採用，每天重新評估。</div>
-            ${(m.post_listing || {}).available ? `<div class="bg-rose-50 border border-rose-200 rounded-lg p-3 text-slate-800"><span class="font-bold">掛牌後賣出回測（${m.post_listing.n} 檔）：</span>掛牌後 ${m.post_listing.days} 日收盤均價的中位數是投標前興櫃價的 ${m.post_listing.post_to_emerging_median_pct}%（近 20 檔 ${m.post_listing.post_to_emerging_recent_median_pct}%）。即使剛好以最低得標價得標，扣除費用後的報酬中位數為 ${m.post_listing.return_at_lowest_win_median_pct}%，有 ${m.post_listing.return_at_lowest_win_loss_rate_pct}% 的標的虧損。卡片上以興櫃價估算的報酬率因此偏高，請搭配各檔的「損益兩平出價上限」判斷。</div>` : ''}
             <div class="text-slate-600"><span class="font-bold text-slate-900">上線後實際追蹤：</span>${liveHtml}</div>
           </div>
         </details>`;
@@ -1003,7 +1011,6 @@
                 : `<div class="mb-2 text-sm bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 text-slate-800">
                     ⚠️ 此標的查無投標前興櫃價（或歷史樣本不足），無法套用回測模型；以下出價沿用固定倍數規則。
                   </div>`}
-              ${ai.exit_note ? `<div class="mb-2 text-sm bg-rose-50 border border-rose-200 rounded-lg px-3 py-2 text-slate-800 break-words">📉 ${ai.exit_note}</div>` : ''}
               <div class="overflow-x-auto rounded-xl border border-slate-200">
                 <table class="w-full text-left border-collapse text-sm">
                   <thead>
