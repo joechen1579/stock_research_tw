@@ -219,7 +219,7 @@
               <span>最低得標價回測模型 ＆ A/B/C 三種出價選項</span>
             </div>
             <p class="text-slate-600 leading-relaxed">
-              每天以最近 100 檔股票競拍的實際開標結果重新擬合模型，預測各標的的<strong class="text-slate-800">最低得標價</strong>，再給出三個出價選項：<strong class="text-slate-800">A單（預測最低得標價 +3%，成本最低但可能落標）</strong>、<strong class="text-slate-800">B單（中庸）</strong>、<strong class="text-slate-800">C單（確定得標，成本最高）</strong>，並標示各自的得標機率與期望報酬率，由您自行選擇。查無興櫃價的標的無法套用模型，會沿用固定倍數規則並在卡片中註明。開標日未得標保證金全退。
+              每天以最近 100 檔股票競拍的實際開標結果重新擬合模型，預測各標的的<strong class="text-slate-800">最低得標價</strong>，再給出三個出價選項：<strong class="text-slate-800">A單（預測最低得標價，不加碼，成本最低但可能落標）</strong>、<strong class="text-slate-800">B單（中庸）</strong>、<strong class="text-slate-800">C單（確定得標，成本最高）</strong>，並標示各自的得標機率與期望報酬率，由您自行選擇。查無興櫃價的標的無法套用模型，會沿用固定倍數規則並在卡片中註明。開標日未得標保證金全退。
             </p>
           </div>
         </div>
@@ -793,29 +793,6 @@
               <div class="font-bold text-slate-900 mt-1">不提供同業本益比</div>
               <div class="text-sm text-slate-600 mt-1 break-words">${noPeerNote}</div>`;
 
-      const sino = v.sinotrade || {};
-      const sinoArticles = (sino.articles || []);
-      const sinoStatusBadge = sino.has_sinotrade_account
-        ? `<span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-800 border border-slate-300 text-xs font-bold">✅ 永豐帳號已連線 (${sino.sinotrade_account_masked}) ｜ 檢索 ${sinoArticles.length} 篇報告</span>`
-        : `<span class="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-300 text-xs font-medium">公開檢索 (${sinoArticles.length} 篇)</span>`;
-
-      const sinoArticlesHtml = sinoArticles.length > 0
-        ? `<div class="mt-2 pt-2 border-t border-slate-200/70">
-            <div class="text-xs font-bold text-slate-900 mb-1 flex items-center justify-between">
-              <span>🏦 永豐金證券 / 豐雲學堂最新研究快訊（已納入共識評估）：</span>
-              ${sinoStatusBadge}
-            </div>
-            <ul class="space-y-1">
-              ${sinoArticles.map(a => `
-                <li class="text-sm flex items-start justify-between gap-2">
-                  <a href="${a.url}" target="_blank" class="text-indigo-700 hover:underline font-medium break-words min-w-0">📄 ${a.title}</a>
-                  <span class="text-xs text-slate-400 shrink-0">${a.source}</span>
-                </li>
-              `).join('')}
-            </ul>
-          </div>`
-        : '';
-
       return `
         <div class="bg-slate-50/70 border-l-4 border-slate-500 rounded-r-xl p-4 my-4 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
@@ -837,8 +814,6 @@
               ${peerBlockHtml}
             </div>
           </div>
-
-          ${sinoArticlesHtml}
         </div>
       `;
     }
@@ -928,7 +903,7 @@
                 <div class="px-3 py-2 bg-slate-50 font-bold text-slate-900">三種出價的歷史回測（${(tb.A || {}).n || 0} 檔）</div>
                 <table class="w-full text-sm">
                   <tr class="text-slate-500"><td class="py-1.5 px-3">出價</td><td class="py-1.5 px-3 text-right">得標率</td><td class="py-1.5 px-3 text-right">得標時多付（中位數）</td><td class="py-1.5 px-3 text-right">掛牌後 3 日內賣出的平均實際報酬</td></tr>
-                  ${tierRow('A', 'A 單（預測 +3%）')}${tierRow('B', 'B 單（中庸）')}${tierRow('C', 'C 單（確定得標）')}
+                  ${tierRow('A', 'A 單（預測價，不加碼）')}${tierRow('B', 'B 單（中庸）')}${tierRow('C', 'C 單（確定得標）')}
                 </table>
               </div>
             </div>
@@ -1238,16 +1213,27 @@
         const cnyesUrl = (v.factset && v.factset.cnyes_url) || `https://www.cnyes.com/twstock/${baseCode}`;
         const goodinfoUrl = cp.goodinfo_url || `https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=${baseCode}`;
 
-        const newsHtml = (item.news && item.news.length > 0)
+        // 永豐金證券研究快訊與一般新聞合併成同一份清單、同一種格式
+        const sinoArticles = ((v.sinotrade && v.sinotrade.articles) || []).map(a => ({
+          url: a.url, title: a.title, meta: a.source || '永豐金證券'
+        }));
+        const newsItems = (item.news || []).map(n => ({
+          url: n.url, title: n.title, meta: [n.source, n.published_at].filter(Boolean).join(' • ')
+        }));
+        const seenUrls = new Set();
+        const allArticles = [...sinoArticles, ...newsItems].filter(x => {
+          if (!x.url || seenUrls.has(x.url)) return false;
+          seenUrls.add(x.url);
+          return true;
+        });
+        const newsHtml = allArticles.length > 0
           ? `<ul class="space-y-2 mt-2">
-              ${item.news.map(n => `
-                <li class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 text-sm bg-slate-50 hover:bg-slate-50 p-2.5 rounded-xl border border-slate-200/70 transition">
-                  <a href="${n.url}" target="_blank" rel="noopener" class="font-semibold text-indigo-600 hover:underline flex-1">
+              ${allArticles.map(n => `
+                <li class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 text-sm bg-slate-50 p-2.5 rounded-xl border border-slate-200/70">
+                  <a href="${n.url}" target="_blank" rel="noopener" class="font-semibold text-indigo-600 hover:underline flex-1 min-w-0 break-words">
                     🔗 ${n.title}
                   </a>
-                  <span class="text-xs text-slate-400 shrink-0">
-                    ${n.source} • ${n.published_at}
-                  </span>
+                  <span class="text-xs text-slate-400 shrink-0">${n.meta}</span>
                 </li>
               `).join('')}
             </ul>`
@@ -1430,7 +1416,7 @@
                   ${formatNewsDigestLines('', item.summary_news_digest || '')}
                 </div>` : ''}
                 <div class="pt-2 border-t border-slate-100">
-                  <div class="text-sm font-bold text-slate-700">📰 最新相關新聞 (${(item.news || []).length} 則)：</div>
+                  <div class="text-sm font-bold text-slate-700">📰 相關新聞與研究報告 (${allArticles.length} 則)：</div>
                   ${newsHtml}
                 </div>
               </div>

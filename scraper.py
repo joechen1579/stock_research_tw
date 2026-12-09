@@ -1530,7 +1530,7 @@ def build_ai_bidding_strategy(
 ) -> Dict[str, Any]:
     """
     model_pred：bid_model.predict() 的結果。有值時，A/B/C 三張單的出價改用回測模型
-    （A=預測最低得標價+3%、B=中庸、C=確定得標），否則沿用固定倍數規則。
+    （A=預測最低得標價（不加碼）、B=中庸、C=確定得標），否則沿用固定倍數規則。
 
     結合基本面（營收YoY、毛利率、ROE、EPS）、籌碼面（競拍總張數、單筆限額、保證金成數）、
     估值面（底價、暫定承銷價、興櫃/二級市價、同業PE共識、MOPS與永豐報告）與新聞熱度，
@@ -1635,7 +1635,7 @@ def build_ai_bidding_strategy(
     if price_c >= price_b:
         price_c = round(max(min_price + 0.12, price_b - (1.14 if min_price >= 100 else 0.54)), 2)
 
-    # 有回測模型預測時：A=預測最低得標價+3%（最低）、B=中庸、C=確定得標（最高）
+    # 有回測模型預測時：A=預測最低得標價不加碼（最低）、B=中庸、C=確定得標（最高）
     tiers = (model_pred or {}).get("tiers") or {}
     use_model = all(k in tiers for k in ("A", "B", "C"))
     if use_model:
@@ -1656,7 +1656,7 @@ def build_ai_bidding_strategy(
         total_lots = lots_a + lots_b + lots_c
         pred_low = model_pred["predicted_lowest_win"]
         tranche_specs = [
-            ("A 單【貼近最低得標價】", f"模型預測最低得標價 {pred_low} 元再加 3%，成本最低但可能落標", price_a, lots_a),
+            ("A 單【貼近最低得標價】", f"直接採用模型預測最低得標價 {pred_low} 元（不加碼），成本最低但可能落標", price_a, lots_a),
             ("B 單【中庸】", "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡", price_b, lots_b),
             ("C 單【確定得標】", "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率", price_c, lots_c),
         ]
