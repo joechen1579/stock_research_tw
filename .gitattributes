@@ -1,0 +1,4 @@
+# 每日排程自動產生的檔案：合併時自動採用遠端（排程）版本，不需手動解衝突
+# 需在每台電腦執行一次：git config merge.generated.driver "cp %B %A"
+docs/data.json merge=generated
+docs/email_preview.html merge=generated
