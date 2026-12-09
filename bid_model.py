@@ -32,6 +32,9 @@ MIN_FIT_SAMPLES = 30  # 可用樣本少於此數就不啟用模型（退回原�
 A_MARKUP = 1.03  # A 單：預測最低得標價 +3%
 B_QUANTILE = 0.75  # B 單：涵蓋 75% 歷史誤差
 C_QUANTILE = 0.90  # C 單：涵蓋 90% 歷史誤差（確定得標）
+POST_LISTING_DAYS = 3  # 得標股票假設在掛牌後前 N 個交易日內賣出，以這幾天的收盤均價當實際賣出價
+BUY_GROSS = 1.045  # 得標手續費 4.5%
+SELL_NET = 0.9956  # 賣出證交稅與手續費約 0.44%
 RECENT_WINDOW = 20  # 近期市場冷熱校正：取最近 N 檔的誤差中位數
 
 FEATURE_LABELS = {
@@ -78,6 +81,53 @@ def fetch_emerging_ref_price(code: str, before: datetime.date) -> float:
     return max(found)[1] if found else 0.0
 
 
+def _month_closes(code: str, market: str, year: int, month: int) -> List[Tuple[datetime.date, float]]:
+    """某檔股票某月份的每日收盤價（上市查證交所、上櫃查櫃買中心）。"""
+    if "櫃" in market:
+        url = (
+            "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock"
+            f"?code={urllib.parse.quote(code)}&date={year}/{month:02d}/01&response=json"
+        )
+        payload = json.loads(scraper._http_get(url, timeout=20).decode("utf-8", "ignore"))
+        rows = (payload.get("tables") or [{}])[0].get("data") or []
+    else:
+        url = (
+            "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY"
+            f"?date={year}{month:02d}01&stockNo={urllib.parse.quote(code)}&response=json"
+        )
+        payload = json.loads(scraper._http_get(url, timeout=20).decode("utf-8", "ignore"))
+        rows = payload.get("data") or []
+    out = []
+    for row in rows:
+        parts = str(row[0]).replace("*", "").replace("＊", "").strip().split("/")
+        close = scraper.parse_float(str(row[6]))
+        if len(parts) == 3 and close > 0:
+            out.append((datetime.date(int(parts[0]) + 1911, int(parts[1]), int(parts[2])), close))
+    return out
+
+
+def fetch_post_listing_avg(code: str, market: str, listing_date: datetime.date) -> Optional[float]:
+    """掛牌後前 POST_LISTING_DAYS 個交易日的收盤價平均。交易日數還不夠（或查詢失敗）時回傳 None。"""
+    closes: List[Tuple[datetime.date, float]] = []
+    year, month = listing_date.year, listing_date.month
+    for _ in range(2):  # 掛牌日接近月底時，往下一個月補足
+        try:
+            closes.extend(c for c in _month_closes(code, market, year, month) if c[0] >= listing_date)
+        except Exception as e:
+            print(f"[WARN] 掛牌後股價 ({code} {year}/{month:02d}) 讀取失敗: {e}")
+            return None
+        if len(closes) >= POST_LISTING_DAYS:
+            break
+        year, month = (year + 1, 1) if month == 12 else (year, month + 1)
+        if datetime.date(year, month, 1) > _tw_today():
+            break
+        time.sleep(0.5)
+    closes.sort()
+    if len(closes) < POST_LISTING_DAYS:
+        return None
+    return round(sum(c[1] for c in closes[:POST_LISTING_DAYS]) / POST_LISTING_DAYS, 2)
+
+
 def fetch_news_count(name: str, before: datetime.date) -> int:
     """`before` 之前 NEWS_WINDOW_DAYS 天內，Google 新聞上與該公司上市櫃/競拍相關的報導篇數（上限 100）；失敗回傳 -1。"""
     after = before - datetime.timedelta(days=NEWS_WINDOW_DAYS)
@@ -114,6 +164,7 @@ def _fetch_completed_stock_auctions() -> List[Dict[str, Any]]:
         lowest_win = scraper.parse_float(str(row[21]))
         open_date = scraper.parse_twse_date(str(row[1]))
         bid_start = scraper.parse_twse_date(str(row[7]))
+        listing_date = scraper.parse_twse_date(str(row[15]))
         if "債" in issue_type or cancelled or floor_price <= 0 or lowest_win <= 0 or not open_date or not bid_start:
             continue
         code = str(row[3]).strip()
@@ -125,6 +176,7 @@ def _fetch_completed_stock_auctions() -> List[Dict[str, Any]]:
             "market": str(row[4]).strip(),
             "bid_start": bid_start.isoformat(),
             "open_date": open_date.isoformat(),
+            "listing_date": listing_date.isoformat() if listing_date else "",
             "floor_price": floor_price,
             "auction_lots": scraper.parse_float(str(row[9])),
             "lowest_win": lowest_win,
@@ -163,6 +215,13 @@ def update_history() -> List[Dict[str, Any]]:
         if rec["news_count"] is None or rec["news_count"] < 0:
             rec["news_count"] = fetch_news_count(rec["name"], bid_start)
             time.sleep(0.4)
+        # 掛牌後三日均價：掛牌滿幾天後才查得到；查不到時留空，下次執行再試
+        rec["post_listing_avg"] = old.get("post_listing_avg")
+        if rec["post_listing_avg"] is None and rec["listing_date"]:
+            listed = datetime.date.fromisoformat(rec["listing_date"])
+            if listed + datetime.timedelta(days=POST_LISTING_DAYS - 1) <= _tw_today():
+                rec["post_listing_avg"] = fetch_post_listing_avg(rec["code"], rec["market"], listed)
+                time.sleep(0.6)
         records.append(rec)
 
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
@@ -295,7 +354,7 @@ def fit_model(records: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
     warmup = 15
 
     def _tier_backtest(log_markup_fn) -> Dict[str, float]:
-        wins, total, overpay = 0, 0, []
+        wins, total, overpay, realized = 0, 0, [], []
         for i, (rec, err) in enumerate(zip(wf_records, wf)):
             if i < warmup:
                 continue
@@ -305,11 +364,20 @@ def fit_model(records: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
             if bid >= rec["lowest_win"]:
                 wins += 1
                 overpay.append(bid / rec["lowest_win"] - 1.0)
-        return {
+                if rec.get("post_listing_avg"):
+                    # 得標後於掛牌後前幾個交易日賣出的實際報酬率（含得標手續費與賣出稅費）
+                    realized.append(rec["post_listing_avg"] * SELL_NET / (bid * BUY_GROSS) - 1.0)
+        out = {
             "n": total,
             "win_rate_pct": round(wins / total * 100.0, 1) if total else 0.0,
             "median_overpay_pct": round(_quantile(overpay, 0.5) * 100.0, 1) if overpay else 0.0,
+            "realized_n": len(realized),
         }
+        if realized:
+            out["realized_mean_pct"] = round(sum(realized) / len(realized) * 100.0, 1)
+            out["realized_median_pct"] = round(_quantile(realized, 0.5) * 100.0, 1)
+            out["realized_loss_rate_pct"] = round(sum(1 for v in realized if v < 0) / len(realized) * 100.0, 0)
+        return out
 
     baseline = [math.log(r["lowest_win"] / (r["floor_price"] * 1.18)) for r in wf_records]
     return {
@@ -344,7 +412,38 @@ def fit_model(records: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
             "B": _tier_backtest(lambda past: _quantile(past, B_QUANTILE)),
             "C": _tier_backtest(lambda past: _quantile(past, C_QUANTILE)),
         },
+        "post_listing": fit_post_listing(usable),
         "fitted_on": _tw_today().isoformat(),
+    }
+
+
+def fit_post_listing(usable: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """
+    掛牌後賣出價模型：ln(掛牌後三日均價/底價) = a + b·ln(興櫃價/底價) + 近期校正。
+    用來估算「得標後實際賣得掉的價格」與損益兩平出價；投標前的興櫃價通常高於掛牌後股價。
+    """
+    recs = [r for r in usable if r.get("post_listing_avg")]
+    if len(recs) < MIN_FIT_SAMPLES:
+        return {"available": False}
+    X = [_features(r, ["em"]) for r in recs]
+    y = [math.log(r["post_listing_avg"] / r["floor_price"]) for r in recs]
+    beta = _ols(X, y)
+    residuals = [yi - _predict_log(beta, xi) for yi, xi in zip(y, X)]
+    ratios = [r["post_listing_avg"] / r["emerging_price"] for r in recs]
+    at_lowest = [r["post_listing_avg"] * SELL_NET / (r["lowest_win"] * BUY_GROSS) - 1.0 for r in recs]
+    recent = at_lowest[-RECENT_WINDOW:]
+    return {
+        "available": True,
+        "n": len(recs),
+        "days": POST_LISTING_DAYS,
+        "coefficients": [round(b, 4) for b in beta],
+        "recent_adjustment": round(_recent_adjustment(residuals), 4),
+        "post_to_emerging_median_pct": round(_quantile(ratios, 0.5) * 100.0, 1),
+        "post_to_emerging_recent_median_pct": round(_quantile(ratios[-RECENT_WINDOW:], 0.5) * 100.0, 1),
+        # 即使剛好以最低得標價得標，掛牌後三日內賣出的實際報酬
+        "return_at_lowest_win_median_pct": round(_quantile(at_lowest, 0.5) * 100.0, 1),
+        "return_at_lowest_win_loss_rate_pct": round(sum(1 for v in at_lowest if v < 0) / len(at_lowest) * 100.0, 0),
+        "return_at_lowest_win_recent_median_pct": round(_quantile(recent, 0.5) * 100.0, 1),
     }
 
 
@@ -382,7 +481,17 @@ def predict(model: Dict[str, Any], floor_price: float, emerging_price: float, au
     if price_c <= price_b:
         price_c = round(price_b + step, 2)
 
+    post = model.get("post_listing") or {}
+    predicted_post = breakeven_bid = None
+    if post.get("available"):
+        predicted_post = round(
+            floor_price * math.exp(_predict_log(post["coefficients"], _features(rec, ["em"])) + post["recent_adjustment"]), 2
+        )
+        breakeven_bid = round(predicted_post * SELL_NET / BUY_GROSS, 2)
+
     return {
+        "predicted_post_listing": predicted_post,
+        "breakeven_bid": breakeven_bid,
         "predicted_lowest_win": round(predicted, 2),
         "predicted_low_band": round(max(floor_price, predicted * math.exp(_quantile(residuals, 0.10))), 2),
         "predicted_high_band": round(predicted * math.exp(_quantile(residuals, 0.90)), 2),

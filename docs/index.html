@@ -891,7 +891,7 @@
       }
       const tb = m.tier_backtest || {};
       const tierRow = (k, label) => tb[k]
-        ? `<tr class="border-t border-slate-100"><td class="py-1.5 px-3 font-bold text-slate-800">${label}</td><td class="py-1.5 px-3 text-right">${tb[k].win_rate_pct}%</td><td class="py-1.5 px-3 text-right">${tb[k].median_overpay_pct}%</td></tr>`
+        ? `<tr class="border-t border-slate-100"><td class="py-1.5 px-3 font-bold text-slate-800">${label}</td><td class="py-1.5 px-3 text-right">${tb[k].win_rate_pct}%</td><td class="py-1.5 px-3 text-right">${tb[k].median_overpay_pct}%</td><td class="py-1.5 px-3 text-right">${tb[k].realized_n ? `${tb[k].realized_mean_pct}%（${tb[k].realized_loss_rate_pct}% 虧損）` : '—'}</td></tr>`
         : '';
       const candRows = (m.candidates || []).map(c => `
         <tr class="border-t border-slate-100 ${c.selected ? 'bg-emerald-50 font-bold' : ''}">
@@ -918,12 +918,13 @@
               <div class="rounded-lg border border-slate-200 overflow-hidden">
                 <div class="px-3 py-2 bg-slate-50 font-bold text-slate-900">三種出價的歷史回測（${(tb.A || {}).n || 0} 檔）</div>
                 <table class="w-full text-sm">
-                  <tr class="text-slate-500"><td class="py-1.5 px-3">出價</td><td class="py-1.5 px-3 text-right">得標率</td><td class="py-1.5 px-3 text-right">得標時多付（中位數）</td></tr>
+                  <tr class="text-slate-500"><td class="py-1.5 px-3">出價</td><td class="py-1.5 px-3 text-right">得標率</td><td class="py-1.5 px-3 text-right">得標時多付（中位數）</td><td class="py-1.5 px-3 text-right">掛牌後 3 日內賣出的平均實際報酬</td></tr>
                   ${tierRow('A', 'A 單（預測 +3%）')}${tierRow('B', 'B 單（中庸）')}${tierRow('C', 'C 單（確定得標）')}
                 </table>
               </div>
             </div>
             <div class="text-slate-600">回測方式：預測每一檔時只使用該檔開標之前的資料。新增變數（含新聞篇數）必須讓回測誤差下降至少 0.2 個百分點才會被採用，每天重新評估。</div>
+            ${(m.post_listing || {}).available ? `<div class="bg-rose-50 border border-rose-200 rounded-lg p-3 text-slate-800"><span class="font-bold">掛牌後賣出回測（${m.post_listing.n} 檔）：</span>掛牌後 ${m.post_listing.days} 日收盤均價的中位數是投標前興櫃價的 ${m.post_listing.post_to_emerging_median_pct}%（近 20 檔 ${m.post_listing.post_to_emerging_recent_median_pct}%）。即使剛好以最低得標價得標，扣除費用後的報酬中位數為 ${m.post_listing.return_at_lowest_win_median_pct}%，有 ${m.post_listing.return_at_lowest_win_loss_rate_pct}% 的標的虧損。卡片上以興櫃價估算的報酬率因此偏高，請搭配各檔的「損益兩平出價上限」判斷。</div>` : ''}
             <div class="text-slate-600"><span class="font-bold text-slate-900">上線後實際追蹤：</span>${liveHtml}</div>
           </div>
         </details>`;
@@ -1002,6 +1003,7 @@
                 : `<div class="mb-2 text-sm bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 text-slate-800">
                     ⚠️ 此標的查無投標前興櫃價（或歷史樣本不足），無法套用回測模型；以下出價沿用固定倍數規則。
                   </div>`}
+              ${ai.exit_note ? `<div class="mb-2 text-sm bg-rose-50 border border-rose-200 rounded-lg px-3 py-2 text-slate-800 break-words">📉 ${ai.exit_note}</div>` : ''}
               <div class="overflow-x-auto rounded-xl border border-slate-200">
                 <table class="w-full text-left border-collapse text-sm">
                   <thead>
@@ -1358,23 +1360,12 @@
             <div id="detail-${cardId}" class="${isExpanded ? '' : 'hidden'} px-6 pb-6 pt-3 border-t border-slate-100 bg-slate-50/30">
               <!-- Unified External Research Links & Non-Redundant Auction Specs Bar -->
               <div class="bg-white rounded-xl border border-slate-200/80 p-3 text-sm mb-3 space-y-2.5">
-                <div class="flex flex-wrap items-center justify-between gap-2 text-slate-600 pb-2 border-b border-slate-100">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-slate-600">
                   <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
                     <span>📦 競拍總張數：<strong class="text-slate-900">${item.auction_quantity} 張</strong>（單筆限額 ${item.min_bid_quantity}~${item.max_bid_quantity} 張）</span>
                     <span>🛡️ 保證金門檻：<strong class="text-slate-900">${item.margin_percentage}%</strong>（每單最低約 NT$ ${estMargin} 起）</span>
                     <span>🔔 撥券掛牌日：<strong class="text-slate-900">${item.listing_date}</strong>（${item.auction_method}）</span>
                   </div>
-                </div>
-                <div class="flex flex-wrap items-center gap-1.5 text-xs font-semibold">
-                  <span class="text-slate-400 mr-1">外部研究連結：</span>
-                  <a href="${goodinfoUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">📊 Goodinfo! 個股資訊 ↗</a>
-                  <a href="${mopsProspectusUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">📘 MOPS 公開說明書 ↗</a>
-                  <a href="${richclubUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">🏦 永豐豐雲學堂 ↗</a>
-                  <a href="${sinoStockUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">📊 永豐理財網 ↗</a>
-                  <a href="${cnyesUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">📈 鉅亨網 FactSet ↗</a>
-                  <a href="https://www.macromicro.me/tw-industry-overview" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">🌐 財經M平方 ↗</a>
-                  <a href="${item.yahoo_url}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">Yahoo股市 ↗</a>
-                  <a href="${item.moneydj_url || '#'}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">MoneyDJ基本面 ↗</a>
                 </div>
               </div>
 
@@ -1412,22 +1403,33 @@
               <!-- Market Consensus Valuation, MOPS Prospectus & SinoTrade Section -->
               ${formatValuationSection(item)}
 
-              <!-- Nested Toggle List: AI Bidding Strategy & 100萬 Budget Order-Splitting Reasoning -->
-              ${formatAiStrategySection(item, cardId)}
-
-              <!-- News Links (僅於 Gemini AI 實際生成統整時顯示額外摘要框，避免與下方新聞標題重複) -->
-              ${item.summary_mode === 'gemini_ai' ? `
-              <div class="bg-slate-50 border-l-4 border-indigo-600 rounded-r-xl p-4 my-4 space-y-2">
-                <div class="text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
-                  <span>📌 Gemini AI 情報統整摘要</span>
+              <!-- 研究連結與相關新聞（外部連結與新聞整合在同一區塊） -->
+              <div class="bg-white rounded-xl border border-slate-200/80 p-4 my-4 space-y-3">
+                <div class="text-sm font-extrabold text-slate-900">🔗 研究連結與相關新聞</div>
+                <div class="flex flex-wrap items-center gap-1.5 text-xs font-semibold">
+                  <span class="text-slate-400 mr-1">外部研究連結：</span>
+                  <a href="${goodinfoUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">📊 Goodinfo! 個股資訊 ↗</a>
+                  <a href="${mopsProspectusUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">📘 MOPS 公開說明書 ↗</a>
+                  <a href="${richclubUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">🏦 永豐豐雲學堂 ↗</a>
+                  <a href="${sinoStockUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">📊 永豐理財網 ↗</a>
+                  <a href="${cnyesUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">📈 鉅亨網 FactSet ↗</a>
+                  <a href="https://www.macromicro.me/tw-industry-overview" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">🌐 財經M平方 ↗</a>
+                  <a href="${item.yahoo_url}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">Yahoo股市 ↗</a>
+                  <a href="${item.moneydj_url || '#'}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 transition">MoneyDJ基本面 ↗</a>
                 </div>
-                ${formatNewsDigestLines('', item.summary_news_digest || '')}
-              </div>` : ''}
-
-              <div>
-                <div class="text-sm font-bold text-slate-700">📰 最新相關新聞與連結 (${(item.news || []).length} 則)：</div>
-                ${newsHtml}
+                ${item.summary_mode === 'gemini_ai' ? `
+                <div class="bg-slate-50 border-l-4 border-indigo-600 rounded-r-xl p-3 space-y-2">
+                  <div class="text-sm font-extrabold text-slate-800">📌 Gemini AI 情報統整摘要</div>
+                  ${formatNewsDigestLines('', item.summary_news_digest || '')}
+                </div>` : ''}
+                <div class="pt-2 border-t border-slate-100">
+                  <div class="text-sm font-bold text-slate-700">📰 最新相關新聞 (${(item.news || []).length} 則)：</div>
+                  ${newsHtml}
+                </div>
               </div>
+
+              <!-- 投標建議（最低得標價預測與 A/B/C 出價），置於卡片最下方 -->
+              ${formatAiStrategySection(item, cardId)}
             </div>
           </article>
         `;

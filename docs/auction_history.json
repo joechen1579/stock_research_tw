@@ -8,6 +8,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-12-03",
    "open_date": "2026-12-09",
+   "listing_date": "2026-12-18",
    "floor_price": 48.6,
    "auction_lots": 4320.0,
    "lowest_win": 49.0,
@@ -17,7 +18,8 @@
    "qualified_bids": 393.0,
    "qualified_lots": 9909.0,
    "emerging_price": 68.78,
-   "news_count": 24
+   "news_count": 24,
+   "post_listing_avg": null
   },
   {
    "key": "7872_2026-12-09",
@@ -26,6 +28,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-12-03",
    "open_date": "2026-12-09",
+   "listing_date": "2026-12-18",
    "floor_price": 16.0,
    "auction_lots": 2028.0,
    "lowest_win": 21.1,
@@ -35,7 +38,8 @@
    "qualified_bids": 506.0,
    "qualified_lots": 11406.0,
    "emerging_price": 38.36,
-   "news_count": 28
+   "news_count": 28,
+   "post_listing_avg": null
   },
   {
    "key": "7861_2026-12-09",
@@ -44,6 +48,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-12-03",
    "open_date": "2026-12-09",
+   "listing_date": "2026-12-18",
    "floor_price": 409.23,
    "auction_lots": 5856.0,
    "lowest_win": 409.23,
@@ -53,7 +58,8 @@
    "qualified_bids": 1009.0,
    "qualified_lots": 6690.0,
    "emerging_price": 632.32,
-   "news_count": 43
+   "news_count": 43,
+   "post_listing_avg": null
   },
   {
    "key": "7843_2026-12-09",
@@ -62,6 +68,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-12-03",
    "open_date": "2026-12-09",
+   "listing_date": "2026-12-18",
    "floor_price": 36.0,
    "auction_lots": 2254.0,
    "lowest_win": 36.0,
@@ -71,7 +78,8 @@
    "qualified_bids": 275.0,
    "qualified_lots": 5321.0,
    "emerging_price": 66.44,
-   "news_count": 16
+   "news_count": 16,
+   "post_listing_avg": null
   },
   {
    "key": "7801_2026-12-09",
@@ -80,6 +88,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-12-03",
    "open_date": "2026-12-09",
+   "listing_date": "2026-12-18",
    "floor_price": 40.0,
    "auction_lots": 1700.0,
    "lowest_win": 42.0,
@@ -89,7 +98,8 @@
    "qualified_bids": 190.0,
    "qualified_lots": 4703.0,
    "emerging_price": 52.23,
-   "news_count": 15
+   "news_count": 15,
+   "post_listing_avg": null
   },
   {
    "key": "4565_2026-12-09",
@@ -98,6 +108,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-12-03",
    "open_date": "2026-12-09",
+   "listing_date": "2026-12-18",
    "floor_price": 60.0,
    "auction_lots": 5617.0,
    "lowest_win": 70.12,
@@ -107,7 +118,8 @@
    "qualified_bids": 1306.0,
    "qualified_lots": 22536.0,
    "emerging_price": 99.59,
-   "news_count": 17
+   "news_count": 17,
+   "post_listing_avg": null
   },
   {
    "key": "8058_2026-12-08",
@@ -116,6 +128,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-12-02",
    "open_date": "2026-12-08",
+   "listing_date": "2026-12-17",
    "floor_price": 52.0,
    "auction_lots": 4896.0,
    "lowest_win": 62.0,
@@ -125,7 +138,8 @@
    "qualified_bids": 499.0,
    "qualified_lots": 18231.0,
    "emerging_price": 73.45,
-   "news_count": 19
+   "news_count": 19,
+   "post_listing_avg": null
   },
   {
    "key": "7889_2026-11-20",
@@ -134,6 +148,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-11-16",
    "open_date": "2026-11-20",
+   "listing_date": "2026-12-01",
    "floor_price": 43.86,
    "auction_lots": 1404.0,
    "lowest_win": 44.11,
@@ -143,7 +158,8 @@
    "qualified_bids": 200.0,
    "qualified_lots": 3396.0,
    "emerging_price": 61.9,
-   "news_count": 20
+   "news_count": 20,
+   "post_listing_avg": 45.13
   },
   {
    "key": "7869_2026-11-17",
@@ -152,6 +168,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-11-11",
    "open_date": "2026-11-17",
+   "listing_date": "2026-11-26",
    "floor_price": 180.87,
    "auction_lots": 1844.0,
    "lowest_win": 183.1,
@@ -161,7 +178,8 @@
    "qualified_bids": 485.0,
    "qualified_lots": 3626.0,
    "emerging_price": 287.17,
-   "news_count": 21
+   "news_count": 21,
+   "post_listing_avg": 182.33
   },
   {
    "key": "7848_2026-11-05",
@@ -170,6 +188,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-10-30",
    "open_date": "2026-11-05",
+   "listing_date": "2026-11-16",
    "floor_price": 210.0,
    "auction_lots": 3060.0,
    "lowest_win": 220.5,
@@ -179,7 +198,8 @@
    "qualified_bids": 790.0,
    "qualified_lots": 5351.0,
    "emerging_price": 356.38,
-   "news_count": 31
+   "news_count": 31,
+   "post_listing_avg": 239.5
   },
   {
    "key": "7867_2026-10-19",
@@ -188,6 +208,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-10-13",
    "open_date": "2026-10-19",
+   "listing_date": "2026-10-30",
    "floor_price": 38.43,
    "auction_lots": 7344.0,
    "lowest_win": 38.6,
@@ -197,7 +218,8 @@
    "qualified_bids": 421.0,
    "qualified_lots": 17824.0,
    "emerging_price": 52.28,
-   "news_count": 34
+   "news_count": 34,
+   "post_listing_avg": 44.17
   },
   {
    "key": "6825_2026-10-19",
@@ -206,6 +228,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-10-13",
    "open_date": "2026-10-19",
+   "listing_date": "2026-10-30",
    "floor_price": 20.0,
    "auction_lots": 3568.0,
    "lowest_win": 20.32,
@@ -215,7 +238,8 @@
    "qualified_bids": 359.0,
    "qualified_lots": 12507.0,
    "emerging_price": 37.49,
-   "news_count": 14
+   "news_count": 14,
+   "post_listing_avg": 25.4
   },
   {
    "key": "7710_2026-10-15",
@@ -224,6 +248,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-10-08",
    "open_date": "2026-10-15",
+   "listing_date": "2026-10-27",
    "floor_price": 126.61,
    "auction_lots": 4402.0,
    "lowest_win": 129.6,
@@ -233,7 +258,8 @@
    "qualified_bids": 779.0,
    "qualified_lots": 7977.0,
    "emerging_price": 200.14,
-   "news_count": 31
+   "news_count": 31,
+   "post_listing_avg": 133.67
   },
   {
    "key": "6938_2026-10-14",
@@ -242,6 +268,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-10-07",
    "open_date": "2026-10-14",
+   "listing_date": "2026-10-23",
    "floor_price": 57.63,
    "auction_lots": 1408.0,
    "lowest_win": 69.2,
@@ -251,7 +278,8 @@
    "qualified_bids": 440.0,
    "qualified_lots": 3773.0,
    "emerging_price": 87.99,
-   "news_count": 19
+   "news_count": 19,
+   "post_listing_avg": 80.7
   },
   {
    "key": "6898_2026-10-14",
@@ -260,6 +288,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-10-07",
    "open_date": "2026-10-14",
+   "listing_date": "2026-10-23",
    "floor_price": 48.0,
    "auction_lots": 2632.0,
    "lowest_win": 63.0,
@@ -269,7 +298,8 @@
    "qualified_bids": 711.0,
    "qualified_lots": 9770.0,
    "emerging_price": 85.72,
-   "news_count": 24
+   "news_count": 24,
+   "post_listing_avg": 65.53
   },
   {
    "key": "2249_2026-10-13",
@@ -278,6 +308,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-10-06",
    "open_date": "2026-10-13",
+   "listing_date": "2026-10-22",
    "floor_price": 55.0,
    "auction_lots": 2535.0,
    "lowest_win": 66.0,
@@ -287,7 +318,8 @@
    "qualified_bids": 603.0,
    "qualified_lots": 12069.0,
    "emerging_price": 84.6,
-   "news_count": 15
+   "news_count": 15,
+   "post_listing_avg": 67.1
   },
   {
    "key": "6467_2026-10-08",
@@ -296,6 +328,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-10-02",
    "open_date": "2026-10-08",
+   "listing_date": "2026-10-20",
    "floor_price": 88.0,
    "auction_lots": 5100.0,
    "lowest_win": 156.0,
@@ -305,7 +338,8 @@
    "qualified_bids": 2036.0,
    "qualified_lots": 17105.0,
    "emerging_price": 231.47,
-   "news_count": 33
+   "news_count": 33,
+   "post_listing_avg": 196.5
   },
   {
    "key": "7806_2026-10-05",
@@ -314,6 +348,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-09-29",
    "open_date": "2026-10-05",
+   "listing_date": "2026-10-15",
    "floor_price": 42.31,
    "auction_lots": 2040.0,
    "lowest_win": 53.8,
@@ -323,7 +358,8 @@
    "qualified_bids": 577.0,
    "qualified_lots": 7667.0,
    "emerging_price": 62.73,
-   "news_count": 20
+   "news_count": 20,
+   "post_listing_avg": 55.5
   },
   {
    "key": "6604_2026-09-23",
@@ -332,6 +368,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-09-17",
    "open_date": "2026-09-23",
+   "listing_date": "2026-10-06",
    "floor_price": 20.0,
    "auction_lots": 5040.0,
    "lowest_win": 23.5,
@@ -341,7 +378,8 @@
    "qualified_bids": 704.0,
    "qualified_lots": 23561.0,
    "emerging_price": 27.77,
-   "news_count": 28
+   "news_count": 28,
+   "post_listing_avg": 25.27
   },
   {
    "key": "7856_2026-09-11",
@@ -350,6 +388,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-09-07",
    "open_date": "2026-09-11",
+   "listing_date": "2026-09-22",
    "floor_price": 1800.0,
    "auction_lots": 4192.0,
    "lowest_win": 4138.0,
@@ -359,7 +398,8 @@
    "qualified_bids": 6499.0,
    "qualified_lots": 18232.0,
    "emerging_price": 4733.47,
-   "news_count": 81
+   "news_count": 81,
+   "post_listing_avg": 4688.33
   },
   {
    "key": "2938_2026-09-07",
@@ -368,6 +408,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-09-01",
    "open_date": "2026-09-07",
+   "listing_date": "2026-09-16",
    "floor_price": 15.0,
    "auction_lots": 1836.0,
    "lowest_win": 17.0,
@@ -377,7 +418,8 @@
    "qualified_bids": 378.0,
    "qualified_lots": 7905.0,
    "emerging_price": 24.41,
-   "news_count": 23
+   "news_count": 23,
+   "post_listing_avg": 18.27
   },
   {
    "key": "7825_2026-09-01",
@@ -386,6 +428,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-08-26",
    "open_date": "2026-09-01",
+   "listing_date": "2026-09-10",
    "floor_price": 39.1,
    "auction_lots": 1800.0,
    "lowest_win": 70.6,
@@ -395,7 +438,8 @@
    "qualified_bids": 1412.0,
    "qualified_lots": 14325.0,
    "emerging_price": 82.49,
-   "news_count": 26
+   "news_count": 26,
+   "post_listing_avg": 103.13
   },
   {
    "key": "7855_2026-07-31",
@@ -404,6 +448,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-07-27",
    "open_date": "2026-07-31",
+   "listing_date": "2026-08-11",
    "floor_price": 35.59,
    "auction_lots": 57649.0,
    "lowest_win": 38.1,
@@ -413,7 +458,8 @@
    "qualified_bids": 4038.0,
    "qualified_lots": 108577.0,
    "emerging_price": 101.01,
-   "news_count": 47
+   "news_count": 47,
+   "post_listing_avg": 44.17
   },
   {
    "key": "2237_2026-07-30",
@@ -422,6 +468,7 @@
    "market": "創新板",
    "bid_start": "2026-07-24",
    "open_date": "2026-07-30",
+   "listing_date": "2026-08-10",
    "floor_price": 22.0,
    "auction_lots": 5159.0,
    "lowest_win": 24.5,
@@ -431,7 +478,8 @@
    "qualified_bids": 437.0,
    "qualified_lots": 13442.0,
    "emerging_price": 36.71,
-   "news_count": 25
+   "news_count": 25,
+   "post_listing_avg": 27.17
   },
   {
    "key": "7689_2026-07-17",
@@ -440,6 +488,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-07-13",
    "open_date": "2026-07-17",
+   "listing_date": "2026-07-28",
    "floor_price": 159.32,
    "auction_lots": 3634.0,
    "lowest_win": 166.5,
@@ -449,7 +498,8 @@
    "qualified_bids": 672.0,
    "qualified_lots": 6731.0,
    "emerging_price": 249.18,
-   "news_count": 13
+   "news_count": 13,
+   "post_listing_avg": 176.33
   },
   {
    "key": "7835_2026-07-15",
@@ -458,6 +508,7 @@
    "market": "創新板",
    "bid_start": "2026-07-08",
    "open_date": "2026-07-15",
+   "listing_date": "2026-07-24",
    "floor_price": 46.51,
    "auction_lots": 2075.0,
    "lowest_win": 46.51,
@@ -467,7 +518,8 @@
    "qualified_bids": 161.0,
    "qualified_lots": 4272.0,
    "emerging_price": 0.0,
-   "news_count": 13
+   "news_count": 13,
+   "post_listing_avg": 37.23
   },
   {
    "key": "6947_2026-07-14",
@@ -476,6 +528,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-07-07",
    "open_date": "2026-07-14",
+   "listing_date": "2026-07-23",
    "floor_price": 55.0,
    "auction_lots": 8491.0,
    "lowest_win": 66.0,
@@ -485,7 +538,8 @@
    "qualified_bids": 922.0,
    "qualified_lots": 25320.0,
    "emerging_price": 84.03,
-   "news_count": 35
+   "news_count": 35,
+   "post_listing_avg": 78.17
   },
   {
    "key": "7814_2026-07-06",
@@ -494,6 +548,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-06-30",
    "open_date": "2026-07-06",
+   "listing_date": "2026-07-16",
    "floor_price": 25.0,
    "auction_lots": 3600.0,
    "lowest_win": 26.3,
@@ -503,7 +558,8 @@
    "qualified_bids": 516.0,
    "qualified_lots": 13912.0,
    "emerging_price": 38.02,
-   "news_count": 19
+   "news_count": 19,
+   "post_listing_avg": 35.1
   },
   {
    "key": "6986_2026-06-16",
@@ -512,6 +568,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-06-10",
    "open_date": "2026-06-16",
+   "listing_date": "2026-06-26",
    "floor_price": 40.25,
    "auction_lots": 4172.0,
    "lowest_win": 40.5,
@@ -521,7 +578,8 @@
    "qualified_bids": 313.0,
    "qualified_lots": 5086.0,
    "emerging_price": 64.89,
-   "news_count": 12
+   "news_count": 12,
+   "post_listing_avg": 46.82
   },
   {
    "key": "1780_2026-06-08",
@@ -530,6 +588,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-06-02",
    "open_date": "2026-06-08",
+   "listing_date": "2026-06-17",
    "floor_price": 16.0,
    "auction_lots": 8727.0,
    "lowest_win": 23.1,
@@ -539,7 +598,8 @@
    "qualified_bids": 1156.0,
    "qualified_lots": 38083.0,
    "emerging_price": 32.83,
-   "news_count": 8
+   "news_count": 8,
+   "post_listing_avg": 27.05
   },
   {
    "key": "7839_2026-06-04",
@@ -548,6 +608,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-05-29",
    "open_date": "2026-06-04",
+   "listing_date": "2026-06-15",
    "floor_price": 27.91,
    "auction_lots": 1282.0,
    "lowest_win": 45.6,
@@ -557,7 +618,8 @@
    "qualified_bids": 951.0,
    "qualified_lots": 12060.0,
    "emerging_price": 64.92,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 49.77
   },
   {
    "key": "6945_2026-05-27",
@@ -566,6 +628,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-05-21",
    "open_date": "2026-05-27",
+   "listing_date": "2026-06-05",
    "floor_price": 100.0,
    "auction_lots": 7766.0,
    "lowest_win": 100.0,
@@ -575,7 +638,8 @@
    "qualified_bids": 709.0,
    "qualified_lots": 11643.0,
    "emerging_price": 156.49,
-   "news_count": 18
+   "news_count": 18,
+   "post_listing_avg": 103.67
   },
   {
    "key": "7819_2026-05-18",
@@ -584,6 +648,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-05-12",
    "open_date": "2026-05-18",
+   "listing_date": "2026-05-27",
    "floor_price": 42.8,
    "auction_lots": 2376.0,
    "lowest_win": 50.5,
@@ -593,7 +658,8 @@
    "qualified_bids": 574.0,
    "qualified_lots": 9819.0,
    "emerging_price": 67.4,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 45.75
   },
   {
    "key": "6983_2026-05-14",
@@ -602,6 +668,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-05-08",
    "open_date": "2026-05-14",
+   "listing_date": "2026-05-25",
    "floor_price": 80.19,
    "auction_lots": 1442.0,
    "lowest_win": 266.3,
@@ -611,7 +678,8 @@
    "qualified_bids": 2205.0,
    "qualified_lots": 7578.0,
    "emerging_price": 443.36,
-   "news_count": 23
+   "news_count": 23,
+   "post_listing_avg": 429.0
   },
   {
    "key": "4582_2026-05-13",
@@ -620,6 +688,7 @@
    "market": "創新板",
    "bid_start": "2026-05-07",
    "open_date": "2026-05-13",
+   "listing_date": "2026-05-22",
    "floor_price": 20.0,
    "auction_lots": 7548.0,
    "lowest_win": 22.11,
@@ -629,7 +698,8 @@
    "qualified_bids": 642.0,
    "qualified_lots": 11320.0,
    "emerging_price": 34.54,
-   "news_count": 8
+   "news_count": 8,
+   "post_listing_avg": 23.35
   },
   {
    "key": "7803_2026-05-11",
@@ -638,6 +708,7 @@
    "market": "創新板",
    "bid_start": "2026-05-05",
    "open_date": "2026-05-11",
+   "listing_date": "2026-05-20",
    "floor_price": 20.0,
    "auction_lots": 4721.0,
    "lowest_win": 21.2,
@@ -647,7 +718,8 @@
    "qualified_bids": 546.0,
    "qualified_lots": 11801.0,
    "emerging_price": 30.23,
-   "news_count": 12
+   "news_count": 12,
+   "post_listing_avg": 23.22
   },
   {
    "key": "7818_2026-05-07",
@@ -656,6 +728,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-04-30",
    "open_date": "2026-05-07",
+   "listing_date": "2026-05-18",
    "floor_price": 60.87,
    "auction_lots": 12240.0,
    "lowest_win": 70.0,
@@ -665,7 +738,8 @@
    "qualified_bids": 2088.0,
    "qualified_lots": 32668.0,
    "emerging_price": 110.31,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 65.97
   },
   {
    "key": "7842_2026-04-29",
@@ -674,6 +748,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-04-23",
    "open_date": "2026-04-29",
+   "listing_date": "2026-05-11",
    "floor_price": 96.43,
    "auction_lots": 2348.0,
    "lowest_win": 114.2,
@@ -683,7 +758,8 @@
    "qualified_bids": 737.0,
    "qualified_lots": 6325.0,
    "emerging_price": 154.91,
-   "news_count": 19
+   "news_count": 19,
+   "post_listing_avg": 120.0
   },
   {
    "key": "4195_2026-04-29",
@@ -692,6 +768,7 @@
    "market": "創新板",
    "bid_start": "2026-04-23",
    "open_date": "2026-04-29",
+   "listing_date": "2026-05-11",
    "floor_price": 18.2,
    "auction_lots": 5437.0,
    "lowest_win": 20.1,
@@ -701,7 +778,8 @@
    "qualified_bids": 564.0,
    "qualified_lots": 10243.0,
    "emerging_price": 29.51,
-   "news_count": 8
+   "news_count": 8,
+   "post_listing_avg": 21.27
   },
   {
    "key": "7772_2026-04-28",
@@ -710,6 +788,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-04-22",
    "open_date": "2026-04-28",
+   "listing_date": "2026-05-08",
    "floor_price": 50.0,
    "auction_lots": 1646.0,
    "lowest_win": 161.0,
@@ -719,7 +798,8 @@
    "qualified_bids": 2478.0,
    "qualified_lots": 10186.0,
    "emerging_price": 312.11,
-   "news_count": 17
+   "news_count": 17,
+   "post_listing_avg": 186.0
   },
   {
    "key": "7768_2026-04-27",
@@ -728,6 +808,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-04-21",
    "open_date": "2026-04-27",
+   "listing_date": "2026-05-07",
    "floor_price": 215.0,
    "auction_lots": 5616.0,
    "lowest_win": 356.4,
@@ -737,7 +818,8 @@
    "qualified_bids": 3220.0,
    "qualified_lots": 17697.0,
    "emerging_price": 449.75,
-   "news_count": 15
+   "news_count": 15,
+   "post_listing_avg": 362.83
   },
   {
    "key": "3485_2026-04-24",
@@ -746,6 +828,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-04-20",
    "open_date": "2026-04-24",
+   "listing_date": "2026-05-06",
    "floor_price": 116.36,
    "auction_lots": 3081.0,
    "lowest_win": 301.2,
@@ -755,7 +838,8 @@
    "qualified_bids": 3527.0,
    "qualified_lots": 15845.0,
    "emerging_price": 287.78,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 285.17
   },
   {
    "key": "4178_2026-04-21",
@@ -764,6 +848,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-04-15",
    "open_date": "2026-04-21",
+   "listing_date": "2026-04-30",
    "floor_price": 17.0,
    "auction_lots": 16000.0,
    "lowest_win": 17.18,
@@ -773,7 +858,8 @@
    "qualified_bids": 946.0,
    "qualified_lots": 29838.0,
    "emerging_price": 25.26,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 19.08
   },
   {
    "key": "7760_2026-04-17",
@@ -782,6 +868,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-04-13",
    "open_date": "2026-04-17",
+   "listing_date": "2026-04-28",
    "floor_price": 25.21,
    "auction_lots": 4113.0,
    "lowest_win": 32.3,
@@ -791,7 +878,8 @@
    "qualified_bids": 734.0,
    "qualified_lots": 22199.0,
    "emerging_price": 38.91,
-   "news_count": 16
+   "news_count": 16,
+   "post_listing_avg": 35.28
   },
   {
    "key": "7820_2026-04-16",
@@ -800,6 +888,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-04-10",
    "open_date": "2026-04-16",
+   "listing_date": "2026-04-27",
    "floor_price": 102.56,
    "auction_lots": 2326.0,
    "lowest_win": 138.0,
@@ -809,7 +898,8 @@
    "qualified_bids": 1286.0,
    "qualified_lots": 10620.0,
    "emerging_price": 192.32,
-   "news_count": 11
+   "news_count": 11,
+   "post_listing_avg": 143.0
   },
   {
    "key": "7828_2026-04-13",
@@ -818,6 +908,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-04-07",
    "open_date": "2026-04-13",
+   "listing_date": "2026-04-22",
    "floor_price": 550.88,
    "auction_lots": 2590.0,
    "lowest_win": 1185.0,
@@ -827,7 +918,8 @@
    "qualified_bids": 3487.0,
    "qualified_lots": 8494.0,
    "emerging_price": 1287.72,
-   "news_count": 20
+   "news_count": 20,
+   "post_listing_avg": 1400.0
   },
   {
    "key": "7821_2026-04-09",
@@ -836,6 +928,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-04-01",
    "open_date": "2026-04-09",
+   "listing_date": "2026-04-20",
    "floor_price": 32.08,
    "auction_lots": 8500.0,
    "lowest_win": 43.88,
@@ -845,7 +938,8 @@
    "qualified_bids": 1626.0,
    "qualified_lots": 27944.0,
    "emerging_price": 67.73,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 50.07
   },
   {
    "key": "7794_2026-04-09",
@@ -854,6 +948,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-04-01",
    "open_date": "2026-04-09",
+   "listing_date": "2026-04-20",
    "floor_price": 28.97,
    "auction_lots": 2040.0,
    "lowest_win": 35.0,
@@ -863,7 +958,8 @@
    "qualified_bids": 602.0,
    "qualified_lots": 12956.0,
    "emerging_price": 51.14,
-   "news_count": 16
+   "news_count": 16,
+   "post_listing_avg": 40.67
   },
   {
    "key": "4169_2026-03-26",
@@ -872,6 +968,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-03-20",
    "open_date": "2026-03-26",
+   "listing_date": "2026-04-08",
    "floor_price": 85.0,
    "auction_lots": 5316.0,
    "lowest_win": 125.5,
@@ -881,7 +978,8 @@
    "qualified_bids": 2466.0,
    "qualified_lots": 18760.0,
    "emerging_price": 186.81,
-   "news_count": 17
+   "news_count": 17,
+   "post_listing_avg": 157.0
   },
   {
    "key": "7822_2026-03-19",
@@ -890,6 +988,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-03-13",
    "open_date": "2026-03-19",
+   "listing_date": "2026-03-30",
    "floor_price": 678.26,
    "auction_lots": 2804.0,
    "lowest_win": 1351.11,
@@ -899,7 +998,8 @@
    "qualified_bids": 5201.0,
    "qualified_lots": 18476.0,
    "emerging_price": 1309.05,
-   "news_count": 18
+   "news_count": 18,
+   "post_listing_avg": 1583.33
   },
   {
    "key": "6028_2026-03-19",
@@ -908,6 +1008,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-03-13",
    "open_date": "2026-03-19",
+   "listing_date": "2026-03-30",
    "floor_price": 62.07,
    "auction_lots": 2040.0,
    "lowest_win": 82.0,
@@ -917,7 +1018,8 @@
    "qualified_bids": 1112.0,
    "qualified_lots": 12555.0,
    "emerging_price": 107.2,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 89.4
   },
   {
    "key": "2072_2026-03-17",
@@ -926,6 +1028,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-03-11",
    "open_date": "2026-03-17",
+   "listing_date": "2026-03-26",
    "floor_price": 155.0,
    "auction_lots": 15840.0,
    "lowest_win": 155.0,
@@ -935,7 +1038,8 @@
    "qualified_bids": 2199.0,
    "qualified_lots": 20207.0,
    "emerging_price": 255.37,
-   "news_count": 14
+   "news_count": 14,
+   "post_listing_avg": 185.33
   },
   {
    "key": "7811_2026-03-16",
@@ -944,6 +1048,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-03-10",
    "open_date": "2026-03-16",
+   "listing_date": "2026-03-25",
    "floor_price": 80.51,
    "auction_lots": 2080.0,
    "lowest_win": 87.6,
@@ -953,7 +1058,8 @@
    "qualified_bids": 361.0,
    "qualified_lots": 3928.0,
    "emerging_price": 111.03,
-   "news_count": 11
+   "news_count": 11,
+   "post_listing_avg": 91.8
   },
   {
    "key": "6908_2026-03-16",
@@ -962,6 +1068,7 @@
    "market": "創新板",
    "bid_start": "2026-03-10",
    "open_date": "2026-03-16",
+   "listing_date": "2026-03-25",
    "floor_price": 33.33,
    "auction_lots": 1488.0,
    "lowest_win": 46.0,
@@ -971,7 +1078,8 @@
    "qualified_bids": 651.0,
    "qualified_lots": 4811.0,
    "emerging_price": 60.67,
-   "news_count": 11
+   "news_count": 11,
+   "post_listing_avg": 45.07
   },
   {
    "key": "7823_2026-01-27",
@@ -980,6 +1088,7 @@
    "market": "創新板",
    "bid_start": "2026-01-21",
    "open_date": "2026-01-27",
+   "listing_date": "2026-02-05",
    "floor_price": 70.31,
    "auction_lots": 1580.0,
    "lowest_win": 128.65,
@@ -989,7 +1098,8 @@
    "qualified_bids": 1064.0,
    "qualified_lots": 9727.0,
    "emerging_price": 0.0,
-   "news_count": 2
+   "news_count": 2,
+   "post_listing_avg": 130.83
   },
   {
    "key": "5547_2026-01-23",
@@ -998,6 +1108,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-01-19",
    "open_date": "2026-01-23",
+   "listing_date": "2026-02-03",
    "floor_price": 17.0,
    "auction_lots": 3624.0,
    "lowest_win": 21.62,
@@ -1007,7 +1118,8 @@
    "qualified_bids": 677.0,
    "qualified_lots": 11169.0,
    "emerging_price": 27.72,
-   "news_count": 18
+   "news_count": 18,
+   "post_listing_avg": 23.37
   },
   {
    "key": "6934_2026-01-22",
@@ -1016,6 +1128,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-01-16",
    "open_date": "2026-01-22",
+   "listing_date": "2026-02-02",
    "floor_price": 40.0,
    "auction_lots": 2215.0,
    "lowest_win": 123.0,
@@ -1025,7 +1138,8 @@
    "qualified_bids": 2672.0,
    "qualified_lots": 20061.0,
    "emerging_price": 143.12,
-   "news_count": 14
+   "news_count": 14,
+   "post_listing_avg": 158.0
   },
   {
    "key": "6907_2026-01-20",
@@ -1034,6 +1148,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-01-14",
    "open_date": "2026-01-20",
+   "listing_date": "2026-01-29",
    "floor_price": 24.0,
    "auction_lots": 7919.0,
    "lowest_win": 33.11,
@@ -1043,7 +1158,8 @@
    "qualified_bids": 1220.0,
    "qualified_lots": 24248.0,
    "emerging_price": 0.0,
-   "news_count": 17
+   "news_count": 17,
+   "post_listing_avg": 45.23
   },
   {
    "key": "4590_2026-01-20",
@@ -1052,6 +1168,7 @@
    "market": "創新板",
    "bid_start": "2026-01-14",
    "open_date": "2026-01-20",
+   "listing_date": "2026-01-29",
    "floor_price": 54.05,
    "auction_lots": 2975.0,
    "lowest_win": 74.69,
@@ -1061,7 +1178,8 @@
    "qualified_bids": 1062.0,
    "qualified_lots": 9096.0,
    "emerging_price": 94.28,
-   "news_count": 15
+   "news_count": 15,
+   "post_listing_avg": 86.77
   },
   {
    "key": "7792_2026-01-19",
@@ -1070,6 +1188,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-01-13",
    "open_date": "2026-01-19",
+   "listing_date": "2026-01-28",
    "floor_price": 113.39,
    "auction_lots": 2873.0,
    "lowest_win": 206.8,
@@ -1079,7 +1198,8 @@
    "qualified_bids": 4345.0,
    "qualified_lots": 31104.0,
    "emerging_price": 228.01,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 389.33
   },
   {
    "key": "6961_2026-01-13",
@@ -1088,6 +1208,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-01-07",
    "open_date": "2026-01-13",
+   "listing_date": "2026-01-22",
    "floor_price": 46.61,
    "auction_lots": 2176.0,
    "lowest_win": 58.3,
@@ -1097,7 +1218,8 @@
    "qualified_bids": 862.0,
    "qualified_lots": 5869.0,
    "emerging_price": 75.91,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 60.9
   },
   {
    "key": "6423_2026-01-13",
@@ -1106,6 +1228,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2026-01-07",
    "open_date": "2026-01-13",
+   "listing_date": "2026-01-22",
    "floor_price": 50.0,
    "auction_lots": 720.0,
    "lowest_win": 66.7,
@@ -1115,7 +1238,8 @@
    "qualified_bids": 565.0,
    "qualified_lots": 4509.0,
    "emerging_price": 0.0,
-   "news_count": 11
+   "news_count": 11,
+   "post_listing_avg": 98.23
   },
   {
    "key": "1623_2026-01-13",
@@ -1124,6 +1248,7 @@
    "market": "集中交易市場",
    "bid_start": "2026-01-07",
    "open_date": "2026-01-13",
+   "listing_date": "2026-01-22",
    "floor_price": 150.4,
    "auction_lots": 4320.0,
    "lowest_win": 224.51,
@@ -1133,7 +1258,8 @@
    "qualified_bids": 2984.0,
    "qualified_lots": 16158.0,
    "emerging_price": 272.04,
-   "news_count": 18
+   "news_count": 18,
+   "post_listing_avg": 310.17
   },
   {
    "key": "7795_2026-01-07",
@@ -1142,6 +1268,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-12-31",
    "open_date": "2026-01-07",
+   "listing_date": "2026-01-16",
    "floor_price": 105.93,
    "auction_lots": 5760.0,
    "lowest_win": 182.11,
@@ -1151,7 +1278,8 @@
    "qualified_bids": 3400.0,
    "qualified_lots": 25530.0,
    "emerging_price": 223.11,
-   "news_count": 15
+   "news_count": 15,
+   "post_listing_avg": 319.33
   },
   {
    "key": "6722_2026-01-07",
@@ -1160,6 +1288,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-12-31",
    "open_date": "2026-01-07",
+   "listing_date": "2026-01-16",
    "floor_price": 33.06,
    "auction_lots": 7072.0,
    "lowest_win": 41.96,
@@ -1169,7 +1298,8 @@
    "qualified_bids": 1416.0,
    "qualified_lots": 14977.0,
    "emerging_price": 59.2,
-   "news_count": 8
+   "news_count": 8,
+   "post_listing_avg": 44.8
   },
   {
    "key": "6725_2025-12-18",
@@ -1178,6 +1308,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-12-12",
    "open_date": "2025-12-18",
+   "listing_date": "2025-12-30",
    "floor_price": 160.68,
    "auction_lots": 2974.0,
    "lowest_win": 210.0,
@@ -1187,7 +1318,8 @@
    "qualified_bids": 2477.0,
    "qualified_lots": 15886.0,
    "emerging_price": 250.93,
-   "news_count": 18
+   "news_count": 18,
+   "post_listing_avg": 297.67
   },
   {
    "key": "7810_2025-12-12",
@@ -1196,6 +1328,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-12-08",
    "open_date": "2025-12-12",
+   "listing_date": "2025-12-23",
    "floor_price": 68.0,
    "auction_lots": 1620.0,
    "lowest_win": 129.28,
@@ -1205,7 +1338,8 @@
    "qualified_bids": 2148.0,
    "qualified_lots": 11126.0,
    "emerging_price": 170.81,
-   "news_count": 14
+   "news_count": 14,
+   "post_listing_avg": 257.67
   },
   {
    "key": "6620_2025-12-12",
@@ -1214,6 +1348,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-12-08",
    "open_date": "2025-12-12",
+   "listing_date": "2025-12-23",
    "floor_price": 72.33,
    "auction_lots": 8000.0,
    "lowest_win": 78.0,
@@ -1223,7 +1358,8 @@
    "qualified_bids": 1232.0,
    "qualified_lots": 14558.0,
    "emerging_price": 106.33,
-   "news_count": 7
+   "news_count": 7,
+   "post_listing_avg": 88.47
   },
   {
    "key": "8102_2025-12-11",
@@ -1232,6 +1368,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-12-05",
    "open_date": "2025-12-11",
+   "listing_date": "2025-12-22",
    "floor_price": 45.0,
    "auction_lots": 1438.0,
    "lowest_win": 57.0,
@@ -1241,7 +1378,8 @@
    "qualified_bids": 660.0,
    "qualified_lots": 8550.0,
    "emerging_price": 74.27,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 57.43
   },
   {
    "key": "7805_2025-12-11",
@@ -1250,6 +1388,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-12-05",
    "open_date": "2025-12-11",
+   "listing_date": "2025-12-22",
    "floor_price": 465.0,
    "auction_lots": 2031.0,
    "lowest_win": 630.01,
@@ -1259,7 +1398,8 @@
    "qualified_bids": 2338.0,
    "qualified_lots": 8479.0,
    "emerging_price": 794.93,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 675.33
   },
   {
    "key": "7777_2025-12-11",
@@ -1268,6 +1408,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-12-05",
    "open_date": "2025-12-11",
+   "listing_date": "2025-12-22",
    "floor_price": 15.0,
    "auction_lots": 10200.0,
    "lowest_win": 20.1,
@@ -1277,7 +1418,8 @@
    "qualified_bids": 1673.0,
    "qualified_lots": 31746.0,
    "emerging_price": 31.79,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 23.83
   },
   {
    "key": "6272_2025-12-11",
@@ -1286,6 +1428,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-12-05",
    "open_date": "2025-12-11",
+   "listing_date": "2025-12-22",
    "floor_price": 32.0,
    "auction_lots": 6552.0,
    "lowest_win": 42.1,
@@ -1295,7 +1438,8 @@
    "qualified_bids": 1531.0,
    "qualified_lots": 24087.0,
    "emerging_price": 54.41,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 51.57
   },
   {
    "key": "6884_2025-12-08",
@@ -1304,6 +1448,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-12-02",
    "open_date": "2025-12-08",
+   "listing_date": "2025-12-17",
    "floor_price": 30.0,
    "auction_lots": 1483.0,
    "lowest_win": 41.6,
@@ -1313,7 +1458,8 @@
    "qualified_bids": 1160.0,
    "qualified_lots": 11772.0,
    "emerging_price": 54.5,
-   "news_count": 11
+   "news_count": 11,
+   "post_listing_avg": 41.35
   },
   {
    "key": "6910_2025-12-02",
@@ -1322,6 +1468,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-11-26",
    "open_date": "2025-12-02",
+   "listing_date": "2025-12-11",
    "floor_price": 26.05,
    "auction_lots": 2443.0,
    "lowest_win": 33.12,
@@ -1331,7 +1478,8 @@
    "qualified_bids": 890.0,
    "qualified_lots": 12133.0,
    "emerging_price": 44.28,
-   "news_count": 6
+   "news_count": 6,
+   "post_listing_avg": 38.2
   },
   {
    "key": "7770_2025-12-01",
@@ -1340,6 +1488,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-11-25",
    "open_date": "2025-12-01",
+   "listing_date": "2025-12-10",
    "floor_price": 48.06,
    "auction_lots": 1966.0,
    "lowest_win": 54.6,
@@ -1349,7 +1498,8 @@
    "qualified_bids": 549.0,
    "qualified_lots": 4638.0,
    "emerging_price": 73.31,
-   "news_count": 7
+   "news_count": 7,
+   "post_listing_avg": 59.03
   },
   {
    "key": "7767_2025-12-01",
@@ -1358,6 +1508,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-11-25",
    "open_date": "2025-12-01",
+   "listing_date": "2025-12-10",
    "floor_price": 32.8,
    "auction_lots": 2535.0,
    "lowest_win": 44.05,
@@ -1367,7 +1518,8 @@
    "qualified_bids": 1141.0,
    "qualified_lots": 13328.0,
    "emerging_price": 59.07,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 50.42
   },
   {
    "key": "6730_2025-12-01",
@@ -1376,6 +1528,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-11-25",
    "open_date": "2025-12-01",
+   "listing_date": "2025-12-10",
    "floor_price": 27.35,
    "auction_lots": 2912.0,
    "lowest_win": 34.48,
@@ -1385,7 +1538,8 @@
    "qualified_bids": 802.0,
    "qualified_lots": 11546.0,
    "emerging_price": 42.96,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 36.68
   },
   {
    "key": "7769_2025-11-18",
@@ -1394,6 +1548,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-11-12",
    "open_date": "2025-11-18",
+   "listing_date": "2025-11-27",
    "floor_price": 1196.0,
    "auction_lots": 13198.0,
    "lowest_win": 1930.0,
@@ -1403,7 +1558,8 @@
    "qualified_bids": 10161.0,
    "qualified_lots": 40702.0,
    "emerging_price": 2332.6,
-   "news_count": 22
+   "news_count": 22,
+   "post_listing_avg": 2943.33
   },
   {
    "key": "7744_2025-11-18",
@@ -1412,6 +1568,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-11-12",
    "open_date": "2025-11-18",
+   "listing_date": "2025-11-27",
    "floor_price": 233.33,
    "auction_lots": 2244.0,
    "lowest_win": 264.1,
@@ -1421,7 +1578,8 @@
    "qualified_bids": 1177.0,
    "qualified_lots": 5500.0,
    "emerging_price": 352.16,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 283.67
   },
   {
    "key": "6831_2025-11-14",
@@ -1430,6 +1588,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-11-06",
    "open_date": "2025-11-14",
+   "listing_date": "2025-11-25",
    "floor_price": 100.0,
    "auction_lots": 5400.0,
    "lowest_win": 130.0,
@@ -1439,7 +1598,8 @@
    "qualified_bids": 1291.0,
    "qualified_lots": 12597.0,
    "emerging_price": 170.17,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 209.33
   },
   {
    "key": "6614_2025-11-14",
@@ -1448,6 +1608,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-11-07",
    "open_date": "2025-11-14",
+   "listing_date": "2025-11-25",
    "floor_price": 38.98,
    "auction_lots": 5254.0,
    "lowest_win": 39.89,
@@ -1457,7 +1618,8 @@
    "qualified_bids": 782.0,
    "qualified_lots": 21145.0,
    "emerging_price": 69.81,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 52.48
   },
   {
    "key": "6474_2025-11-14",
@@ -1466,6 +1628,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-11-06",
    "open_date": "2025-11-14",
+   "listing_date": "2025-11-25",
    "floor_price": 26.5,
    "auction_lots": 4208.0,
    "lowest_win": 32.7,
@@ -1475,7 +1638,8 @@
    "qualified_bids": 558.0,
    "qualified_lots": 16667.0,
    "emerging_price": 39.04,
-   "news_count": 7
+   "news_count": 7,
+   "post_listing_avg": 36.62
   },
   {
    "key": "7711_2025-11-10",
@@ -1484,6 +1648,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-11-04",
    "open_date": "2025-11-10",
+   "listing_date": "2025-11-19",
    "floor_price": 252.83,
    "auction_lots": 6365.0,
    "lowest_win": 298.1,
@@ -1493,7 +1658,8 @@
    "qualified_bids": 2423.0,
    "qualified_lots": 12407.0,
    "emerging_price": 488.93,
-   "news_count": 29
+   "news_count": 29,
+   "post_listing_avg": 270.0
   },
   {
    "key": "7786_2025-11-07",
@@ -1502,6 +1668,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-11-03",
    "open_date": "2025-11-07",
+   "listing_date": "2025-11-18",
    "floor_price": 150.0,
    "auction_lots": 13536.0,
    "lowest_win": 150.0,
@@ -1511,7 +1678,8 @@
    "qualified_bids": 1936.0,
    "qualified_lots": 14988.0,
    "emerging_price": 213.43,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 153.17
   },
   {
    "key": "7717_2025-11-06",
@@ -1520,6 +1688,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-10-31",
    "open_date": "2025-11-06",
+   "listing_date": "2025-11-17",
    "floor_price": 70.0,
    "auction_lots": 1987.0,
    "lowest_win": 121.12,
@@ -1529,7 +1698,8 @@
    "qualified_bids": 1387.0,
    "qualified_lots": 13594.0,
    "emerging_price": 0.0,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 159.33
   },
   {
    "key": "3158_2025-11-06",
@@ -1538,6 +1708,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-10-31",
    "open_date": "2025-11-06",
+   "listing_date": "2025-11-17",
    "floor_price": 68.38,
    "auction_lots": 2520.0,
    "lowest_win": 95.68,
@@ -1547,7 +1718,8 @@
    "qualified_bids": 1416.0,
    "qualified_lots": 12053.0,
    "emerging_price": 123.97,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 99.47
   },
   {
    "key": "7730_2025-10-23",
@@ -1556,6 +1728,7 @@
    "market": "創新板",
    "bid_start": "2025-10-16",
    "open_date": "2025-10-23",
+   "listing_date": "2025-11-04",
    "floor_price": 67.92,
    "auction_lots": 1841.0,
    "lowest_win": 96.1,
@@ -1565,7 +1738,8 @@
    "qualified_bids": 1154.0,
    "qualified_lots": 10071.0,
    "emerging_price": 131.07,
-   "news_count": 5
+   "news_count": 5,
+   "post_listing_avg": 86.5
   },
   {
    "key": "7791_2025-10-16",
@@ -1574,6 +1748,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-10-09",
    "open_date": "2025-10-16",
+   "listing_date": "2025-10-28",
    "floor_price": 62.61,
    "auction_lots": 7200.0,
    "lowest_win": 78.0,
@@ -1583,7 +1758,8 @@
    "qualified_bids": 2238.0,
    "qualified_lots": 27429.0,
    "emerging_price": 98.01,
-   "news_count": 11
+   "news_count": 11,
+   "post_listing_avg": 81.63
   },
   {
    "key": "7782_2025-10-16",
@@ -1592,6 +1768,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-10-09",
    "open_date": "2025-10-16",
+   "listing_date": "2025-10-28",
    "floor_price": 25.0,
    "auction_lots": 1430.0,
    "lowest_win": 33.3,
@@ -1601,7 +1778,8 @@
    "qualified_bids": 588.0,
    "qualified_lots": 7959.0,
    "emerging_price": 38.22,
-   "news_count": 8
+   "news_count": 8,
+   "post_listing_avg": 33.08
   },
   {
    "key": "7716_2025-10-16",
@@ -1610,6 +1788,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-10-09",
    "open_date": "2025-10-16",
+   "listing_date": "2025-10-28",
    "floor_price": 18.75,
    "auction_lots": 1800.0,
    "lowest_win": 24.8,
@@ -1619,7 +1798,8 @@
    "qualified_bids": 786.0,
    "qualified_lots": 13388.0,
    "emerging_price": 29.21,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 27.5
   },
   {
    "key": "7757_2025-10-08",
@@ -1628,6 +1808,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-10-01",
    "open_date": "2025-10-08",
+   "listing_date": "2025-10-20",
    "floor_price": 90.18,
    "auction_lots": 1484.0,
    "lowest_win": 128.56,
@@ -1637,7 +1818,8 @@
    "qualified_bids": 2806.0,
    "qualified_lots": 14200.0,
    "emerging_price": 154.49,
-   "news_count": 20
+   "news_count": 20,
+   "post_listing_avg": 137.5
   },
   {
    "key": "7788_2025-10-03",
@@ -1646,6 +1828,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-09-26",
    "open_date": "2025-10-03",
+   "listing_date": "2025-10-16",
    "floor_price": 82.61,
    "auction_lots": 5064.0,
    "lowest_win": 118.68,
@@ -1655,7 +1838,8 @@
    "qualified_bids": 3410.0,
    "qualified_lots": 21899.0,
    "emerging_price": 149.42,
-   "news_count": 9
+   "news_count": 9,
+   "post_listing_avg": 114.83
   },
   {
    "key": "7738_2025-10-03",
@@ -1664,6 +1848,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-09-26",
    "open_date": "2025-10-03",
+   "listing_date": "2025-10-16",
    "floor_price": 138.84,
    "auction_lots": 1700.0,
    "lowest_win": 200.1,
@@ -1673,7 +1858,8 @@
    "qualified_bids": 3218.0,
    "qualified_lots": 14678.0,
    "emerging_price": 230.12,
-   "news_count": 15
+   "news_count": 15,
+   "post_listing_avg": 206.17
   },
   {
    "key": "6794_2025-10-03",
@@ -1682,6 +1868,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-09-26",
    "open_date": "2025-10-03",
+   "listing_date": "2025-10-16",
    "floor_price": 41.98,
    "auction_lots": 1964.0,
    "lowest_win": 65.0,
@@ -1691,7 +1878,8 @@
    "qualified_bids": 1656.0,
    "qualified_lots": 13421.0,
    "emerging_price": 0.0,
-   "news_count": 6
+   "news_count": 6,
+   "post_listing_avg": 70.17
   },
   {
    "key": "6971_2025-09-22",
@@ -1700,6 +1888,7 @@
    "market": "櫃檯買賣",
    "bid_start": "2025-09-16",
    "open_date": "2025-09-22",
+   "listing_date": "2025-10-02",
    "floor_price": 28.0,
    "auction_lots": 2380.0,
    "lowest_win": 38.01,
@@ -1709,7 +1898,8 @@
    "qualified_bids": 2135.0,
    "qualified_lots": 22786.0,
    "emerging_price": 47.47,
-   "news_count": 11
+   "news_count": 11,
+   "post_listing_avg": 38.73
   },
   {
    "key": "4585_2025-09-17",
@@ -1718,6 +1908,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-09-11",
    "open_date": "2025-09-17",
+   "listing_date": "2025-09-26",
    "floor_price": 200.0,
    "auction_lots": 9216.0,
    "lowest_win": 351.0,
@@ -1727,7 +1918,8 @@
    "qualified_bids": 7149.0,
    "qualified_lots": 22947.0,
    "emerging_price": 678.89,
-   "news_count": 26
+   "news_count": 26,
+   "post_listing_avg": 460.5
   },
   {
    "key": "7750_2025-09-08",
@@ -1736,6 +1928,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-09-02",
    "open_date": "2025-09-08",
+   "listing_date": "2025-09-17",
    "floor_price": 525.0,
    "auction_lots": 4551.0,
    "lowest_win": 776.0,
@@ -1745,7 +1938,8 @@
    "qualified_bids": 4254.0,
    "qualified_lots": 13664.0,
    "emerging_price": 950.42,
-   "news_count": 10
+   "news_count": 10,
+   "post_listing_avg": 909.33
   },
   {
    "key": "7799_2025-09-04",
@@ -1754,6 +1948,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-08-29",
    "open_date": "2025-09-04",
+   "listing_date": "2025-09-15",
    "floor_price": 582.52,
    "auction_lots": 11375.0,
    "lowest_win": 668.88,
@@ -1763,7 +1958,8 @@
    "qualified_bids": 4214.0,
    "qualified_lots": 17384.0,
    "emerging_price": 874.88,
-   "news_count": 17
+   "news_count": 17,
+   "post_listing_avg": 799.67
   },
   {
    "key": "7780_2025-08-29",
@@ -1772,6 +1968,7 @@
    "market": "集中交易市場",
    "bid_start": "2025-08-25",
    "open_date": "2025-08-29",
+   "listing_date": "2025-09-09",
    "floor_price": 147.66,
    "auction_lots": 15120.0,
    "lowest_win": 161.0,
@@ -1781,7 +1978,8 @@
    "qualified_bids": 3296.0,
    "qualified_lots": 27610.0,
    "emerging_price": 320.51,
-   "news_count": 8
+   "news_count": 8,
+   "post_listing_avg": 207.67
   },
   {
    "key": "7610_2025-08-29",
@@ -1790,6 +1988,7 @@
    "market": "創新板",
    "bid_start": "2025-08-25",
    "open_date": "2025-08-29",
+   "listing_date": "2025-09-09",
    "floor_price": 43.86,
    "auction_lots": 4930.0,
    "lowest_win": 88.52,
@@ -1799,7 +1998,8 @@
    "qualified_bids": 2373.0,
    "qualified_lots": 22971.0,
    "emerging_price": 106.13,
-   "news_count": 13
+   "news_count": 13,
+   "post_listing_avg": 113.17
   }
  ]
 }
