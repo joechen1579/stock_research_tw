@@ -235,7 +235,9 @@ def render_email_html(
             spread_str = f"{spread_p:+.1f}%"
             spread_color = "#047857" if spread_p >= 20 else ("#475569" if spread_p > 0 else "#475569")
             spread_bg = "#f8fafc" if spread_p >= 20 else ("#f8fafc" if spread_p > 0 else "#f8fafc")
-            target_display_str = f"{display_target_p} 元" if display_target_p > 0 else "—"
+            target_display_str = f"{display_target_p} 元" if display_target_p > 0 else "不提供（無來源）"
+            if display_target_p <= 0:
+                spread_str = "無法估算"
             mkt_p_str = f"{mkt_p} 元 (較底價 {spread_p:+.1f}%)" if mkt_p else "尚無公開市價"
             est_uw_str = f"{val.get('estimated_underwriting_price', '—')} 元"
             cons_str = (
@@ -281,22 +283,31 @@ def render_email_html(
                 ai_lots = ai_strat.get("total_lots", 0)
                 ai_settle = f"{int(ai_strat.get('total_settlement_twd', 0)):,}"
                 ai_margin = f"{int(ai_strat.get('total_initial_margin_twd', 0)):,}"
-                ai_profit_num = int(ai_strat.get("total_est_profit_twd", 0))
+                ai_has_profit = ai_strat.get("total_est_profit_twd") is not None
+                ai_profit_num = int(ai_strat.get("total_est_profit_twd") or 0)
                 ai_profit_str = f"{ai_profit_num:+,}"
-                ai_roi_str = f"{float(ai_strat.get('total_roi_pct', 0.0)):+.1f}%"
+                ai_roi_str = f"{float(ai_strat.get('total_roi_pct') or 0.0):+.1f}%"
+                ai_profit_text = (
+                    f"NT$ {ai_profit_str} ({ai_roi_str})" if ai_has_profit else "無法估算（無目標參考價）"
+                )
                 ai_profit_color = "#047857" if ai_profit_num >= 0 else "#dc2626"
 
                 tranche_rows_html = []
                 for t in ai_tranches:
                     t_name = html.escape(t.get("tranche_name", ""))
                     t_role = html.escape(t.get("role_desc", ""))
+                    if t.get("win_prob_pct") is not None:
+                        t_role += f"｜得標機率約 {float(t['win_prob_pct']):.0f}%、期望報酬率 {float(t.get('expected_roi_pct') or 0):+.1f}%" if t.get("expected_roi_pct") is not None else f"｜得標機率約 {float(t['win_prob_pct']):.0f}%"
                     t_bid = f"{float(t.get('bid_price', 0)):.2f}"
                     t_cost = f"{float(t.get('all_in_cost_per_share', 0)):.2f}"
                     t_lots = t.get("lots", 0)
                     t_margin = f"{int(t.get('initial_margin_twd', 0)):,}"
                     t_settle = f"{int(t.get('settlement_twd', 0)):,}"
-                    t_prof = int(t.get("est_net_profit_twd", 0))
-                    t_roi = f"{float(t.get('est_roi_pct', 0)):+.1f}%"
+                    t_prof = int(t.get("est_net_profit_twd") or 0)
+                    t_roi = f"{float(t.get('est_roi_pct') or 0):+.1f}%"
+                    t_profit_text = (
+                        f"{t_prof:+,} 元 ({t_roi})" if t.get("est_net_profit_twd") is not None else "無法估算"
+                    )
                     t_pcolor = "#047857" if t_prof >= 0 else "#dc2626"
                     tranche_rows_html.append(
                         f"""
@@ -310,7 +321,7 @@ def render_email_html(
                             <td style="padding:7px 8px;border:1px solid #e2e8f0;text-align:center;font-weight:800;color:#1e293b;white-space:nowrap;">{t_lots} 張</td>
                             <td style="padding:7px 8px;border:1px solid #e2e8f0;text-align:right;color:#475569;white-space:nowrap;">NT$ {t_margin}</td>
                             <td style="padding:7px 8px;border:1px solid #e2e8f0;text-align:right;font-weight:700;color:#0f172a;white-space:nowrap;">NT$ {t_settle}</td>
-                            <td style="padding:7px 8px;border:1px solid #e2e8f0;text-align:right;font-weight:800;color:{t_pcolor};white-space:nowrap;">{t_prof:+,} 元 ({t_roi})</td>
+                            <td style="padding:7px 8px;border:1px solid #e2e8f0;text-align:right;font-weight:800;color:{t_pcolor};white-space:nowrap;">{t_profit_text}</td>
                         </tr>
                         """
                     )
@@ -351,7 +362,7 @@ def render_email_html(
                                     {ai_heat}
                                 </span>
                                 <span style="font-size:13px;font-weight:800;color:{ai_profit_color};">
-                                    預估總淨利 NT$ {ai_profit_str} ({ai_roi_str})
+                                    預估總淨利 {ai_profit_text}
                                 </span>
                                 <div style="font-size:13px;color:#1e293b;font-weight:600;margin-top:5px;">
                                     🎯 100萬最適總張數：<strong>{ai_lots} 張</strong>（含4.5%手續費總交割 NT$ {ai_settle} ｜ 投標保證金 NT$ {ai_margin}）
@@ -364,7 +375,7 @@ def render_email_html(
                     </summary>
                     <div style="padding:12px 14px;background:#ffffff;border-top:1px solid #cbd5e1;">
                         <div style="font-size:13px;font-weight:800;color:#0f172a;margin-bottom:6px;">
-                            📊 100 萬元預算・三階梯拆單投標實戰配置表（最高出價鐵律上限：{ai_strat.get('hard_cap_price', '—')} 元）
+                            📊 100 萬元預算・三階梯拆單投標實戰配置表（最高出價上限：{(str(ai_strat.get('hard_cap_price')) + ' 元') if ai_strat.get('hard_cap_price') else '無目標參考價，不設定'}）
                         </div>
                         <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;font-size:12px;margin-bottom:10px;">
                             <tr style="background:#f8fafc;color:#0f172a;font-weight:800;">
@@ -384,7 +395,7 @@ def render_email_html(
                                 <td style="padding:7px 8px;border:1px solid #cbd5e1;text-align:center;">共 {ai_lots} 張</td>
                                 <td style="padding:7px 8px;border:1px solid #cbd5e1;text-align:right;">NT$ {ai_margin}</td>
                                 <td style="padding:7px 8px;border:1px solid #cbd5e1;text-align:right;">NT$ {ai_settle}</td>
-                                <td style="padding:7px 8px;border:1px solid #cbd5e1;text-align:right;color:{ai_profit_color};">NT$ {ai_profit_str} ({ai_roi_str})</td>
+                                <td style="padding:7px 8px;border:1px solid #cbd5e1;text-align:right;color:{ai_profit_color};">{ai_profit_text}</td>
                             </tr>
                         </table>
                         <div style="font-size:13px;font-weight:800;color:#0f172a;margin-bottom:6px;">

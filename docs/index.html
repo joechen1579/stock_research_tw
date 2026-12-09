@@ -214,15 +214,18 @@
           <div class="bg-white p-3.5 rounded-xl border border-slate-200/90 space-y-1.5">
             <div class="font-extrabold text-slate-900 flex items-center gap-1.5">
               <span class="px-2 py-0.5 rounded bg-slate-200 text-slate-800 text-[11px]">Check 4</span>
-              <span>100 萬三階梯拆單、防撞尾數博弈 ＆ 掛牌出場紀律</span>
+              <span>最低得標價回測模型 ＆ A/B/C 三種出價選項</span>
             </div>
             <p class="text-slate-600 leading-relaxed">
-              將 100 萬預算拆為 <strong class="text-slate-800">A單（必中核心）</strong>、<strong class="text-slate-800">B單（主戰中樞）</strong>、<strong class="text-slate-800">C單（低接狙擊）</strong>，並加上 <strong class="text-slate-900">`.68 / .38 / .26 / .12` 小數點後兩位尾數</strong>，以每張百元級微幅成本越過 `.00 / .50` 散戶整數排隊牆。開標日未得標保證金全退；IPO 掛牌首五日無漲跌幅限制，達目標價分批停利 50%~70%，並以「含費實際成本價」作為下檔移動停利防線。
+              每天以最近 100 檔股票競拍的實際開標結果重新擬合模型，預測各標的的<strong class="text-slate-800">最低得標價</strong>，再給出三個出價選項：<strong class="text-slate-800">A單（預測最低得標價 +3%，成本最低但可能落標）</strong>、<strong class="text-slate-800">B單（中庸）</strong>、<strong class="text-slate-800">C單（確定得標，成本最高）</strong>，並標示各自的得標機率與期望報酬率，由您自行選擇。查無興櫃價的標的無法套用模型，會沿用固定倍數規則並在卡片中註明。開標日未得標保證金全退。
             </p>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- 最低得標價回測模型摘要（由 renderBidModelSummary 填入） -->
+    <section id="bid-model-summary" class="hidden mb-6"></section>
 
     <!-- Auction Cards Container -->
     <div id="cards-container" class="space-y-6">
@@ -669,6 +672,7 @@
     function updateDashboardUI() {
       if (!globalData) return;
       document.getElementById('updated-at').textContent = globalData.updated_at || '--';
+      renderBidModelSummary();
       document.getElementById('reference-date').textContent = globalData.reference_date || '--';
 
       const stats = globalData.stats || {};
@@ -876,6 +880,55 @@
       }
     }
 
+    function renderBidModelSummary() {
+      const el = document.getElementById('bid-model-summary');
+      const m = (globalData && globalData.bid_model) || null;
+      if (!el || !m) return;
+      el.classList.remove('hidden');
+      if (!m.available) {
+        el.innerHTML = `<div class="bg-white rounded-2xl border border-slate-200 p-4 text-sm text-slate-600">📐 最低得標價回測模型：${m.note || '暫時無法使用'}</div>`;
+        return;
+      }
+      const tb = m.tier_backtest || {};
+      const tierRow = (k, label) => tb[k]
+        ? `<tr class="border-t border-slate-100"><td class="py-1.5 px-3 font-bold text-slate-800">${label}</td><td class="py-1.5 px-3 text-right">${tb[k].win_rate_pct}%</td><td class="py-1.5 px-3 text-right">${tb[k].median_overpay_pct}%</td></tr>`
+        : '';
+      const candRows = (m.candidates || []).map(c => `
+        <tr class="border-t border-slate-100 ${c.selected ? 'bg-emerald-50 font-bold' : ''}">
+          <td class="py-1.5 px-3">${c.feature_labels.join(' ＋ ')}${c.recent ? ' ＋ 近期市場冷熱校正' : ''}</td>
+          <td class="py-1.5 px-3 text-right whitespace-nowrap">${c.backtest_mean_abs_err_pct}%${c.selected ? ' ✓ 採用' : ''}</td>
+        </tr>`).join('');
+      const lt = m.live_tracking || {};
+      const liveHtml = lt.scored_count
+        ? `已對帳 ${lt.scored_count} 檔：平均誤差 ${lt.mean_abs_err_pct}%，A 單得標率 ${lt.win_rate_a_pct}%、B 單 ${lt.win_rate_b_pct}%、C 單 ${lt.win_rate_c_pct}%。`
+        : '尚無已開標的預測可對帳（模型上線後，每檔開標結果公布時會自動累計）。';
+      el.innerHTML = `
+        <details class="bg-white rounded-2xl border border-slate-200 shadow-2xs">
+          <summary class="p-4 cursor-pointer select-none text-sm font-extrabold text-slate-900 flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>📐 最低得標價回測模型</span>
+            <span class="font-semibold text-slate-600">樣本 ${m.n_samples} 檔（${m.sample_from} ~ ${m.sample_to}）｜回測平均誤差 ${m.backtest_mean_abs_err_pct}%（原固定倍數規則 ${m.baseline_mean_abs_err_pct}%）｜新聞篇數：${m.news_used ? '已採用' : '本次未採用'}</span>
+          </summary>
+          <div class="p-4 pt-0 space-y-3 text-sm text-slate-700">
+            <div class="bg-slate-50 rounded-lg border border-slate-200 p-3 break-words"><span class="font-bold text-slate-900">目前公式：</span>${m.formula}</div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              <div class="rounded-lg border border-slate-200 overflow-hidden">
+                <div class="px-3 py-2 bg-slate-50 font-bold text-slate-900">變數組合比較（回測平均誤差，越低越好）</div>
+                <table class="w-full text-sm">${candRows}</table>
+              </div>
+              <div class="rounded-lg border border-slate-200 overflow-hidden">
+                <div class="px-3 py-2 bg-slate-50 font-bold text-slate-900">三種出價的歷史回測（${(tb.A || {}).n || 0} 檔）</div>
+                <table class="w-full text-sm">
+                  <tr class="text-slate-500"><td class="py-1.5 px-3">出價</td><td class="py-1.5 px-3 text-right">得標率</td><td class="py-1.5 px-3 text-right">得標時多付（中位數）</td></tr>
+                  ${tierRow('A', 'A 單（預測 +3%）')}${tierRow('B', 'B 單（中庸）')}${tierRow('C', 'C 單（確定得標）')}
+                </table>
+              </div>
+            </div>
+            <div class="text-slate-600">回測方式：預測每一檔時只使用該檔開標之前的資料。新增變數（含新聞篇數）必須讓回測誤差下降至少 0.2 個百分點才會被採用，每天重新評估。</div>
+            <div class="text-slate-600"><span class="font-bold text-slate-900">上線後實際追蹤：</span>${liveHtml}</div>
+          </div>
+        </details>`;
+    }
+
     function formatAiStrategySection(item, cardId) {
       const ai = item.ai_strategy || {};
       const tranches = Array.isArray(ai.tranches) ? ai.tranches : [];
@@ -886,6 +939,7 @@
       const totalLots = ai.total_lots || 0;
       const totalSettlement = Number(ai.total_settlement_twd || 0).toLocaleString();
       const totalMargin = Number(ai.total_initial_margin_twd || 0).toLocaleString();
+      const hasProfit = ai.total_est_profit_twd !== null && ai.total_est_profit_twd !== undefined;
       const totalProfit = Number(ai.total_est_profit_twd || 0);
       const totalProfitStr = `${totalProfit >= 0 ? '+' : ''}${totalProfit.toLocaleString()}`;
       const totalRoi = Number(ai.total_roi_pct || 0);
@@ -911,7 +965,7 @@
                   ${ai.heat_level || '⚡ 智能量化推演'}
                 </span>
                 <span class="text-sm font-bold ${profitColor} bg-white px-2.5 py-0.5 rounded-full border border-slate-200">
-                  💰 預估總淨利 NT$ ${totalProfitStr} (${totalRoiStr})
+                  ${hasProfit ? `💰 預估總淨利 NT$ ${totalProfitStr} (${totalRoiStr})` : '💰 報酬率無法估算（無目標參考價）'}
                 </span>
               </div>
               <div class="text-sm text-slate-700 font-semibold flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -937,10 +991,17 @@
                   📊 100 萬元預算・三階梯拆單投標實戰配置表（含 4.5% 得標手續費與防撞單尾數設計）
                 </div>
                 <div class="text-xs font-semibold text-rose-700 bg-rose-50 px-2.5 py-0.5 rounded-lg border border-rose-200">
-                  🛑 AI 最高出價鐵律上限：${ai.hard_cap_price || '—'} 元（含費成本 ${ai.hard_cap_with_fee || '—'} 元）
+                  ${ai.hard_cap_price ? `🛑 最高出價上限：${ai.hard_cap_price} 元（含費成本 ${ai.hard_cap_with_fee} 元）` : '🛑 無目標參考價，不設最高出價上限'}
                 </div>
               </div>
 
+              ${ai.bid_prediction
+                ? `<div class="mb-2 text-sm bg-indigo-50 border border-indigo-200 rounded-lg px-3 py-2 text-slate-800">
+                    📐 模型預測最低得標價 <strong class="text-indigo-800">${ai.bid_prediction.predicted_lowest_win} 元</strong>（八成落在 ${ai.bid_prediction.predicted_low_band} ~ ${ai.bid_prediction.predicted_high_band} 元）｜投標前興櫃均價 ${ai.bid_prediction.emerging_price} 元｜投標前 30 天新聞 ${Math.max(ai.bid_prediction.news_count || 0, 0)} 篇
+                  </div>`
+                : `<div class="mb-2 text-sm bg-amber-50 border border-amber-200 rounded-lg px-3 py-2 text-slate-800">
+                    ⚠️ 此標的查無投標前興櫃價（或歷史樣本不足），無法套用回測模型；以下出價沿用固定倍數規則。
+                  </div>`}
               <div class="overflow-x-auto rounded-xl border border-slate-200">
                 <table class="w-full text-left border-collapse text-sm">
                   <thead>
@@ -963,6 +1024,7 @@
                           <td class="py-2.5 px-3">
                             <div class="font-extrabold text-slate-900">${t.tranche_name}</div>
                             <div class="text-xs text-slate-500 mt-0.5">${t.role_desc}</div>
+                            ${t.win_prob_pct !== undefined ? `<div class="text-xs font-bold text-indigo-700 mt-0.5">得標機率約 ${t.win_prob_pct}%${t.expected_roi_pct === null ? '' : ` ｜ 期望報酬率 ${t.expected_roi_pct >= 0 ? '+' : ''}${t.expected_roi_pct}%`}</div>` : ''}
                           </td>
                           <td class="py-2.5 px-3 text-right font-extrabold text-indigo-700 text-sm whitespace-nowrap">
                             ${Number(t.bid_price).toFixed(2)} 元
@@ -982,7 +1044,7 @@
                             NT$ ${Number(t.settlement_twd || 0).toLocaleString()}
                           </td>
                           <td class="py-2.5 px-3 text-right whitespace-nowrap ${pColor}">
-                            ${pProfit >= 0 ? '+' : ''}${pProfit.toLocaleString()} 元 (${t.est_roi_pct >= 0 ? '+' : ''}${t.est_roi_pct}%)
+                            ${t.est_net_profit_twd === null ? '<span class="text-slate-500 font-semibold">無法估算</span>' : `${pProfit >= 0 ? '+' : ''}${pProfit.toLocaleString()} 元 (${t.est_roi_pct >= 0 ? '+' : ''}${t.est_roi_pct}%)`}
                           </td>
                         </tr>
                       `;
@@ -990,14 +1052,14 @@
                   </tbody>
                   <tfoot>
                     <tr class="bg-slate-100/90 font-extrabold text-slate-900 border-t-2 border-slate-200">
-                      <td class="py-2.5 px-3">合計總覽（100萬預算組合）</td>
+                      <td class="py-2.5 px-3">合計總覽（三張單全數得標時）</td>
                       <td class="py-2.5 px-3 text-right text-slate-800 whitespace-nowrap">均價 ${ai.weighted_avg_bid} 元</td>
                       <td class="py-2.5 px-3 text-right text-slate-800 whitespace-nowrap">含費 ${ai.weighted_all_in_cost} 元</td>
                       <td class="py-2.5 px-3 text-center text-slate-800 whitespace-nowrap">共 ${totalLots} 張</td>
                       <td class="py-2.5 px-3 text-right text-slate-700 whitespace-nowrap">NT$ ${totalMargin}</td>
                       <td class="py-2.5 px-3 text-right text-slate-900 whitespace-nowrap">NT$ ${totalSettlement}</td>
                       <td class="py-2.5 px-3 text-right whitespace-nowrap ${profitColor}">
-                        ${totalProfitStr} 元 (${totalRoiStr})
+                        ${hasProfit ? `${totalProfitStr} 元 (${totalRoiStr})` : '無法估算'}
                       </td>
                     </tr>
                   </tfoot>
@@ -1184,14 +1246,15 @@
 
         const minPriceNum = Number(item.min_price || v.min_price || 0);
         const mktPriceNum = Number(v.market_price || 0);
-        const targetMidNum = Number(v.consensus_mid || (minPriceNum ? (minPriceNum * 1.25).toFixed(1) : 0));
+        const targetMidNum = Number(v.consensus_mid || 0);
         const displayTargetPrice = mktPriceNum > 0 ? mktPriceNum : targetMidNum;
-        const targetLabelSub = mktPriceNum > 0
-          ? `共識區間 ${v.consensus_low || ''}~${v.consensus_high || ''} 元`
-          : `依同業PE與承銷價共識推估`;
-        const spreadPctNum = minPriceNum > 0 && displayTargetPrice > 0
+        const hasTarget = displayTargetPrice > 0;
+        // 目標價一律標示來源；沒有任何來源時不顯示數字
+        const targetLabelSub = v.target_basis
+          || (mktPriceNum > 0 ? '興櫃/二級市場最新市價' : (hasTarget ? '來源未標示（舊版資料）' : '無可用的目標價來源'));
+        const spreadPctNum = minPriceNum > 0 && hasTarget
           ? Number((((displayTargetPrice - minPriceNum) / minPriceNum) * 100).toFixed(1))
-          : Number(v.spread_to_min_pct || 0);
+          : 0;
         const spreadBadgeClass = spreadPctNum >= 20
           ? 'bg-emerald-100 text-emerald-800 border-emerald-300'
           : (spreadPctNum > 0 ? 'bg-slate-100 text-slate-800 border-slate-300' : 'bg-slate-100 text-slate-700 border-slate-300');
@@ -1278,15 +1341,15 @@
                 <!-- 5. 目標價 / 參考市價 -->
                 <div class="bg-slate-50/70 px-3.5 py-2.5 rounded-xl border border-slate-200/90">
                   <div class="text-sm text-slate-500 font-semibold">目標 / 參考市價</div>
-                  <div class="text-xl font-extrabold text-slate-900 leading-tight mt-1">${displayTargetPrice || '—'} <span class="text-sm font-semibold">元</span></div>
+                  <div class="text-xl font-extrabold text-slate-900 leading-tight mt-1">${hasTarget ? `${displayTargetPrice} <span class="text-sm font-semibold">元</span>` : '不提供'}</div>
                   <div class="text-sm text-slate-500 mt-1 break-words">${targetLabelSub}</div>
                 </div>
 
                 <!-- 6. 價差百分比 -->
                 <div class="px-3.5 py-2.5 rounded-xl border ${spreadBadgeClass}">
                   <div class="text-sm opacity-85 font-semibold">潛在價差比</div>
-                  <div class="text-xl font-extrabold leading-tight mt-1">${spreadPctNum >= 0 ? '+' : ''}${spreadPctNum}%</div>
-                  <div class="text-sm opacity-80 mt-1">每張約賺 ${minPriceNum && displayTargetPrice ? Math.round((displayTargetPrice - minPriceNum) * 1000).toLocaleString() : '—'} 元</div>
+                  <div class="text-xl font-extrabold leading-tight mt-1">${hasTarget ? `${spreadPctNum >= 0 ? '+' : ''}${spreadPctNum}%` : '無法估算'}</div>
+                  <div class="text-sm opacity-80 mt-1">${hasTarget ? `目標價較底價每張差 ${Math.round((displayTargetPrice - minPriceNum) * 1000).toLocaleString()} 元` : '沒有目標參考價'}</div>
                 </div>
               </div>
             </div>

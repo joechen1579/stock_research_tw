@@ -2,3 +2,5 @@
 # 需在每台電腦執行一次：git config merge.generated.driver "cp %B %A"
 docs/data.json merge=generated
 docs/email_preview.html merge=generated
+docs/auction_history.json merge=generated
+docs/bid_predictions.json merge=generated

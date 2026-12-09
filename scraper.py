@@ -15,6 +15,7 @@ import math
 import os
 import re
 import ssl
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -1313,6 +1314,7 @@ def build_valuation_and_consensus(
 
     # 5. 從新聞標題與摘要中萃取「暫定承銷價」、「目標價」或「興櫃價」
     news_extracted_prices: List[float] = []
+    news_price_labels: List[str] = []
     underwriting_price_Mentioned: Optional[float] = None
     for n in news_list:
         text_blob = f"{n.get('title', '')} {n.get('snippet', '')}"
@@ -1324,6 +1326,7 @@ def build_valuation_and_consensus(
             if val >= min_price * 0.8 and val <= min_price * 3.0:
                 underwriting_price_Mentioned = val
                 news_extracted_prices.append(val)
+                news_price_labels.append("新聞報導之暫定承銷價")
         for m in re.finditer(
             r"(?:目標價|合理價|法人估目標價|上看)\s*[:：為約]?\s*(\d{2,4}(?:\.\d+)?)\s*元",
             text_blob,
@@ -1331,6 +1334,7 @@ def build_valuation_and_consensus(
             val = float(m.group(1))
             if val >= min_price * 0.8 and val <= min_price * 4.0:
                 news_extracted_prices.append(val)
+                news_price_labels.append("新聞報導之目標價")
 
     # 依台灣競拍慣例，最低投標底價通常設定為「向證交所申報之暫定承銷價」的 1.15 ~ 1.25 倍倒推（即暫定承銷價約為底價的 1.15~1.20 倍）
     estimated_underwriting_price = (
@@ -1376,24 +1380,36 @@ def build_valuation_and_consensus(
     pe_fair_high = round(annualized_eps * pe_high, 1) if annualized_eps > 0 else 0.0
 
     # 7. 計算綜合「市場共識參考價區間」與「預估合理得標價區間」
-    candidate_prices = []
+    # 每個參考價都記下來源；沒有任何來源時不提供目標價（不再用底價乘固定倍數充數）
+    target_sources: List[Dict[str, Any]] = []
     if market_price > 0:
-        candidate_prices.append(market_price)
+        target_sources.append({"label": "興櫃/二級市場市價", "price": market_price})
     if factset_info["has_factset"] and factset_info["target_median"] > 0:
-        candidate_prices.append(factset_info["target_median"])
+        target_sources.append({"label": "FactSet 目標價中位數", "price": factset_info["target_median"]})
     if pe_fair_mid > min_price * 0.7:
-        candidate_prices.append(pe_fair_mid)
-    candidate_prices.extend(news_extracted_prices)
-    candidate_prices.extend(sino_info["extracted_targets"])
+        target_sources.append({"label": "同業本益比合理價中位數", "price": pe_fair_mid})
+    for label, price in zip(news_price_labels, news_extracted_prices):
+        target_sources.append({"label": label, "price": price})
+    for price in sino_info["extracted_targets"]:
+        target_sources.append({"label": "永豐報告目標價", "price": price})
+    candidate_prices = [src["price"] for src in target_sources]
 
     if candidate_prices:
         consensus_low = round(min(candidate_prices), 1)
         consensus_high = round(max(candidate_prices), 1)
         consensus_mid = round(sum(candidate_prices) / len(candidate_prices), 1)
     else:
-        consensus_low = round(min_price * 1.15, 1)
-        consensus_mid = round(min_price * 1.25, 1)
-        consensus_high = round(min_price * 1.38, 1)
+        consensus_low = consensus_mid = consensus_high = 0.0
+
+    source_kinds = list(dict.fromkeys(src["label"] for src in target_sources))
+    if market_price > 0:
+        target_basis = "興櫃/二級市場最新市價"
+    elif not source_kinds:
+        target_basis = "查無興櫃市價、法人目標價、可比同業或新聞揭露價格，無法提供目標參考價"
+    elif len(source_kinds) == 1:
+        target_basis = f"僅單一來源：{source_kinds[0]}（非市場共識）"
+    else:
+        target_basis = f"{len(source_kinds)} 種來源平均：{'、'.join(source_kinds)}"
 
     # 計算興櫃市價或共識中位價相對於「競拍底價」的潛在溢價空間
     ref_market_or_consensus = market_price if market_price > 0 else consensus_mid
@@ -1466,6 +1482,9 @@ def build_valuation_and_consensus(
         "consensus_low": consensus_low,
         "consensus_mid": consensus_mid,
         "consensus_high": consensus_high,
+        "has_target": bool(candidate_prices),
+        "target_basis": target_basis,
+        "target_sources": target_sources,
         "suggested_bid_low": suggested_bid_low,
         "suggested_bid_high": suggested_bid_high,
         "factset": factset_info,
@@ -1506,8 +1525,13 @@ def build_ai_bidding_strategy(
     valuation: Dict[str, Any],
     news_list: List[Dict[str, str]],
     budget_twd: int = 1_000_000,
+    model_pred: Optional[Dict[str, Any]] = None,
+    model_info: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """
+    model_pred：bid_model.predict() 的結果。有值時，A/B/C 三張單的出價改用回測模型
+    （A=預測最低得標價+3%、B=中庸、C=確定得標），否則沿用固定倍數規則。
+
     結合基本面（營收YoY、毛利率、ROE、EPS）、籌碼面（競拍總張數、單筆限額、保證金成數）、
     估值面（底價、暫定承銷價、興櫃/二級市價、同業PE共識、MOPS與永豐報告）與新聞熱度，
     產出細緻的「AI 競拍推演歷程 (5 大步驟)」與「100 萬資金三階梯拆單投標配置表」。
@@ -1532,12 +1556,15 @@ def build_ai_bidding_strategy(
     sug_high = float(valuation.get("suggested_bid_high") or round(min_price * 1.18, 1))
     sug_mid = round((sug_low + sug_high) / 2.0, 2)
 
-    target_ref_price = mkt_price if mkt_price > 0 else (cons_mid if cons_mid > 0 else round(min_price * 1.25, 1))
-    target_ref_label = (
-        f"興櫃/二級市場最新市價 {mkt_price} 元"
-        if mkt_price > 0
-        else f"市場共識與同業PE合理中位價 {target_ref_price} 元（區間 {valuation.get('consensus_low', '—')}~{cons_high} 元）"
-    )
+    target_ref_price = mkt_price if mkt_price > 0 else cons_mid
+    has_target = target_ref_price > 0
+    target_basis = valuation.get("target_basis") or ""
+    if mkt_price > 0:
+        target_ref_label = f"興櫃/二級市場最新市價 {mkt_price} 元"
+    elif has_target:
+        target_ref_label = f"參考價 {target_ref_price} 元（{target_basis}）"
+    else:
+        target_ref_label = "無目標參考價"
 
     # 解析基本面指標以決定「競拍搶標熱度評級」
     yoy_m = _parse_float_pct(company_profile.get("latest_month_yoy", ""))
@@ -1592,8 +1619,9 @@ def build_ai_bidding_strategy(
 
     # 計算最高出價防線 (Hard Cap Price)：扣除新股流動性安全折價 8% 與 4.5% 得標手續費
     # 讓 (Hard Cap * 1.045) <= Target * 0.92  => Hard Cap <= Target * 0.88
-    raw_hard_cap = round(max(sug_high, target_ref_price * 0.88), 2)
-    hard_cap_with_fee = round(raw_hard_cap * (1.0 + fee_rate), 2)
+    # 沒有目標參考價時無從推算防線，不提供
+    raw_hard_cap = round(max(sug_high, target_ref_price * 0.88), 2) if has_target else None
+    hard_cap_with_fee = round(raw_hard_cap * (1.0 + fee_rate), 2) if has_target else None
 
     # 三階梯投標價格設計 (A單: 必中保底單 / B單: 主戰中樞單 / C單: 低接撿便宜單)
     # 並加上小數點後兩位智慧尾數 (.68 / .26 / .12) 避開 .0 與 .5 散戶撞單牆
@@ -1607,13 +1635,32 @@ def build_ai_bidding_strategy(
     if price_c >= price_b:
         price_c = round(max(min_price + 0.12, price_b - (1.14 if min_price >= 100 else 0.54)), 2)
 
+    # 有回測模型預測時：A=預測最低得標價+3%（最低）、B=中庸、C=確定得標（最高）
+    tiers = (model_pred or {}).get("tiers") or {}
+    use_model = all(k in tiers for k in ("A", "B", "C"))
+    if use_model:
+        price_a, price_b, price_c = tiers["A"]["price"], tiers["B"]["price"], tiers["C"]["price"]
+
     # 根據 100 萬預算計算最適總張數（以含 4.5% 手續費之總交割款最接近 100 萬為基準）
     avg_cost_per_lot = price_b * 1000.0 * (1.0 + fee_rate)
     total_lots = max(min_bid_qty, int(round(budget_twd / avg_cost_per_lot)))
     total_lots = min(total_lots, max_bid_qty)
 
     # 將 total_lots 拆分為 A / B / C 三張標單
-    if total_lots >= 3:
+    if use_model:
+        # 三張單是讓使用者擇一或自行搭配的選項，一律列出；預算不足三張時各列最低張數
+        total_lots = max(total_lots, 3 * min_bid_qty)
+        lots_a = max(min_bid_qty, int(round(total_lots * 0.3)))
+        lots_c = max(min_bid_qty, int(round(total_lots * 0.3)))
+        lots_b = max(min_bid_qty, total_lots - lots_a - lots_c)
+        total_lots = lots_a + lots_b + lots_c
+        pred_low = model_pred["predicted_lowest_win"]
+        tranche_specs = [
+            ("A 單【貼近最低得標價】", f"模型預測最低得標價 {pred_low} 元再加 3%，成本最低但可能落標", price_a, lots_a),
+            ("B 單【中庸】", "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡", price_b, lots_b),
+            ("C 單【確定得標】", "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率", price_c, lots_c),
+        ]
+    elif total_lots >= 3:
         if heat_score >= 75:
             # 高熱度：提高 A 單與 B 單比重
             lots_a = max(1, int(round(total_lots * 0.35)))
@@ -1652,17 +1699,22 @@ def build_ai_bidding_strategy(
         settlement = principal + win_fee + handling_fee_per_order
         init_margin = int(round(principal * (margin_pct / 100.0))) + handling_fee_per_order
         all_in_cost_per_share = round(settlement / (lots * 1000.0), 2)
-        market_value = int(round(target_ref_price * 1000 * lots))
-        # 扣除賣出證交稅與手續費約 0.44%
-        sell_friction = int(round(market_value * 0.0044))
-        est_net_profit = market_value - settlement - sell_friction
-        est_roi_pct = round((est_net_profit / settlement) * 100.0, 1) if settlement > 0 else 0.0
+        if has_target:
+            market_value = int(round(target_ref_price * 1000 * lots))
+            # 扣除賣出證交稅與手續費約 0.44%
+            sell_friction = int(round(market_value * 0.0044))
+            est_net_profit = market_value - settlement - sell_friction
+            est_roi_pct = round((est_net_profit / settlement) * 100.0, 1) if settlement > 0 else 0.0
+        else:
+            # 沒有目標參考價就無法估算賣出價，不提供預估淨利與報酬率
+            est_net_profit = None
+            est_roi_pct = None
 
         total_bid_principal += principal
         total_fee_twd += win_fee + handling_fee_per_order
         total_settlement_twd += settlement
         total_initial_margin_twd += init_margin
-        total_est_profit_twd += est_net_profit
+        total_est_profit_twd += est_net_profit or 0
 
         tranches.append(
             {
@@ -1679,10 +1731,20 @@ def build_ai_bidding_strategy(
                 "est_roi_pct": est_roi_pct,
             }
         )
+        if use_model:
+            win_prob = float(tiers[label[0]]["win_prob_pct"])
+            tranches[-1]["win_prob_pct"] = win_prob
+            # 期望報酬率 = 得標機率 × 得標後報酬率（落標時保證金退回，報酬為 0）
+            tranches[-1]["expected_roi_pct"] = (
+                round(win_prob / 100.0 * est_roi_pct, 1) if est_roi_pct is not None else None
+            )
 
     weighted_avg_bid = round(total_bid_principal / (total_lots * 1000.0), 2) if total_lots > 0 else 0.0
     weighted_all_in_cost = round(total_settlement_twd / (total_lots * 1000.0), 2) if total_lots > 0 else 0.0
     total_roi_pct = round((total_est_profit_twd / total_settlement_twd) * 100.0, 1) if total_settlement_twd > 0 else 0.0
+    if not has_target:
+        total_est_profit_twd = None
+        total_roi_pct = None
 
     sector_macro = valuation.get("sector_macro") or {}
     macro_note = sector_macro.get("cycle_note") or ""
@@ -1724,8 +1786,33 @@ def build_ai_bidding_strategy(
     pe_anchor_str = f" ｜ 同業 PE 合理估值中位數 {pe_fair_mid_val} 元" if pe_fair_mid_val > 0 else ""
     step3_bullets = [
         f"【為何參與 ＆ 策略定調】評級為「{heat_level}」—— {strategy_tone}",
-        f"【個股定價錨點與安全邊際】競拍底價 {min_price} 元 ｜ 暫定承銷價 {est_uw_price} 元{pe_anchor_str} ｜ 對比{target_ref_label}（較底價溢價 {valuation.get('spread_to_min_pct', 0):+.1f}%），本檔最高出價防線（Hard Cap）設於 {raw_hard_cap} 元（含費成本 {hard_cap_with_fee} 元/股）。",
-        f"【100 萬預算配置結論】最適投標總張數【{total_lots} 張】（A單 {price_a} 元 ／ B單 {price_b} 元 ／ C單 {price_c} 元），加權含費總成本 {weighted_all_in_cost} 元/股，預估潛在總淨利 NT$ {total_est_profit_twd:+,} 元（淨報酬率 {total_roi_pct:+.1f}%）。",
+        (
+            f"【個股定價錨點與安全邊際】競拍底價 {min_price} 元 ｜ 暫定承銷價 {est_uw_price} 元{pe_anchor_str} ｜ 對比{target_ref_label}（較底價溢價 {valuation.get('spread_to_min_pct', 0):+.1f}%），本檔最高出價防線（Hard Cap）設於 {raw_hard_cap} 元（含費成本 {hard_cap_with_fee} 元/股）。"
+            if has_target
+            else f"【個股定價錨點】競拍底價 {min_price} 元 ｜ 暫定承銷價 {est_uw_price} 元{pe_anchor_str}。{target_basis}，因此不估算掛牌後報酬率與最高出價防線；出價前請自行查閱公開說明書的承銷價計算依據。"
+        ),
+        *(
+            [
+                f"【最低得標價預測】回測模型預測最低得標價約 {model_pred['predicted_lowest_win']} 元"
+                f"（八成落在 {model_pred['predicted_low_band']}～{model_pred['predicted_high_band']} 元）。"
+                f"依據：投標前興櫃均價 {model_pred['emerging_price']} 元、競拍 {auction_qty:,} 張"
+                + (
+                    f"、近 20 檔市場冷熱校正 {model_info.get('recent_adjustment_pct', 0):+.1f}%"
+                    if (model_info or {}).get("recent_adjustment_used")
+                    else ""
+                )
+                + f"；投標前 30 天新聞 {max(model_pred.get('news_count', 0), 0)} 篇"
+                + ("（已納入模型）。" if (model_info or {}).get("news_used") else "（回測顯示加入後誤差未下降，本次未採用）。")
+            ]
+            if use_model
+            else ["【最低得標價預測】此標的查無投標前興櫃價（或歷史樣本不足），無法套用回測模型，三張單沿用固定倍數規則。"]
+        ),
+        f"【100 萬預算配置結論】最適投標總張數【{total_lots} 張】（A單 {price_a} 元 ／ B單 {price_b} 元 ／ C單 {price_c} 元），加權含費總成本 {weighted_all_in_cost} 元/股"
+        + (
+            f"，預估潛在總淨利 NT$ {total_est_profit_twd:+,} 元（淨報酬率 {total_roi_pct:+.1f}%）。"
+            if has_target
+            else "；無目標參考價，報酬率無法估算。"
+        ),
     ]
 
     reasoning_steps = [
@@ -1755,6 +1842,8 @@ def build_ai_bidding_strategy(
         "heat_score": heat_score,
         "target_ref_price": target_ref_price,
         "target_ref_label": target_ref_label,
+        "has_target": has_target,
+        "target_basis": target_basis,
         "hard_cap_price": raw_hard_cap,
         "hard_cap_with_fee": hard_cap_with_fee,
         "total_lots": total_lots,
@@ -1766,6 +1855,8 @@ def build_ai_bidding_strategy(
         "total_roi_pct": total_roi_pct,
         "tranches": tranches,
         "reasoning_steps": reasoning_steps,
+        "pricing_method": "backtest_model" if use_model else "fixed_rule",
+        "bid_prediction": model_pred if use_model else None,
     }
 
 
@@ -1928,14 +2019,45 @@ def generate_summary_for_auction(
     }
 
 
+GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta"
+_GEMINI_MODEL_CACHE: Dict[str, str] = {}
+
+
+def _gemini_post(model: str, payload: Dict[str, Any], api_key: str) -> Dict[str, Any]:
+    req = urllib.request.Request(
+        f"{GEMINI_API_BASE}/models/{model}:generateContent?key={urllib.parse.quote(api_key)}",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=30, context=_create_ssl_context()) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def _discover_gemini_flash_model(api_key: str) -> str:
+    """向 Gemini API 查詢此金鑰目前可用的模型，挑出最新的 flash 文字模型（模型名稱會隨時間下架更名）。"""
+    raw = _http_get(f"{GEMINI_API_BASE}/models?pageSize=200&key={urllib.parse.quote(api_key)}", timeout=20)
+    names = []
+    for m in json.loads(raw.decode("utf-8")).get("models", []):
+        name = str(m.get("name", "")).replace("models/", "")
+        if "generateContent" not in (m.get("supportedGenerationMethods") or []):
+            continue
+        if "flash" not in name or any(x in name for x in ("image", "tts", "audio", "live", "embedding")):
+            continue
+        names.append(name)
+    if not names:
+        return ""
+    # 優先選名稱中版本號最大者；同版本時偏好非 lite、名稱較短（非預覽版）者
+    def _key(n: str):
+        ver = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+        return (float(ver.group(1)) if ver else 0.0, "lite" not in n, -len(n))
+    return max(names, key=_key)
+
+
 def _call_gemini_summary(
     auction: Dict[str, Any], news_list: List[Dict[str, str]], api_key: str
 ) -> Optional[str]:
     """選用功能：若使用者提供 GEMINI_API_KEY，呼叫 Gemini API 產生精煉新聞摘要"""
-    url = (
-        "https://generativelanguage.googleapis.com/v1beta/models/"
-        f"gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}"
-    )
     news_text = "\n".join(
         [
             f"- [{n['published_at']}] {n['title']} ({n['source']}) {n.get('snippet', '')}"
@@ -1951,24 +2073,41 @@ def _call_gemini_summary(
     )
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 350},
+        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 1024},
     }
-    try:
-        req = urllib.request.Request(
-            url,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=20, context=_create_ssl_context()) as resp:
-            result = json.loads(resp.read().decode("utf-8"))
-            candidates = result.get("candidates", [])
-            if candidates:
-                parts = candidates[0].get("content", {}).get("parts", [])
-                if parts and parts[0].get("text"):
-                    return parts[0]["text"].strip()
-    except Exception as e:
-        print(f"[WARN] Gemini AI 摘要呼叫失敗，自動切換為預設摘要: {e}")
+    if _GEMINI_MODEL_CACHE.get("disabled"):
+        return None
+    # 模型名稱可用環境變數 GEMINI_MODEL 指定；找不到（HTTP 404）時自動改用此金鑰可用的最新 flash 模型
+    candidates = [_GEMINI_MODEL_CACHE.get("model") or os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest"]
+    for attempt in range(2):
+        model = candidates[-1]
+        try:
+            result = _gemini_post(model, payload, api_key)
+            _GEMINI_MODEL_CACHE["model"] = model
+            for cand in result.get("candidates", []):
+                parts = cand.get("content", {}).get("parts", [])
+                text = "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
+                if text:
+                    return text
+            return None
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and attempt == 0:
+                try:
+                    found = _discover_gemini_flash_model(api_key)
+                except Exception as e2:
+                    found = ""
+                    print(f"[WARN] 無法查詢 Gemini 可用模型清單: {e2}")
+                if found and found != model:
+                    print(f"[INFO] Gemini 模型 {model} 不存在，改用 {found}")
+                    candidates.append(found)
+                    continue
+            print(f"[WARN] Gemini AI 摘要呼叫失敗（模型 {model}），自動切換為預設摘要: {e}")
+            if e.code in (400, 401, 403, 404):
+                _GEMINI_MODEL_CACHE["disabled"] = "1"  # 金鑰或模型問題：本次執行不再重複嘗試
+            return None
+        except Exception as e:
+            print(f"[WARN] Gemini AI 摘要呼叫失敗，自動切換為預設摘要: {e}")
+            return None
     return None
 
 
@@ -1984,6 +2123,18 @@ def collect_active_auctions_with_news(
     now_tw = datetime.datetime.now(tw_tz)
 
     auctions = fetch_twse_auctions(reference_date=now_tw.date(), only_stocks=only_stocks)
+
+    # 更新歷史開標結果並重新擬合「最低得標價」回測模型（失敗時不影響其餘流程，出價退回固定倍數規則）
+    import bid_model
+
+    history: List[Dict[str, Any]] = []
+    fitted_model = None
+    try:
+        history = bid_model.update_history()
+        fitted_model = bid_model.fit_model(history)
+    except Exception as e:
+        print(f"[WARN] 回測模型更新失敗，本次出價沿用固定倍數規則: {e}")
+    model_summary = bid_model.public_model_summary(fitted_model)
 
     for auction in auctions:
         # 1. 抓取公司基本面介紹（行業、業務範圍、營收規模、毛利率/營益率/淨利率/EPS）
@@ -2010,13 +2161,33 @@ def collect_active_auctions_with_news(
         )
         auction["valuation"] = valuation
 
-        # 4. 產生 AI 競拍推演歷程與 100 萬資金拆單投標策略
+        # 4. 以回測模型預測最低得標價（需要投標開始前的興櫃均價；可轉債不適用）
+        model_pred = None
+        if fitted_model and not auction.get("is_cb"):
+            try:
+                bid_start = parse_twse_date(auction.get("bid_start_date", "")) or now_tw.date()
+                ref_day = min(bid_start, now_tw.date() + datetime.timedelta(days=1))
+                emerging_price = bid_model.fetch_emerging_ref_price(auction["security_code"], ref_day)
+                model_pred = bid_model.predict(
+                    fitted_model,
+                    floor_price=parse_float(auction.get("min_price", "0")),
+                    emerging_price=emerging_price,
+                    auction_lots=parse_float(auction.get("auction_quantity", "0")),
+                    news_count=bid_model.fetch_news_count(auction["security_name"], ref_day),
+                )
+            except Exception as e:
+                print(f"[WARN] {auction['security_name']} 最低得標價預測失敗: {e}")
+        auction["bid_prediction"] = model_pred
+
+        # 5. 產生競拍推演歷程與 100 萬資金拆單投標策略
         auction["ai_strategy"] = build_ai_bidding_strategy(
             auction=auction,
             company_profile=company_profile,
             valuation=valuation,
             news_list=news_items,
             budget_twd=1_000_000,
+            model_pred=model_pred,
+            model_info=model_summary,
         )
 
         # 5. 產生競拍與新聞重點摘要
@@ -2026,6 +2197,11 @@ def collect_active_auctions_with_news(
         auction["summary_overview"] = summary_info["overview"]
         auction["summary_news_digest"] = summary_info["news_digest"]
         auction["summary_mode"] = summary_info["mode"]
+
+    try:
+        model_summary["live_tracking"] = bid_model.record_predictions_and_score(auctions, history)
+    except Exception as e:
+        print(f"[WARN] 預測紀錄更新失敗: {e}")
 
     bidding_count = sum(1 for a in auctions if a["status_code"] == "bidding")
     upcoming_count = sum(1 for a in auctions if a["status_code"] == "upcoming")
@@ -2046,6 +2222,7 @@ def collect_active_auctions_with_news(
             "cb_count": cb_count,
         },
         "auctions": auctions,
+        "bid_model": model_summary,
     }
 
 
