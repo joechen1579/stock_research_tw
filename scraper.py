@@ -2022,6 +2022,9 @@ def generate_summary_for_auction(
 
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta"
 _GEMINI_MODEL_CACHE: Dict[str, str] = {}
+_GEMINI_MODEL_LIST_CACHE: Dict[str, List[str]] = {}
+GEMINI_BUSY_WAITS = (8, 20)  # 模型忙碌（503/500）或每分鐘額度（429）時，同一模型重試前的等待秒數
+GEMINI_MAX_FALLBACK_MODELS = 3
 
 
 def _gemini_post(model: str, payload: Dict[str, Any], api_key: str) -> Dict[str, Any]:
@@ -2035,8 +2038,10 @@ def _gemini_post(model: str, payload: Dict[str, Any], api_key: str) -> Dict[str,
         return json.loads(resp.read().decode("utf-8"))
 
 
-def _discover_gemini_flash_model(api_key: str) -> str:
-    """向 Gemini API 查詢此金鑰目前可用的模型，挑出最新的 flash 文字模型（模型名稱會隨時間下架更名）。"""
+def _discover_gemini_flash_models(api_key: str) -> List[str]:
+    """向 Gemini API 查詢此金鑰目前可用的 flash 文字模型，由新到舊排序（模型名稱會隨時間下架更名）。"""
+    if "list" in _GEMINI_MODEL_LIST_CACHE:
+        return _GEMINI_MODEL_LIST_CACHE["list"]
     raw = _http_get(f"{GEMINI_API_BASE}/models?pageSize=200&key={urllib.parse.quote(api_key)}", timeout=20)
     names = []
     for m in json.loads(raw.decode("utf-8")).get("models", []):
@@ -2046,13 +2051,13 @@ def _discover_gemini_flash_model(api_key: str) -> str:
         if "flash" not in name or any(x in name for x in ("image", "tts", "audio", "live", "embedding")):
             continue
         names.append(name)
-    if not names:
-        return ""
-    # 優先選名稱中版本號最大者；同版本時偏好非 lite、名稱較短（非預覽版）者
+    # 版本號大者優先；同版本時偏好非 lite、名稱較短（非預覽版）者
     def _key(n: str):
         ver = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
         return (float(ver.group(1)) if ver else 0.0, "lite" not in n, -len(n))
-    return max(names, key=_key)
+    names.sort(key=_key, reverse=True)
+    _GEMINI_MODEL_LIST_CACHE["list"] = names
+    return names
 
 
 def _call_gemini_summary(
@@ -2078,7 +2083,12 @@ def _call_gemini_summary(
 def _gemini_generate(
     prompt: str, api_key: str, max_tokens: int = 1024, json_mode: bool = False, purpose: str = "摘要"
 ) -> Optional[str]:
-    """呼叫 Gemini 產生文字。模型不存在時自動改用可用的最新 flash 模型；失敗回傳 None。"""
+    """
+    呼叫 Gemini 產生文字；失敗回傳 None，原因記在 _GEMINI_MODEL_CACHE["last_error"]。
+    - 模型忙碌（503/500）或每分鐘額度（429）：同一模型等待後重試，仍不行就改用其他可用的 flash 模型。
+    - 模型不存在（404）：改用此金鑰可用的其他 flash 模型。
+    - 金鑰問題（400/401/403）：本次執行不再嘗試。
+    """
     gen_cfg: Dict[str, Any] = {"temperature": 0.2, "maxOutputTokens": max_tokens}
     if json_mode:
         gen_cfg["responseMimeType"] = "application/json"
@@ -2086,60 +2096,86 @@ def _gemini_generate(
     if _GEMINI_MODEL_CACHE.get("disabled"):
         return None  # 沿用先前記下的 last_error
     _GEMINI_MODEL_CACHE.pop("last_error", None)
-    # 模型名稱可用環境變數 GEMINI_MODEL 指定；找不到（HTTP 404）時自動改用此金鑰可用的最新 flash 模型
-    candidates = [_GEMINI_MODEL_CACHE.get("model") or os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest"]
-    discovered = False
-    for attempt in range(3):
-        model = candidates[-1]
-        try:
-            result = _gemini_post(model, payload, api_key)
-            _GEMINI_MODEL_CACHE["model"] = model
+
+    # 模型名稱可用環境變數 GEMINI_MODEL 指定
+    queue = [_GEMINI_MODEL_CACHE.get("model") or os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest"]
+    tried: List[str] = []
+    fallbacks_added = False
+    while queue:
+        model = queue.pop(0)
+        tried.append(model)
+        move_on = False
+        for attempt in range(len(GEMINI_BUSY_WAITS) + 1):
+            try:
+                result = _gemini_post(model, payload, api_key)
+            except urllib.error.HTTPError as e:
+                detail = _gemini_error_detail(e)
+                _GEMINI_MODEL_CACHE["last_error"] = f"HTTP {e.code}（模型 {model}）：{detail}"
+                daily_quota = e.code == 429 and re.search(r"per\s*day", detail, flags=re.I)
+                if e.code in (429, 500, 502, 503, 504) and not daily_quota and attempt < len(GEMINI_BUSY_WAITS):
+                    time.sleep(GEMINI_BUSY_WAITS[attempt])
+                    continue
+                if e.code in (400, 401, 403):
+                    print(f"[WARN] Gemini {purpose}呼叫失敗：{_GEMINI_MODEL_CACHE['last_error']}")
+                    _GEMINI_MODEL_CACHE["disabled"] = "1"  # 金鑰問題：本次執行不再重複嘗試
+                    return None
+                move_on = True  # 404、持續忙碌或額度用盡：換下一個模型
+                break
+            except Exception as e:
+                _GEMINI_MODEL_CACHE["last_error"] = f"連線失敗（模型 {model}）：{type(e).__name__}"
+                if attempt < len(GEMINI_BUSY_WAITS):
+                    time.sleep(GEMINI_BUSY_WAITS[attempt])
+                    continue
+                move_on = True
+                break
             for cand in result.get("candidates", []):
                 parts = cand.get("content", {}).get("parts", [])
                 text = "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
                 if text:
+                    _GEMINI_MODEL_CACHE["model"] = model
+                    _GEMINI_MODEL_CACHE.pop("last_error", None)
                     return text
             reasons = [str(c.get("finishReason", "")) for c in result.get("candidates", [])]
             _GEMINI_MODEL_CACHE["last_error"] = f"模型 {model} 沒有回傳文字（{'、'.join(r for r in reasons if r) or '無候選內容'}）"
             print(f"[WARN] Gemini {purpose}：{_GEMINI_MODEL_CACHE['last_error']}")
             return None
-        except urllib.error.HTTPError as e:
-            if e.code == 404 and not discovered:
-                discovered = True
+        if move_on:
+            print(f"[INFO] Gemini 模型 {model} 無法使用（{_GEMINI_MODEL_CACHE.get('last_error', '')}），嘗試其他模型")
+            if not fallbacks_added:
+                fallbacks_added = True
                 try:
-                    found = _discover_gemini_flash_model(api_key)
+                    others = [m for m in _discover_gemini_flash_models(api_key) if m not in tried and "latest" not in m]
+                    # 先試不同世代/系列的模型：忙碌通常是單一模型的狀況
+                    queue.extend(others[:GEMINI_MAX_FALLBACK_MODELS])
                 except Exception as e2:
-                    found = ""
                     print(f"[WARN] 無法查詢 Gemini 可用模型清單: {e2}")
-                if found and found != model:
-                    print(f"[INFO] Gemini 模型 {model} 不存在，改用 {found}")
-                    candidates.append(found)
-                    continue
-            detail = _gemini_error_detail(e)
-            if e.code == 429 and attempt < 2 and "per day" not in detail.lower() and "perday" not in detail.lower():
-                time.sleep(25)  # 免費額度的每分鐘次數上限：稍候重試
-                continue
-            _GEMINI_MODEL_CACHE["last_error"] = f"HTTP {e.code}（模型 {model}）：{detail}"
-            print(f"[WARN] Gemini {purpose}呼叫失敗：{_GEMINI_MODEL_CACHE['last_error']}")
-            if e.code in (400, 401, 403, 404):
-                _GEMINI_MODEL_CACHE["disabled"] = "1"  # 金鑰或模型問題：本次執行不再重複嘗試
-            return None
-        except Exception as e:
-            _GEMINI_MODEL_CACHE["last_error"] = f"連線失敗：{type(e).__name__}"
-            print(f"[WARN] Gemini {purpose}呼叫失敗: {e}")
-            return None
+    print(f"[WARN] Gemini {purpose}呼叫失敗（已嘗試 {'、'.join(tried)}）：{_GEMINI_MODEL_CACHE.get('last_error', '')}")
     return None
 
 
 def _gemini_error_detail(e: "urllib.error.HTTPError") -> str:
-    """取出 Gemini 回傳的錯誤說明（不含金鑰），用於紀錄與頁面顯示。"""
+    """取出 Gemini 回傳的錯誤說明（不含金鑰），用於紀錄與頁面顯示。額度錯誤會標出是每日或每分鐘上限。"""
     try:
         body = e.read().decode("utf-8", "ignore")
+    except Exception:
+        body = ""
+    try:
         msg = (json.loads(body).get("error") or {}).get("message") or body
     except Exception:
-        msg = str(e.reason or "")
-    msg = re.sub(r"AIza[0-9A-Za-z_\-]{10,}", "[金鑰已隱藏]", str(msg))
-    return re.sub(r"\s+", " ", msg).strip()[:220]
+        msg = body or str(e.reason or "")
+    msg = re.sub(r"AIza[0-9A-Za-z_\-]{10,}", "[金鑰已隱藏]", re.sub(r"\s+", " ", str(msg))).strip()
+    if e.code == 429:
+        limit = re.search(r"limit:\s*(\d+)", msg)
+        retry = re.search(r"retry in ([\d.]+)s", msg)
+        if re.search(r"per_?\s*day", body, flags=re.I):
+            scope = "每日免費額度已用完（per day）"
+        elif re.search(r"per_?\s*minute", body, flags=re.I):
+            scope = "超過每分鐘次數上限"
+        else:
+            scope = "超過額度"
+        extra = (f"，上限 {limit.group(1)} 次" if limit else "") + (f"，建議 {float(retry.group(1)):.0f} 秒後重試" if retry else "")
+        return f"{scope}{extra}｜{msg[:140]}"
+    return msg[:220]
 
 
 # ---------------------------------------------------------------------------
@@ -2310,6 +2346,29 @@ def collect_bull_bear_materials(
     return others[: BULL_BEAR_MAX_MATERIALS - len(forum_part)] + forum_part
 
 
+def _materials_signature(materials: List[Dict[str, str]]) -> str:
+    """素材組合的指紋：素材沒變時沿用上次的整理結果，不重複呼叫 Gemini。"""
+    import hashlib
+    keys = sorted(re.sub(r"\W+", "", m.get("title") or "")[:30] for m in materials)
+    return hashlib.sha1("|".join(keys).encode("utf-8")).hexdigest()[:16]
+
+
+def _load_previous_ai_results() -> Dict[str, Dict[str, Any]]:
+    """讀取上一次產出的 data.json，取出各檔已成功的多空整理與摘要，供沿用以節省 Gemini 免費額度。"""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "data.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            prev = json.load(f)
+    except Exception:
+        return {}
+    out: Dict[str, Dict[str, Any]] = {}
+    for a in prev.get("auctions") or []:
+        bb = a.get("bull_bear") or {}
+        if bb.get("status") == "ok" and bb.get("material_sig"):
+            out[str(a.get("security_code"))] = bb
+    return out
+
+
 def _parse_bull_bear_response(text: str, materials: List[Dict[str, str]]) -> Optional[Dict[str, Any]]:
     """解析並查核 Gemini 回傳：論點必須引用素材編號；目標價數字必須真的出現在該篇素材內文中。"""
     m = re.search(r"\{.*\}", text or "", flags=re.S)
@@ -2350,7 +2409,7 @@ def _parse_bull_bear_response(text: str, materials: List[Dict[str, str]]) -> Opt
                             "source": src["source"], "kind": src["kind"], "url": src["url"]})
         return {"points": points[:6], "target_prices": targets[:4]}
 
-    return {"bull": _side("bull"), "bear": _side("bear")}
+    return {"bull": _side("bull"), "bear": _side("bear"), "news_digest": str(data.get("news_digest") or "").strip()}
 
 
 def build_bull_bear_view(
@@ -2365,6 +2424,8 @@ def build_bull_bear_view(
         kinds[m["kind"]] = kinds.get(m["kind"], 0) + 1
     result: Dict[str, Any] = {
         "status": "ok",
+        "material_sig": _materials_signature(materials),
+        "generated_on": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d"),
         "material_count": len(materials),
         "material_kinds": kinds,
         "bull": {"points": [], "target_prices": []},
@@ -2392,8 +2453,9 @@ def build_bull_bear_view(
         "競拍底價、承銷價、興櫃成交價都不是目標價，不要收錄。沒有就給空陣列。\n"
         "5. 與這家公司無關的素材（例如只是名稱字串巧合、談的是別家公司）一律忽略。素材類別為「網友意見」者可信度較低，照樣整理但不要改寫成確定的事實。\n"
         "6. 某一方完全沒有內容時給空陣列，不要勉強湊。每一方最多 5 個論點。\n"
+        "7. 另外用 120~180 字繁體中文寫一段 news_digest，客觀摘要這些素材的重點（公司近況、營運數字、掛牌時程）。\n"
         "只輸出 JSON，格式：\n"
-        '{"bull":{"points":[{"text":"...","source_id":1}],"target_prices":[{"price":123.0,"by":"某券商","note":"依據","source_id":1}]},'
+        '{"news_digest":"...","bull":{"points":[{"text":"...","source_id":1}],"target_prices":[{"price":123.0,"by":"某券商","note":"依據","source_id":1}]},'
         '"bear":{"points":[],"target_prices":[]}}\n\n'
         f"素材：\n{listing}"
     )
@@ -2431,6 +2493,7 @@ def collect_active_auctions_with_news(
     except Exception as e:
         print(f"[WARN] 回測模型更新失敗，本次出價沿用固定倍數規則: {e}")
     model_summary = bid_model.public_model_summary(fitted_model)
+    previous_ai = _load_previous_ai_results()
 
     for auction in auctions:
         # 1. 抓取公司基本面介紹（行業、業務範圍、營收規模、毛利率/營益率/淨利率/EPS）
@@ -2486,22 +2549,36 @@ def collect_active_auctions_with_news(
             model_info=model_summary,
         )
 
-        # 5. 產生競拍與新聞重點摘要
-        summary_info = generate_summary_for_auction(
-            auction, news_items, gemini_api_key=gemini_api_key
-        )
-        auction["summary_overview"] = summary_info["overview"]
-        auction["summary_news_digest"] = summary_info["news_digest"]
-        auction["summary_mode"] = summary_info["mode"]
-
-        # 6. 多空觀點整理（新聞＋公開券商文章＋討論區；只顯示，不納入目標價與報酬率計算）
+        # 5. 多空觀點整理與新聞摘要（新聞＋公開券商文章＋討論區）。
+        #    每檔每天最多呼叫 Gemini 一次：素材沒變或今天已整理過就沿用上次結果，以節省免費額度。
+        #    多空目標價只顯示，不納入目標價與報酬率計算。
+        empty_bb = {"status": "failed", "material_count": 0, "material_kinds": {},
+                    "bull": {"points": [], "target_prices": []}, "bear": {"points": [], "target_prices": []}}
         try:
             bb_materials = collect_bull_bear_materials(auction, news_items, valuation)
-            auction["bull_bear"] = build_bull_bear_view(auction, bb_materials, gemini_api_key)
+            prev_bb = previous_ai.get(str(auction["security_code"]))
+            today_str = now_tw.strftime("%Y-%m-%d")
+            if prev_bb and (
+                prev_bb.get("material_sig") == _materials_signature(bb_materials)
+                or prev_bb.get("generated_on") == today_str
+            ):
+                auction["bull_bear"] = prev_bb
+                print(f"[INFO] {auction['security_name']} 沿用 {prev_bb.get('generated_on')} 的多空整理（未呼叫 Gemini）")
+            else:
+                auction["bull_bear"] = build_bull_bear_view(auction, bb_materials, gemini_api_key)
+                if auction["bull_bear"].get("status") != "ok" and prev_bb:
+                    # 本次整理失敗但有舊結果：保留舊結果並註明日期，比整區空白有用
+                    auction["bull_bear"] = {**prev_bb, "stale_note": f"本次更新失敗，顯示 {prev_bb.get('generated_on')} 的整理結果"}
         except Exception as e:
             print(f"[WARN] {auction['security_name']} 多空觀點整理失敗: {e}")
-            auction["bull_bear"] = {"status": "failed", "material_count": 0, "material_kinds": {},
-                                    "bull": {"points": [], "target_prices": []}, "bear": {"points": [], "target_prices": []}}
+            auction["bull_bear"] = dict(empty_bb, error=type(e).__name__)
+
+        # 6. 競拍與新聞重點摘要：有 Gemini 整理結果時用它的摘要，否則用標題彙整
+        summary_info = generate_summary_for_auction(auction, news_items, gemini_api_key=None)
+        ai_digest = (auction["bull_bear"] or {}).get("news_digest") or ""
+        auction["summary_overview"] = summary_info["overview"]
+        auction["summary_news_digest"] = ai_digest or summary_info["news_digest"]
+        auction["summary_mode"] = "gemini_ai" if ai_digest else summary_info["mode"]
 
     try:
         model_summary["live_tracking"] = bid_model.record_predictions_and_score(auctions, history)

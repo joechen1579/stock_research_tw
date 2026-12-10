@@ -1114,7 +1114,7 @@
             ${column(bb.bull, '📈 多方觀點', '來源中查無多方觀點', 'border-t-rose-400')}
             ${column(bb.bear, '📉 空方觀點', '來源中查無空方觀點', 'border-t-emerald-500')}
           </div>
-          <div class="text-xs text-slate-500 mt-2">由 Gemini 整理自 ${bb.material_count} 篇素材（${kindText}）。只收錄來源中明確寫到的內容與目標價，不自行推估；不納入上方目標價與報酬率計算。</div>
+          <div class="text-xs text-slate-500 mt-2">${bb.stale_note ? `<span class="text-amber-700 font-bold">${bbEscape(bb.stale_note)}。</span>` : ''}由 Gemini 於 ${bbEscape(bb.generated_on || '')} 整理自 ${bb.material_count} 篇素材（${kindText}）。只收錄來源中明確寫到的內容與目標價，不自行推估；不納入上方目標價與報酬率計算。</div>
         </div>`;
     }
 
