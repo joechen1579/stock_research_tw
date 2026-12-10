@@ -213,6 +213,8 @@ def update_all_artifacts(only_stocks: bool = True) -> Dict[str, Any]:
         gemini_api_key=gemini_key,
         max_news_per_stock=5,
         only_stocks=only_stocks,
+        # Gemini 暫時忙碌時，最多等待這麼多分鐘把多空整理補齊後才往下（寄信在更新完成之後）
+        ai_wait_minutes=int(os.environ.get("AI_MAX_WAIT_MINUTES", "0") or 0),
     )
     report_data["recipients"] = cfg["recipients"]
 

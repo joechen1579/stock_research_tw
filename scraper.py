@@ -2023,7 +2023,7 @@ def generate_summary_for_auction(
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta"
 _GEMINI_MODEL_CACHE: Dict[str, str] = {}
 _GEMINI_MODEL_LIST_CACHE: Dict[str, List[str]] = {}
-GEMINI_BUSY_WAITS = (8, 20)  # 模型忙碌（503/500）或每分鐘額度（429）時，同一模型重試前的等待秒數
+GEMINI_BUSY_WAITS = (10, 30)  # 模型忙碌（503/500）或每分鐘額度（429）時，同一模型重試前的等待秒數
 GEMINI_MAX_FALLBACK_MODELS = 3
 
 
@@ -2146,7 +2146,11 @@ def _gemini_generate(
                 try:
                     others = [m for m in _discover_gemini_flash_models(api_key) if m not in tried and "latest" not in m]
                     # 先試不同世代/系列的模型：忙碌通常是單一模型的狀況
-                    queue.extend(others[:GEMINI_MAX_FALLBACK_MODELS])
+                    picks = others[:GEMINI_MAX_FALLBACK_MODELS]
+                    lite = next((m for m in others if "lite" in m), None)
+                    if lite and lite not in picks:
+                        picks = picks[: GEMINI_MAX_FALLBACK_MODELS - 1] + [lite]  # 保留一個輕量模型：通常較不壅塞
+                    queue.extend(picks)
                 except Exception as e2:
                     print(f"[WARN] 無法查詢 Gemini 可用模型清單: {e2}")
     print(f"[WARN] Gemini {purpose}呼叫失敗（已嘗試 {'、'.join(tried)}）：{_GEMINI_MODEL_CACHE.get('last_error', '')}")
@@ -2473,8 +2477,11 @@ def collect_active_auctions_with_news(
     gemini_api_key: Optional[str] = None,
     max_news_per_stock: int = 5,
     only_stocks: bool = True,
+    ai_wait_minutes: int = 0,
 ) -> Dict[str, Any]:
     """
+    ai_wait_minutes：Gemini 暫時忙碌導致多空整理失敗時，最多等待並重試幾分鐘再回傳（0 = 不等待）。
+
     一鍵執行：抓取 TWSE 未結束競拍 + 抓取公司介紹/營收規模/利潤率 + 搜尋各檔新聞 + 產生摘要。
     """
     tw_tz = datetime.timezone(datetime.timedelta(hours=8))
@@ -2494,6 +2501,15 @@ def collect_active_auctions_with_news(
         print(f"[WARN] 回測模型更新失敗，本次出價沿用固定倍數規則: {e}")
     model_summary = bid_model.public_model_summary(fitted_model)
     previous_ai = _load_previous_ai_results()
+    ai_pending: List[Dict[str, Any]] = []  # 多空整理暫時失敗、稍後要重試的標的
+
+    def _apply_summary(auc: Dict[str, Any], news: List[Dict[str, str]]) -> None:
+        # 競拍與新聞重點摘要：有 Gemini 整理結果時用它的摘要，否則用標題彙整
+        info = generate_summary_for_auction(auc, news, gemini_api_key=None)
+        digest = (auc.get("bull_bear") or {}).get("news_digest") or ""
+        auc["summary_overview"] = info["overview"]
+        auc["summary_news_digest"] = digest or info["news_digest"]
+        auc["summary_mode"] = "gemini_ai" if digest else info["mode"]
 
     for auction in auctions:
         # 1. 抓取公司基本面介紹（行業、業務範圍、營收規模、毛利率/營益率/淨利率/EPS）
@@ -2566,6 +2582,8 @@ def collect_active_auctions_with_news(
                 print(f"[INFO] {auction['security_name']} 沿用 {prev_bb.get('generated_on')} 的多空整理（未呼叫 Gemini）")
             else:
                 auction["bull_bear"] = build_bull_bear_view(auction, bb_materials, gemini_api_key)
+                if auction["bull_bear"].get("status") == "failed":
+                    ai_pending.append({"auction": auction, "materials": bb_materials, "news": news_items})
                 if auction["bull_bear"].get("status") != "ok" and prev_bb:
                     # 本次整理失敗但有舊結果：保留舊結果並註明日期，比整區空白有用
                     auction["bull_bear"] = {**prev_bb, "stale_note": f"本次更新失敗，顯示 {prev_bb.get('generated_on')} 的整理結果"}
@@ -2573,12 +2591,38 @@ def collect_active_auctions_with_news(
             print(f"[WARN] {auction['security_name']} 多空觀點整理失敗: {e}")
             auction["bull_bear"] = dict(empty_bb, error=type(e).__name__)
 
-        # 6. 競拍與新聞重點摘要：有 Gemini 整理結果時用它的摘要，否則用標題彙整
-        summary_info = generate_summary_for_auction(auction, news_items, gemini_api_key=None)
-        ai_digest = (auction["bull_bear"] or {}).get("news_digest") or ""
-        auction["summary_overview"] = summary_info["overview"]
-        auction["summary_news_digest"] = ai_digest or summary_info["news_digest"]
-        auction["summary_mode"] = "gemini_ai" if ai_digest else summary_info["mode"]
+        _apply_summary(auction, news_items)
+
+    # 多空整理因 Gemini 暫時忙碌而失敗的標的：等待後重試，全部完成（或超過等待上限）才往下走（寄信在這之後）
+    deadline = time.time() + max(0, ai_wait_minutes) * 60
+    retry_round = 0
+    while ai_pending and gemini_api_key and not _GEMINI_MODEL_CACHE.get("disabled"):
+        last_error = _GEMINI_MODEL_CACHE.get("last_error", "")
+        if "每日免費額度已用完" in last_error:
+            print("[WARN] Gemini 每日免費額度已用完，等待也無法完成，停止重試。")
+            break
+        wait_seconds = min(300, deadline - time.time())
+        if wait_seconds <= 0:
+            break
+        retry_round += 1
+        print(f"[INFO] 尚有 {len(ai_pending)} 檔多空整理未完成，{int(wait_seconds)} 秒後進行第 {retry_round} 次重試...")
+        time.sleep(wait_seconds)
+        still_pending = []
+        for job in ai_pending:
+            auc = job["auction"]
+            bb = build_bull_bear_view(auc, job["materials"], gemini_api_key)
+            if bb.get("status") == "ok":
+                auc["bull_bear"] = bb
+                _apply_summary(auc, job["news"])
+                print(f"[INFO] {auc['security_name']} 多空整理重試成功")
+            else:
+                if not auc.get("bull_bear", {}).get("stale_note"):
+                    auc["bull_bear"] = bb  # 更新為最新的失敗原因
+                still_pending.append(job)
+        ai_pending = still_pending
+    if ai_pending:
+        names = "、".join(j["auction"]["security_name"] for j in ai_pending)
+        print(f"[WARN] 以下標的的多空整理最終仍未完成：{names}")
 
     try:
         model_summary["live_tracking"] = bid_model.record_predictions_and_score(auctions, history)

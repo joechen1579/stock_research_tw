@@ -2,8 +2,9 @@ name: 每日台股競拍爬蟲與自動寄信 (TWSE Daily Auction Digest)
 
 on:
   schedule:
-    # 每天台灣時間早上 08:30 自動執行 (UTC 00:30)
-    - cron: "30 0 * * *"
+    # 每天台灣時間清晨 05:17 自動執行 (UTC 前一日 21:17)。
+    # 刻意避開整點與 UTC 午夜：GitHub 排程在尖峰時段會延遲數小時（原本設 UTC 00:30，實際常拖到台灣下午才跑）
+    - cron: "17 21 * * *"
   workflow_dispatch:
     inputs:
       extra_recipients:
@@ -34,6 +35,8 @@ jobs:
       - name: 🔍 執行 TWSE 競拍股票爬蟲、偵測狀態變動與更新前端資料（排除可轉債）
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Gemini 忙碌時最多等待幾分鐘把多空整理補齊後才寄信；超過就照現有內容寄出
+          AI_MAX_WAIT_MINUTES: "90"
           DASHBOARD_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
           GMAIL_USER: ${{ secrets.GMAIL_USER || 'joechen1579@gmail.com' }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
