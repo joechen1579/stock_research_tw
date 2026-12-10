@@ -15,6 +15,7 @@ import math
 import os
 import re
 import ssl
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -2071,15 +2072,23 @@ def _call_gemini_summary(
         f"的最新新聞標題與片段，用繁體中文整理出 120~180 字的重點新聞摘要：\n\n"
         f"{news_text}"
     )
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 1024},
-    }
+    return _gemini_generate(prompt, api_key, max_tokens=1024, purpose="新聞摘要")
+
+
+def _gemini_generate(
+    prompt: str, api_key: str, max_tokens: int = 1024, json_mode: bool = False, purpose: str = "摘要"
+) -> Optional[str]:
+    """呼叫 Gemini 產生文字。模型不存在時自動改用可用的最新 flash 模型；失敗回傳 None。"""
+    gen_cfg: Dict[str, Any] = {"temperature": 0.2, "maxOutputTokens": max_tokens}
+    if json_mode:
+        gen_cfg["responseMimeType"] = "application/json"
+    payload = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen_cfg}
     if _GEMINI_MODEL_CACHE.get("disabled"):
         return None
     # 模型名稱可用環境變數 GEMINI_MODEL 指定；找不到（HTTP 404）時自動改用此金鑰可用的最新 flash 模型
     candidates = [_GEMINI_MODEL_CACHE.get("model") or os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest"]
-    for attempt in range(2):
+    discovered = False
+    for attempt in range(3):
         model = candidates[-1]
         try:
             result = _gemini_post(model, payload, api_key)
@@ -2091,7 +2100,8 @@ def _call_gemini_summary(
                     return text
             return None
         except urllib.error.HTTPError as e:
-            if e.code == 404 and attempt == 0:
+            if e.code == 404 and not discovered:
+                discovered = True
                 try:
                     found = _discover_gemini_flash_model(api_key)
                 except Exception as e2:
@@ -2101,14 +2111,281 @@ def _call_gemini_summary(
                     print(f"[INFO] Gemini 模型 {model} 不存在，改用 {found}")
                     candidates.append(found)
                     continue
-            print(f"[WARN] Gemini AI 摘要呼叫失敗（模型 {model}），自動切換為預設摘要: {e}")
+            if e.code == 429 and attempt < 2:
+                time.sleep(25)  # 免費額度的每分鐘次數上限：稍候重試
+                continue
+            print(f"[WARN] Gemini {purpose}呼叫失敗（模型 {model}）: {e}")
             if e.code in (400, 401, 403, 404):
                 _GEMINI_MODEL_CACHE["disabled"] = "1"  # 金鑰或模型問題：本次執行不再重複嘗試
             return None
         except Exception as e:
-            print(f"[WARN] Gemini AI 摘要呼叫失敗，自動切換為預設摘要: {e}")
+            print(f"[WARN] Gemini {purpose}呼叫失敗: {e}")
             return None
     return None
+
+
+# ---------------------------------------------------------------------------
+# 多空觀點整理：蒐集新聞、公開券商文章與討論區內容，交由 Gemini 分出多方/空方論點與目標價
+# ---------------------------------------------------------------------------
+BULL_BEAR_MAX_MATERIALS = 14
+BULL_BEAR_TEXT_LIMIT = 1400
+BULL_BEAR_FORUM_MAX_AGE_DAYS = 365
+
+
+def _fetch_article_text(url: str, limit: int = BULL_BEAR_TEXT_LIMIT) -> str:
+    """抓取文章內文（取長度足夠的 <p> 段落）；抓不到時回傳空字串。"""
+    if not url or "news.google.com" in url or "msn.com" in url:
+        return ""  # 這些網址需要執行 JavaScript 才有內文
+    try:
+        raw = _http_get(url, timeout=10)
+    except Exception:
+        return ""
+    page = raw.decode("utf-8", "ignore")
+    page = re.sub(r"<(script|style|noscript)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
+    paras = [_strip_html(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, flags=re.S | re.I)]
+    text = " ".join(p for p in paras if len(p) >= 25)
+    return text[:limit]
+
+
+def _fetch_bing_news(query: str, max_items: int = 8) -> List[Dict[str, str]]:
+    url = f"https://www.bing.com/news/search?q={urllib.parse.quote(query)}&format=rss&setlang=zh-tw&cc=TW"
+    out: List[Dict[str, str]] = []
+    try:
+        root = ET.fromstring(_http_get(url, timeout=12))
+    except Exception as e:
+        print(f"[WARN] Bing 新聞搜尋失敗: {e}")
+        return out
+    for item in root.findall(".//item")[:max_items]:
+        link = (item.findtext("link") or "").strip()
+        real = urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get("url", [link])[0]
+        source = ""
+        for child in item:
+            if child.tag.endswith("Source"):
+                source = (child.text or "").strip()
+        out.append({
+            "title": (item.findtext("title") or "").strip(),
+            "url": real,
+            "source": source or urllib.parse.urlparse(real).netloc,
+            "date": (item.findtext("pubDate") or "").strip()[:16],
+            "text": _strip_html(item.findtext("description") or ""),
+        })
+    return out
+
+
+def _fetch_cnyes_news(query: str, max_items: int = 6) -> List[Dict[str, str]]:
+    url = f"https://ess.api.cnyes.com/ess/api/v1/news/keyword?q={urllib.parse.quote(query)}&limit={max_items}&page=1"
+    out: List[Dict[str, str]] = []
+    try:
+        items = json.loads(_http_get(url, timeout=12).decode("utf-8")).get("data", {}).get("items", [])
+    except Exception as e:
+        print(f"[WARN] 鉅亨網新聞搜尋失敗: {e}")
+        return out
+    for it in items[:max_items]:
+        news_id = it.get("newsId")
+        if not news_id:
+            continue
+        ts = it.get("publishAt") or 0
+        out.append({
+            "title": html.unescape(re.sub(r"<[^>]+>", "", it.get("title", ""))).strip(),
+            "url": f"https://news.cnyes.com/news/id/{news_id}",
+            "source": "鉅亨網",
+            "date": datetime.datetime.fromtimestamp(ts, datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y/%m/%d") if ts else "",
+            "text": _strip_html(re.sub(r"</?mark>", "", it.get("summary", ""))),
+        })
+    return out
+
+
+def _fetch_ptt_posts(query: str, max_items: int = 3) -> List[Dict[str, str]]:
+    """PTT Stock 板搜尋；只取一年內的文章，內容含本文與推文（網友意見）。"""
+    out: List[Dict[str, str]] = []
+    try:
+        page = _http_get(f"https://www.ptt.cc/bbs/Stock/search?q={urllib.parse.quote(query)}", timeout=12).decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"[WARN] PTT 搜尋失敗: {e}")
+        return out
+    now_ts = datetime.datetime.now().timestamp()
+    for path, title in re.findall(r'<div class="title">\s*<a href="([^"]+)">\s*([^<]+?)\s*</a>', page, flags=re.S):
+        if len(out) >= max_items:
+            break
+        m = re.search(r"/M\.(\d+)\.", path)
+        post_ts = int(m.group(1)) if m else 0
+        if not post_ts or now_ts - post_ts > BULL_BEAR_FORUM_MAX_AGE_DAYS * 86400:
+            continue
+        try:
+            art = _http_get("https://www.ptt.cc" + path, timeout=10).decode("utf-8", "ignore")
+        except Exception:
+            continue
+        body_m = re.search(r'id="main-content"[^>]*>(.*?)<span class="f2">※ 發信站', art, flags=re.S)
+        body = re.sub(r'<div class="article-metaline.*?</div>\s*</div>', " ", body_m.group(1), flags=re.S) if body_m else ""
+        pushes = re.findall(r'push-tag">([^<]*)</span>.*?push-content">:?\s*([^<]*)<', art, flags=re.S)
+        push_text = "；".join(f"{tag.strip()}{txt.strip()}" for tag, txt in pushes[:25] if txt.strip())
+        text = (_strip_html(body)[:800] + (" ｜推文：" + push_text if push_text else ""))[:BULL_BEAR_TEXT_LIMIT]
+        out.append({
+            "title": html.unescape(title),
+            "url": "https://www.ptt.cc" + path,
+            "source": "PTT Stock 板",
+            "date": datetime.datetime.fromtimestamp(post_ts).strftime("%Y/%m/%d"),
+            "text": text,
+        })
+    return out
+
+
+def collect_bull_bear_materials(
+    auction: Dict[str, Any], news_items: List[Dict[str, str]], valuation: Dict[str, Any]
+) -> List[Dict[str, str]]:
+    """彙整各來源的文章作為多空整理素材。kind：新聞 / 券商文章 / 網友意見。"""
+    info = get_underlying_code_and_name(auction["security_name"], auction["security_code"])
+    base_name = info["base_name"] or auction["security_name"]
+    name_keys = [k for k in {auction["security_name"], base_name, info["base_code"]} if k]
+
+    def _relevant(m: Dict[str, str]) -> bool:
+        """確認素材真的在談這家公司。短名稱（如「科明」）容易誤中「昇達科明年」這類字串，需更嚴格。"""
+        blob = (m.get("title") or "") + " " + (m.get("text") or "")
+        code = info["base_code"]
+        if code and re.search(rf"(?<!\d){re.escape(code)}(?!\d)", blob):
+            return True
+        for name in {auction["security_name"], base_name}:
+            if not name:
+                continue
+            if len(name) >= 3:
+                if name in blob:
+                    return True
+            elif re.search(rf"(?<![\u4e00-\u9fff]){re.escape(name)}", blob):
+                return True  # 短名稱：前一個字不可是中文字
+        return False
+
+    sino: List[Dict[str, str]] = []
+    for a in ((valuation or {}).get("sinotrade") or {}).get("articles") or []:
+        sino.append({"kind": "券商文章", "title": a.get("title", ""), "url": a.get("url", ""),
+                     "source": a.get("source") or "永豐金證券", "date": "", "text": a.get("snippet", "") or ""})
+    raw: List[Dict[str, str]] = []
+    for n in _fetch_cnyes_news(base_name):
+        raw.append({"kind": "新聞", **n})
+    for n in _fetch_bing_news(f"{base_name} {info['base_code']}".strip()):
+        raw.append({"kind": "新聞", **n})
+    for n in news_items or []:
+        raw.append({"kind": "新聞", "title": n.get("title", ""), "url": n.get("url", ""),
+                    "source": n.get("source", ""), "date": (n.get("published_at") or "")[:10], "text": n.get("snippet", "") or ""})
+    forum = [{"kind": "網友意見", **p} for p in _fetch_ptt_posts(base_name)]
+
+    # 去除重複標題 → 補抓內文 → 過濾與本公司無關者
+    candidates: List[Dict[str, str]] = []
+    seen = set()
+    for m in raw + sino + forum:
+        title = (m.get("title") or "").strip()
+        norm = re.sub(r"\W+", "", re.split(r"[｜|]", title)[0])[:20]
+        if not title or not m.get("url") or norm in seen:
+            continue
+        seen.add(norm)
+        candidates.append(m)
+    fetched = 0
+    for m in candidates:
+        if m["kind"] != "網友意見" and len(m.get("text") or "") < 400 and fetched < 20:
+            fetched += 1
+            body = _fetch_article_text(m["url"])
+            if len(body) > len(m.get("text") or ""):
+                m["text"] = body
+    materials = [m for m in candidates if _relevant(m)]
+    # 保留討論區名額；其餘有內文者優先，同條件依來源順序（鉅亨 → Bing → Google 新聞 → 永豐）
+    forum_part = [m for m in materials if m["kind"] == "網友意見"][:3]
+    others = sorted((m for m in materials if m["kind"] != "網友意見"), key=lambda m: 0 if (m.get("text") or "") else 1)
+    return others[: BULL_BEAR_MAX_MATERIALS - len(forum_part)] + forum_part
+
+
+def _parse_bull_bear_response(text: str, materials: List[Dict[str, str]]) -> Optional[Dict[str, Any]]:
+    """解析並查核 Gemini 回傳：論點必須引用素材編號；目標價數字必須真的出現在該篇素材內文中。"""
+    m = re.search(r"\{.*\}", text or "", flags=re.S)
+    if not m:
+        return None
+    try:
+        data = json.loads(m.group(0))
+    except Exception:
+        return None
+
+    def _src(idx: Any) -> Optional[Dict[str, str]]:
+        try:
+            return materials[int(idx) - 1] if 1 <= int(idx) <= len(materials) else None
+        except (TypeError, ValueError):
+            return None
+
+    def _side(key: str) -> Dict[str, Any]:
+        side = data.get(key) or {}
+        points, targets = [], []
+        for p in side.get("points") or []:
+            src = _src(p.get("source_id"))
+            txt = str(p.get("text") or "").strip()
+            if src and txt:
+                points.append({"text": txt, "source": src["source"], "kind": src["kind"], "url": src["url"], "title": src["title"]})
+        for t in side.get("target_prices") or []:
+            src = _src(t.get("source_id"))
+            try:
+                price = float(str(t.get("price")).replace(",", ""))
+            except (TypeError, ValueError):
+                continue
+            if not src or price <= 0:
+                continue
+            blob = (src["title"] + " " + (src.get("text") or "")).replace(",", "")
+            forms = {f"{price:g}", f"{price:.1f}", f"{price:.2f}", str(int(price)) if price == int(price) else f"{price:g}"}
+            if not any(re.search(rf"(?<![\d.]){re.escape(f)}(?![\d])", blob) for f in forms):
+                continue  # 該數字不在來源內文中，視為模型自行編造，捨棄
+            targets.append({"price": price, "by": str(t.get("by") or "").strip(), "note": str(t.get("note") or "").strip(),
+                            "source": src["source"], "kind": src["kind"], "url": src["url"]})
+        return {"points": points[:6], "target_prices": targets[:4]}
+
+    return {"bull": _side("bull"), "bear": _side("bear")}
+
+
+def build_bull_bear_view(
+    auction: Dict[str, Any], materials: List[Dict[str, str]], gemini_api_key: Optional[str]
+) -> Dict[str, Any]:
+    """
+    整理多方與空方觀點。只整理來源中明確寫到的內容，找不到就如實回報查無，不自行推估。
+    status：ok / no_material / no_key / failed
+    """
+    kinds: Dict[str, int] = {}
+    for m in materials:
+        kinds[m["kind"]] = kinds.get(m["kind"], 0) + 1
+    result: Dict[str, Any] = {
+        "status": "ok",
+        "material_count": len(materials),
+        "material_kinds": kinds,
+        "bull": {"points": [], "target_prices": []},
+        "bear": {"points": [], "target_prices": []},
+    }
+    if not materials:
+        result["status"] = "no_material"
+        return result
+    if not gemini_api_key:
+        result["status"] = "no_key"
+        return result
+
+    listing = "\n\n".join(
+        f"[{i}]（{m['kind']}｜{m['source']}｜{m.get('date', '')}）{m['title']}\n{(m.get('text') or '（無內文，僅標題）')[:BULL_BEAR_TEXT_LIMIT]}"
+        for i, m in enumerate(materials, 1)
+    )
+    prompt = (
+        f"以下是關於台灣即將上市櫃並辦理競價拍賣的公司「{auction['security_name']}（{auction['security_code']}）」的 {len(materials)} 篇素材"
+        f"（競拍底價 {auction.get('min_price', '')} 元）。請整理素材中出現的「多方觀點」與「空方觀點」。\n"
+        "規則：\n"
+        "1. 只能整理素材中明確寫到的內容，不可自行推論、補充或加入素材以外的知識。\n"
+        "2. 每個論點都要標示出處的素材編號 source_id；一個論點一句話，30~60 字，繁體中文。\n"
+        "3. 多方：看好的理由（成長動能、訂單、獲利、產業趨勢等）。空方：看壞或風險（營收衰退、估值過高、競爭、客戶集中、股價下跌、質疑等）。\n"
+        "4. 目標價只收錄素材中明確寫出的「目標價 / 合理價 / 預期股價」數字，並註明是誰說的（by）。"
+        "競拍底價、承銷價、興櫃成交價都不是目標價，不要收錄。沒有就給空陣列。\n"
+        "5. 與這家公司無關的素材（例如只是名稱字串巧合、談的是別家公司）一律忽略。素材類別為「網友意見」者可信度較低，照樣整理但不要改寫成確定的事實。\n"
+        "6. 某一方完全沒有內容時給空陣列，不要勉強湊。每一方最多 5 個論點。\n"
+        "只輸出 JSON，格式：\n"
+        '{"bull":{"points":[{"text":"...","source_id":1}],"target_prices":[{"price":123.0,"by":"某券商","note":"依據","source_id":1}]},'
+        '"bear":{"points":[],"target_prices":[]}}\n\n'
+        f"素材：\n{listing}"
+    )
+    text = _gemini_generate(prompt, gemini_api_key, max_tokens=4096, json_mode=True, purpose="多空觀點整理")
+    parsed = _parse_bull_bear_response(text or "", materials)
+    if not parsed:
+        result["status"] = "failed"
+        return result
+    result.update(parsed)
+    return result
 
 
 def collect_active_auctions_with_news(
@@ -2197,6 +2474,15 @@ def collect_active_auctions_with_news(
         auction["summary_overview"] = summary_info["overview"]
         auction["summary_news_digest"] = summary_info["news_digest"]
         auction["summary_mode"] = summary_info["mode"]
+
+        # 6. 多空觀點整理（新聞＋公開券商文章＋討論區；只顯示，不納入目標價與報酬率計算）
+        try:
+            bb_materials = collect_bull_bear_materials(auction, news_items, valuation)
+            auction["bull_bear"] = build_bull_bear_view(auction, bb_materials, gemini_api_key)
+        except Exception as e:
+            print(f"[WARN] {auction['security_name']} 多空觀點整理失敗: {e}")
+            auction["bull_bear"] = {"status": "failed", "material_count": 0, "material_kinds": {},
+                                    "bull": {"points": [], "target_prices": []}, "bear": {"points": [], "target_prices": []}}
 
     try:
         model_summary["live_tracking"] = bid_model.record_predictions_and_score(auctions, history)

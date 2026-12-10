@@ -916,8 +916,7 @@
     function formatAiStrategySection(item, cardId) {
       const ai = item.ai_strategy || {};
       const tranches = Array.isArray(ai.tranches) ? ai.tranches : [];
-      const steps = Array.isArray(ai.reasoning_steps) ? ai.reasoning_steps : [];
-      if (tranches.length === 0 && steps.length === 0) return '';
+      if (tranches.length === 0) return '';
 
       const isAiExpanded = expandedAiCardIds.has(cardId);
       const totalLots = ai.total_lots || 0;
@@ -1051,45 +1050,72 @@
               </div>
             </div>
 
-            <!-- 2. 個股專屬 3 大核心 AI 觀點（怎麼看這產業？怎麼看這個股？為什麼這樣投？） -->
-            <div>
-              <div class="text-sm font-extrabold text-slate-900 mb-2.5 flex items-center justify-between">
-                <span>🧭 個股專屬 AI 深度觀點（通用競拍規則請見頁面頂端「分析大框架」）</span>
-              </div>
-              <div class="space-y-2.5">
-                ${steps.map(s => {
-                  const bulletList = Array.isArray(s.bullets) && s.bullets.length > 0
-                    ? s.bullets
-                    : (s.detail || '').split(/(?=【|①|②|③|④|⑤)/).map(x => x.trim()).filter(Boolean);
-                  const formattedBullets = bulletList.map(bLine => {
-                    const m = bLine.match(/^【([^】]+)】(.*)$/);
-                    if (m) {
-                      return `<li class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-2 py-1 border-b border-slate-200/60 last:border-b-0 last:pb-0">
-                        <span class="inline-block px-2 py-0.5 rounded bg-slate-200/80 text-slate-800 font-bold text-xs shrink-0">${m[1]}</span>
-                        <span class="text-slate-700 leading-relaxed">${m[2].trim()}</span>
-                      </li>`;
-                    }
-                    return `<li class="py-0.5 text-slate-700 leading-relaxed">• ${bLine}</li>`;
-                  }).join('');
-                  return `
-                  <div class="p-3.5 rounded-xl bg-slate-50/90 border border-slate-200/90 space-y-2">
-                    <div class="flex items-center gap-2 pb-1 border-b border-slate-200/80">
-                      <span class="px-2 py-0.5 rounded bg-slate-700 text-white font-extrabold text-xs tracking-wider shrink-0">
-                        ${s.step_num}
-                      </span>
-                      <span class="text-sm font-extrabold text-slate-900">${s.title}</span>
-                    </div>
-                    <ul class="space-y-1 text-sm pl-0.5">
-                      ${formattedBullets}
-                    </ul>
-                  </div>
-                `;
-                }).join('')}
-              </div>
-            </div>
+            <!-- 2. 多空觀點整理（新聞、公開券商文章、討論區；只整理來源中明確寫到的內容） -->
+            ${formatBullBearSection(item.bull_bear)}
           </div>
         </div>
       `;
+    }
+
+    function bbEscape(v) {
+      return String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function formatBullBearSection(bb) {
+      const heading = `<div class="text-sm font-extrabold text-slate-900 mb-2.5">⚖️ 多空觀點整理</div>`;
+      const notice = msg => `<div>${heading}<div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-600">${msg}</div></div>`;
+      if (!bb) return notice('這筆資料產生時尚未有多空整理，下次資料更新後顯示。');
+      if (bb.status === 'no_material') return notice('查無與這家公司相關的新聞、券商文章或討論。');
+      if (bb.status === 'no_key') return notice(`已蒐集 ${bb.material_count} 篇素材，但未設定 Gemini API Key，無法整理多空觀點。`);
+      if (bb.status === 'failed') return notice(`已蒐集 ${bb.material_count} 篇素材，但本次 AI 整理失敗，暫無法顯示多空觀點。`);
+
+      const srcLink = x => {
+        const safeUrl = /^https?:\/\//.test(x.url || '') ? bbEscape(x.url) : '#';
+        const forum = x.kind === '網友意見' ? '<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 text-[11px] font-bold mr-1">網友意見</span>' : '';
+        return `${forum}<a href="${safeUrl}" target="_blank" rel="noopener" class="text-xs text-indigo-600 hover:underline whitespace-nowrap">${bbEscape(x.source || '來源')} ↗</a>`;
+      };
+      const column = (side, title, emptyPoints, accent) => {
+        const targets = (side && side.target_prices) || [];
+        const points = (side && side.points) || [];
+        const targetHtml = targets.length > 0
+          ? targets.map(t => `
+              <li class="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5">
+                <span><strong class="text-base text-slate-900">${bbEscape(t.price)} 元</strong>
+                  <span class="text-slate-600">${bbEscape(t.by || '')}${t.note ? `（${bbEscape(t.note)}）` : ''}</span></span>
+                <span>${srcLink(t)}</span>
+              </li>`).join('')
+          : `<li class="text-slate-400">來源中查無明確目標價</li>`;
+        const pointHtml = points.length > 0
+          ? points.map(p => `
+              <li class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-x-3 gap-y-0.5 py-1.5 border-b border-slate-200/60 last:border-b-0">
+                <span class="text-slate-700 leading-relaxed min-w-0 break-words">${bbEscape(p.text)}</span>
+                <span class="shrink-0">${srcLink(p)}</span>
+              </li>`).join('')
+          : `<li class="text-slate-400 py-1.5">${emptyPoints}</li>`;
+        return `
+          <div class="rounded-xl bg-slate-50/90 border border-slate-200/90 border-t-4 ${accent} p-3.5 space-y-2.5 min-w-0">
+            <div class="text-sm font-extrabold text-slate-900">${title}</div>
+            <div>
+              <div class="text-xs font-bold text-slate-500 mb-1">目標價</div>
+              <ul class="space-y-1 text-sm">${targetHtml}</ul>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-slate-500 mb-0.5">觀點</div>
+              <ul class="text-sm">${pointHtml}</ul>
+            </div>
+          </div>`;
+      };
+      const kinds = bb.material_kinds || {};
+      const kindText = Object.keys(kinds).map(k => `${bbEscape(k)} ${kinds[k]} 篇`).join('、');
+      return `
+        <div>
+          ${heading}
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            ${column(bb.bull, '📈 多方觀點', '來源中查無多方觀點', 'border-t-rose-400')}
+            ${column(bb.bear, '📉 空方觀點', '來源中查無空方觀點', 'border-t-emerald-500')}
+          </div>
+          <div class="text-xs text-slate-500 mt-2">由 Gemini 整理自 ${bb.material_count} 篇素材（${kindText}）。只收錄來源中明確寫到的內容與目標價，不自行推估；不納入上方目標價與報酬率計算。</div>
+        </div>`;
     }
 
     function toggleCardDetail(cardId) {

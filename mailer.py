@@ -23,6 +23,71 @@ BASE_DIR = Path(__file__).resolve().parent
 CONFIG_JSON_PATH = BASE_DIR / "config.json"
 
 
+def _render_bull_bear_email(bb: Optional[Dict[str, Any]]) -> str:
+    """多空觀點整理（兩欄）：多方觀點與目標價、空方觀點與目標價。"""
+    title = '<div style="font-size:13px;font-weight:800;color:#0f172a;margin:10px 0 6px;">⚖️ 多空觀點整理</div>'
+
+    def _notice(msg: str) -> str:
+        return title + f'<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:9px 11px;font-size:13px;color:#475569;">{html.escape(msg)}</div>'
+
+    if not bb:
+        return ""
+    count = bb.get("material_count", 0)
+    status = bb.get("status")
+    if status == "no_material":
+        return _notice("查無與這家公司相關的新聞、券商文章或討論。")
+    if status == "no_key":
+        return _notice(f"已蒐集 {count} 篇素材，但未設定 Gemini API Key，無法整理多空觀點。")
+    if status == "failed":
+        return _notice(f"已蒐集 {count} 篇素材，但本次 AI 整理失敗，暫無法顯示多空觀點。")
+
+    def _src(x: Dict[str, Any]) -> str:
+        url = str(x.get("url") or "")
+        href = html.escape(url, quote=True) if url.startswith(("http://", "https://")) else "#"
+        tag = '<span style="background:#fef3c7;color:#92400e;font-size:10px;font-weight:700;padding:1px 5px;border-radius:4px;margin-right:4px;">網友意見</span>' if x.get("kind") == "網友意見" else ""
+        return f'{tag}<a href="{href}" style="font-size:11px;color:#4f46e5;text-decoration:none;white-space:nowrap;">{html.escape(str(x.get("source") or "來源"))} ↗</a>'
+
+    def _column(side: Optional[Dict[str, Any]], label: str, empty: str, color: str) -> str:
+        side = side or {}
+        targets = side.get("target_prices") or []
+        points = side.get("points") or []
+        if targets:
+            t_html = "".join(
+                f'<li style="margin-bottom:3px;"><strong style="color:#0f172a;">{html.escape(format(float(t.get("price") or 0), "g"))} 元</strong> '
+                f'{html.escape(str(t.get("by") or ""))} {_src(t)}</li>'
+                for t in targets
+            )
+        else:
+            t_html = '<li style="color:#94a3b8;">來源中查無明確目標價</li>'
+        if points:
+            p_html = "".join(
+                f'<li style="margin-bottom:5px;line-height:1.55;">{html.escape(str(p.get("text") or ""))} {_src(p)}</li>' for p in points
+            )
+        else:
+            p_html = f'<li style="color:#94a3b8;">{empty}</li>'
+        return f"""
+            <td valign="top" width="50%" style="padding:9px 11px;background:#f8fafc;border:1px solid #e2e8f0;border-top:3px solid {color};">
+                <div style="font-size:13px;font-weight:800;color:#0f172a;margin-bottom:5px;">{label}</div>
+                <div style="font-size:11px;font-weight:700;color:#64748b;">目標價</div>
+                <ul style="margin:2px 0 6px;padding-left:16px;font-size:13px;color:#334155;">{t_html}</ul>
+                <div style="font-size:11px;font-weight:700;color:#64748b;">觀點</div>
+                <ul style="margin:2px 0 0;padding-left:16px;font-size:13px;color:#334155;">{p_html}</ul>
+            </td>"""
+
+    kinds = bb.get("material_kinds") or {}
+    kind_text = "、".join(f"{html.escape(str(k))} {v} 篇" for k, v in kinds.items())
+    return f"""
+        {title}
+        <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:separate;border-spacing:4px 0;">
+            <tr>
+                {_column(bb.get("bull"), "📈 多方觀點", "來源中查無多方觀點", "#fb7185")}
+                {_column(bb.get("bear"), "📉 空方觀點", "來源中查無空方觀點", "#10b981")}
+            </tr>
+        </table>
+        <div style="font-size:11px;color:#64748b;margin-top:5px;">由 Gemini 整理自 {count} 篇素材（{kind_text}）。只收錄來源中明確寫到的內容與目標價，不自行推估；不納入目標價與報酬率計算。</div>
+    """
+
+
 def parse_email_list(raw: Union[str, List[str], None]) -> List[str]:
     """將字串（支援逗號、分號、空白或換行分隔）或陣列解析為去重後的 Email 清單"""
     if not raw:
@@ -276,9 +341,8 @@ def render_email_html(
             # AI 競拍分析歷程與 100 萬資金拆單投標策略 (Nested Toggle <details>)
             ai_strat = item.get("ai_strategy") or {}
             ai_tranches = ai_strat.get("tranches") or []
-            ai_steps = ai_strat.get("reasoning_steps") or []
             ai_strategy_html = ""
-            if ai_tranches or ai_steps:
+            if ai_tranches:
                 ai_heat = html.escape(ai_strat.get("heat_level", "⚡ 智能量化推演"))
                 ai_lots = ai_strat.get("total_lots", 0)
                 ai_settle = f"{int(ai_strat.get('total_settlement_twd', 0)):,}"
@@ -326,29 +390,7 @@ def render_email_html(
                         """
                     )
 
-                step_items_html = []
-                for s in ai_steps:
-                    s_num = html.escape(s.get("step_num", ""))
-                    s_title = html.escape(s.get("title", ""))
-                    s_bullets = s.get("bullets") or [s.get("detail", "")]
-                    bullet_lis = "".join(
-                        f'<li style="margin-bottom:4px;line-height:1.55;">{html.escape(b)}</li>'
-                        for b in s_bullets
-                        if b
-                    )
-                    step_items_html.append(
-                        f"""
-                        <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:9px 11px;margin-bottom:6px;">
-                            <div style="font-size:13px;font-weight:800;color:#1e293b;margin-bottom:4px;padding-bottom:3px;border-bottom:1px solid #e2e8f0;">
-                                <span style="background:#334155;color:#ffffff;font-size:10px;padding:2px 6px;border-radius:4px;margin-right:6px;">{s_num}</span>
-                                {s_title}
-                            </div>
-                            <ul style="margin:0;padding-left:18px;font-size:13px;color:#334155;">
-                                {bullet_lis}
-                            </ul>
-                        </div>
-                        """
-                    )
+                bull_bear_html = _render_bull_bear_email(item.get("bull_bear"))
 
                 ai_strategy_html = f"""
                 <details style="background:#f8fafc;border:2px solid #cbd5e1;border-radius:10px;margin-bottom:12px;overflow:hidden;">
@@ -401,7 +443,7 @@ def render_email_html(
                         <div style="font-size:13px;font-weight:800;color:#0f172a;margin-bottom:6px;">
                             🧭 AI 競拍定價與拆單思考推演歷程
                         </div>
-                        {"".join(step_items_html)}
+                        {bull_bear_html}
                     </div>
                 </details>
                 """
