@@ -2084,7 +2084,8 @@ def _gemini_generate(
         gen_cfg["responseMimeType"] = "application/json"
     payload = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen_cfg}
     if _GEMINI_MODEL_CACHE.get("disabled"):
-        return None
+        return None  # 沿用先前記下的 last_error
+    _GEMINI_MODEL_CACHE.pop("last_error", None)
     # 模型名稱可用環境變數 GEMINI_MODEL 指定；找不到（HTTP 404）時自動改用此金鑰可用的最新 flash 模型
     candidates = [_GEMINI_MODEL_CACHE.get("model") or os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest"]
     discovered = False
@@ -2098,6 +2099,9 @@ def _gemini_generate(
                 text = "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
                 if text:
                     return text
+            reasons = [str(c.get("finishReason", "")) for c in result.get("candidates", [])]
+            _GEMINI_MODEL_CACHE["last_error"] = f"模型 {model} 沒有回傳文字（{'、'.join(r for r in reasons if r) or '無候選內容'}）"
+            print(f"[WARN] Gemini {purpose}：{_GEMINI_MODEL_CACHE['last_error']}")
             return None
         except urllib.error.HTTPError as e:
             if e.code == 404 and not discovered:
@@ -2111,17 +2115,31 @@ def _gemini_generate(
                     print(f"[INFO] Gemini 模型 {model} 不存在，改用 {found}")
                     candidates.append(found)
                     continue
-            if e.code == 429 and attempt < 2:
+            detail = _gemini_error_detail(e)
+            if e.code == 429 and attempt < 2 and "per day" not in detail.lower() and "perday" not in detail.lower():
                 time.sleep(25)  # 免費額度的每分鐘次數上限：稍候重試
                 continue
-            print(f"[WARN] Gemini {purpose}呼叫失敗（模型 {model}）: {e}")
+            _GEMINI_MODEL_CACHE["last_error"] = f"HTTP {e.code}（模型 {model}）：{detail}"
+            print(f"[WARN] Gemini {purpose}呼叫失敗：{_GEMINI_MODEL_CACHE['last_error']}")
             if e.code in (400, 401, 403, 404):
                 _GEMINI_MODEL_CACHE["disabled"] = "1"  # 金鑰或模型問題：本次執行不再重複嘗試
             return None
         except Exception as e:
+            _GEMINI_MODEL_CACHE["last_error"] = f"連線失敗：{type(e).__name__}"
             print(f"[WARN] Gemini {purpose}呼叫失敗: {e}")
             return None
     return None
+
+
+def _gemini_error_detail(e: "urllib.error.HTTPError") -> str:
+    """取出 Gemini 回傳的錯誤說明（不含金鑰），用於紀錄與頁面顯示。"""
+    try:
+        body = e.read().decode("utf-8", "ignore")
+        msg = (json.loads(body).get("error") or {}).get("message") or body
+    except Exception:
+        msg = str(e.reason or "")
+    msg = re.sub(r"AIza[0-9A-Za-z_\-]{10,}", "[金鑰已隱藏]", str(msg))
+    return re.sub(r"\s+", " ", msg).strip()[:220]
 
 
 # ---------------------------------------------------------------------------
@@ -2383,6 +2401,7 @@ def build_bull_bear_view(
     parsed = _parse_bull_bear_response(text or "", materials)
     if not parsed:
         result["status"] = "failed"
+        result["error"] = _GEMINI_MODEL_CACHE.get("last_error") or ("Gemini 回傳的內容不是預期的格式" if text else "未取得回應")
         return result
     result.update(parsed)
     return result

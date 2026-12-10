@@ -39,7 +39,7 @@ def _render_bull_bear_email(bb: Optional[Dict[str, Any]]) -> str:
     if status == "no_key":
         return _notice(f"已蒐集 {count} 篇素材，但未設定 Gemini API Key，無法整理多空觀點。")
     if status == "failed":
-        return _notice(f"已蒐集 {count} 篇素材，但本次 AI 整理失敗，暫無法顯示多空觀點。")
+        return _notice(f"已蒐集 {count} 篇素材，但本次 AI 整理失敗，暫無法顯示多空觀點。" + (f"原因：{bb.get('error')}" if bb.get("error") else ""))
 
     def _src(x: Dict[str, Any]) -> str:
         url = str(x.get("url") or "")

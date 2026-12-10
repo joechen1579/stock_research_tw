@@ -1067,7 +1067,7 @@
       if (!bb) return notice('這筆資料產生時尚未有多空整理，下次資料更新後顯示。');
       if (bb.status === 'no_material') return notice('查無與這家公司相關的新聞、券商文章或討論。');
       if (bb.status === 'no_key') return notice(`已蒐集 ${bb.material_count} 篇素材，但未設定 Gemini API Key，無法整理多空觀點。`);
-      if (bb.status === 'failed') return notice(`已蒐集 ${bb.material_count} 篇素材，但本次 AI 整理失敗，暫無法顯示多空觀點。`);
+      if (bb.status === 'failed') return notice(`已蒐集 ${bb.material_count} 篇素材，但本次 AI 整理失敗，暫無法顯示多空觀點。${bb.error ? `<div class="text-xs text-slate-500 mt-1 break-words">原因：${bbEscape(bb.error)}</div>` : ''}`);
 
       const srcLink = x => {
         const safeUrl = /^https?:\/\//.test(x.url || '') ? bbEscape(x.url) : '#';
