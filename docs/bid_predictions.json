@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "predictions": {
   "6599_2026-12-17": {
    "name": "普達系統",
    "code": "6599",
    "open_date": "2026-12-17",
-   "predicted_on": "2026-12-10",
+   "predicted_on": "2026-12-11",
    "frozen": false,
    "floor_price": 20.9,
-   "predicted_lowest_win": 25.27,
+   "predicted_lowest_win": 25.23,
    "price_a": 25.32,
-   "price_b": 27.82,
-   "price_c": 31.02
+   "price_b": 27.52,
+   "price_c": 30.52
   },
   "7881_2026-12-17": {
    "name": "科明",
    "code": "7881",
    "open_date": "2026-12-17",
-   "predicted_on": "2026-12-10",
+   "predicted_on": "2026-12-11",
    "frozen": false,
    "floor_price": 38.46,
-   "predicted_lowest_win": 46.29,
+   "predicted_lowest_win": 46.25,
    "price_a": 46.32,
-   "price_b": 50.82,
-   "price_c": 56.82
+   "price_b": 50.32,
+   "price_c": 55.92
   },
   "7762_2026-12-17": {
    "name": "吉晟生",
    "code": "7762",
    "open_date": "2026-12-17",
-   "predicted_on": "2026-12-10",
+   "predicted_on": "2026-12-11",
    "frozen": false,
    "floor_price": 28.0,
-   "predicted_lowest_win": 30.27,
+   "predicted_lowest_win": 30.21,
    "price_a": 30.32,
-   "price_b": 33.22,
-   "price_c": 37.22
+   "price_b": 32.92,
+   "price_c": 36.52
   }
  }
 }

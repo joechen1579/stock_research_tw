@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "records": [
+  {
+   "key": "7874_2026-12-11",
+   "code": "7874",
+   "name": "禾碩康-KY",
+   "market": "集中交易市場",
+   "bid_start": "2026-12-07",
+   "open_date": "2026-12-11",
+   "listing_date": "2026-12-22",
+   "floor_price": 89.84,
+   "auction_lots": 2475.0,
+   "lowest_win": 90.0,
+   "highest_win": 152.0,
+   "avg_win": 96.13,
+   "underwriting_price": 96.13,
+   "qualified_bids": 310.0,
+   "qualified_lots": 5810.0,
+   "emerging_price": 0.0,
+   "news_count": 21,
+   "post_listing_avg": null
+  },
   {
    "key": "7901_2026-12-09",
    "code": "7901",
@@ -1980,26 +2000,6 @@
    "emerging_price": 320.51,
    "news_count": 8,
    "post_listing_avg": 207.67
-  },
-  {
-   "key": "7610_2025-08-29",
-   "code": "7610",
-   "name": "聯友金屬",
-   "market": "創新板",
-   "bid_start": "2025-08-25",
-   "open_date": "2025-08-29",
-   "listing_date": "2025-09-09",
-   "floor_price": 43.86,
-   "auction_lots": 4930.0,
-   "lowest_win": 88.52,
-   "highest_win": 170.0,
-   "avg_win": 104.0,
-   "underwriting_price": 50.0,
-   "qualified_bids": 2373.0,
-   "qualified_lots": 22971.0,
-   "emerging_price": 106.13,
-   "news_count": 13,
-   "post_listing_avg": 113.17
   }
  ]
 }
