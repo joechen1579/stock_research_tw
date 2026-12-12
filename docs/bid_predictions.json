@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "predictions": {
   "6599_2026-12-17": {
    "name": "普達系統",
    "code": "6599",
    "open_date": "2026-12-17",
-   "predicted_on": "2026-12-11",
+   "predicted_on": "2026-12-12",
    "frozen": false,
    "floor_price": 20.9,
    "predicted_lowest_win": 25.23,
@@ -17,7 +17,7 @@
    "name": "科明",
    "code": "7881",
    "open_date": "2026-12-17",
-   "predicted_on": "2026-12-11",
+   "predicted_on": "2026-12-12",
    "frozen": false,
    "floor_price": 38.46,
    "predicted_lowest_win": 46.25,
@@ -29,7 +29,7 @@
    "name": "吉晟生",
    "code": "7762",
    "open_date": "2026-12-17",
-   "predicted_on": "2026-12-11",
+   "predicted_on": "2026-12-12",
    "frozen": false,
    "floor_price": 28.0,
    "predicted_lowest_win": 30.21,
