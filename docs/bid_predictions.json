@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "predictions": {
   "6599_2026-12-17": {
    "name": "普達系統",
    "code": "6599",
    "open_date": "2026-12-17",
-   "predicted_on": "2026-12-14",
+   "predicted_on": "2026-12-15",
    "frozen": false,
    "floor_price": 20.9,
    "predicted_lowest_win": 25.23,
@@ -17,7 +17,7 @@
    "name": "科明",
    "code": "7881",
    "open_date": "2026-12-17",
-   "predicted_on": "2026-12-14",
+   "predicted_on": "2026-12-15",
    "frozen": false,
    "floor_price": 38.46,
    "predicted_lowest_win": 46.25,
@@ -29,13 +29,25 @@
    "name": "吉晟生",
    "code": "7762",
    "open_date": "2026-12-17",
-   "predicted_on": "2026-12-14",
+   "predicted_on": "2026-12-15",
    "frozen": false,
    "floor_price": 28.0,
    "predicted_lowest_win": 30.21,
    "price_a": 30.32,
    "price_b": 32.92,
    "price_c": 36.52
+  },
+  "7883_2026-12-23": {
+   "name": "饗賓",
+   "code": "7883",
+   "open_date": "2026-12-23",
+   "predicted_on": "2026-12-15",
+   "frozen": false,
+   "floor_price": 150.0,
+   "predicted_lowest_win": 174.02,
+   "price_a": 174.62,
+   "price_b": 189.62,
+   "price_c": 210.62
   }
  }
 }
