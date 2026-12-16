@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "predictions": {
   "6599_2026-12-17": {
    "name": "普達系統",
@@ -41,13 +41,13 @@
    "name": "饗賓",
    "code": "7883",
    "open_date": "2026-12-23",
-   "predicted_on": "2026-12-15",
+   "predicted_on": "2026-12-16",
    "frozen": false,
    "floor_price": 150.0,
-   "predicted_lowest_win": 174.02,
-   "price_a": 174.62,
-   "price_b": 189.62,
-   "price_c": 210.62
+   "predicted_lowest_win": 170.15,
+   "price_a": 170.62,
+   "price_b": 185.12,
+   "price_c": 205.62
   }
  }
 }
