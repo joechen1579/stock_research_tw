@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "predictions": {
   "6599_2026-12-17": {
    "name": "普達系統",
@@ -11,7 +11,12 @@
    "predicted_lowest_win": 25.23,
    "price_a": 25.32,
    "price_b": 27.52,
-   "price_c": 30.52
+   "price_c": 30.52,
+   "actual_lowest_win": 20.9,
+   "error_pct": 20.7,
+   "won_a": true,
+   "won_b": true,
+   "won_c": true
   },
   "7881_2026-12-17": {
    "name": "科明",
@@ -23,7 +28,12 @@
    "predicted_lowest_win": 46.25,
    "price_a": 46.32,
    "price_b": 50.32,
-   "price_c": 55.92
+   "price_c": 55.92,
+   "actual_lowest_win": 41.22,
+   "error_pct": 12.2,
+   "won_a": true,
+   "won_b": true,
+   "won_c": true
   },
   "7762_2026-12-17": {
    "name": "吉晟生",
@@ -35,19 +45,24 @@
    "predicted_lowest_win": 30.21,
    "price_a": 30.32,
    "price_b": 32.92,
-   "price_c": 36.52
+   "price_c": 36.52,
+   "actual_lowest_win": 34.0,
+   "error_pct": -11.1,
+   "won_a": false,
+   "won_b": false,
+   "won_c": true
   },
   "7883_2026-12-23": {
    "name": "饗賓",
    "code": "7883",
    "open_date": "2026-12-23",
-   "predicted_on": "2026-12-17",
+   "predicted_on": "2026-12-18",
    "frozen": false,
    "floor_price": 150.0,
-   "predicted_lowest_win": 170.15,
-   "price_a": 170.62,
-   "price_b": 185.12,
-   "price_c": 205.62
+   "predicted_lowest_win": 162.91,
+   "price_a": 163.12,
+   "price_b": 176.12,
+   "price_c": 195.62
   }
  }
 }
