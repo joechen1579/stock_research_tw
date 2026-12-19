@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18 08:36:25 (TST)",
-  "reference_date": "2026/12/18",
+  "updated_at": "2026-12-19 08:31:15 (TST)",
+  "reference_date": "2026/12/19",
   "source_url": "https://www.twse.com.tw/zh/announcement/auction.html",
   "stats": {
-    "total_active": 1,
+    "total_active": 2,
     "bidding_count": 1,
-    "upcoming_count": 0,
+    "upcoming_count": 1,
     "waiting_open_count": 0,
-    "ipo_stock_count": 1,
+    "ipo_stock_count": 2,
     "cb_count": 0
   },
   "auctions": [
@@ -35,8 +35,8 @@
       "total_award_amount": "0",
       "status_code": "bidding",
       "status_label": "投標進行中",
-      "days_left": 3,
-      "countdown_text": "距離截標還有 3 天",
+      "days_left": 2,
+      "countdown_text": "距離截標還有 2 天",
       "estimated_min_bid_value": 150000,
       "estimated_min_margin": 75400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -84,83 +84,79 @@
       },
       "news": [
         {
-          "title": "午盤精選／饗食天堂母公司饗賓今起競拍 每股底價150元",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kNDFKUUdOVlVvV0ZwaWsxSHlzU1NTdzZOc25WNnZSYXZENk1GQzQ5d0hmMjNxcU5mbE1qTkVyYzBjX2dWbU5oS20tcW9LWTB6T19xT1ZR?oc=5",
-          "source": "優分析 UAnalyze",
-          "published_at": "2026/12/17 13:01",
-          "sort_time": "2026-12-17T13:01:44+08:00",
+          "title": "漲價有理？》「放鳥」加重食材成本 饗賓先漲饗食天堂",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hZVJxcG1TZzZFRGkwY1l1SExJc1N4VHlrWjlfelRsSk8xZzFna3A3Vk5laE42NkNqV2VGSm5QTlJnaUxGWWVySnlLRkM1TlJtTWtXRWk1UlgydkRmWjBR0gFkQVVfeXFMTjEyN0ZPR0doQXVYMUJlMUZ0UXpuUFQ1NHRyN3R5cXd6V3dKMW5JandBdVBHVEgtTVp4SF9LWXpIYmUtR0JlMEg3ejNGWVdqQU16cWU0c3h4bUwtdzVQVWRJSldFdA?oc=5",
+          "source": "自由財經",
+          "published_at": "2026/12/19 07:00",
+          "sort_time": "2026-12-19T07:00:00+08:00",
           "snippet": ""
         },
         {
-          "title": "新股掛牌》饗賓預計2027年1月5日上市！12月17日起競拍、底價150元，申購價暫定192元 | 魏鑫陽 | 財經",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zX29ZaWJfZWludFEwY2lwUXF0TW5OUHQ2N2ZyWkxodW1lWXBGZDVHcUxtMlFpWGxiRzVfV2JHekRiblFOdWgwTlhoQ1NJQQ?oc=5",
-          "source": "風傳媒",
-          "published_at": "2026/12/16 22:15",
-          "sort_time": "2026-12-16T22:15:00+08:00",
-          "snippet": "風傳媒 饗賓旭集、饗饗、URBAN PARADISE 都開在信義商圈！高價吃到飽為何不怕自家品牌搶客？ 未來商務 饗食天堂輸在補餐、漢來卡在牛排？1.5 萬則評論看懂 2 品牌的強項與死穴 經理人 「吃到飽」霸主來了！饗賓抽中拼賺5.65萬 4檔抽籤股一次看 ETtoday財經雲 饗賓明年1/5掛牌 承銷價暫定192元 中央社 CNA 午盤精選／饗食天堂母公司饗賓今起競拍 每股底價150元 LINE TODAY 饗賓餐旅訂於1/5上市 明起競拍 底價為150元 Yahoo股市 饗賓明年1月5日上市 UDN 饗賓上市倒數！預計明年1月5日掛牌 這天起競拍、暫定每股192元 三立新聞"
-        },
-        {
-          "title": "饗賓1/5掛牌上市！吃到飽霸主挑戰200億元營收，旗下12個品牌如何聯手搶客？",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTWt6Y2VrT2ZhVmlmVUFFY0NtY3BDeWlERUdHekVqQnd3eUU1RE15WXlLakMzM2luSjM2SVpDN0NyWEJWb2Q1Uk5remx6bkdWVmxadGlERk9ReEpjYkpwUnQyWnd6WHFYQV82YnVLX2lMN2ZMcDMxX3BnWHlQelptMHB3MnJtUVZvQ2lEdzJIbHo?oc=5",
-          "source": "數位時代",
-          "published_at": "2026/12/16 16:00",
-          "sort_time": "2026-12-16T16:00:00+08:00",
+          "title": "桃園人賺翻！雞湯大叔5店「市民卡88折」饗賓貓將插旗華泰- 生活",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTeXNaYS1qTmlwZWJtbnJlbDREeGFVeEp4UGhzajQ3dWF1S0tvcWZvRTVBSndtNWVBWHB0MXRoeUR0N1FQVXJNS2NOMkhtSDhEd25SSjNyR1lUREluMTRR?oc=5",
+          "source": "工商時報",
+          "published_at": "2026/12/18 18:30",
+          "sort_time": "2026-12-18T18:30:00+08:00",
           "snippet": ""
         },
         {
-          "title": "饗賓明年1月5日上市！明起競拍底價150元 申購價暫定192元",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80NE9NZmJRZXZDdTNWbGJ6c0I2eUVWS3FtUU9xTXY4LUxmQkpPZ0pQSmpSZnRRekpnNUoyNEwtQkxhWF9USFVqZ1k5UmJsV2Nu0gFWQVVfeXFMT0lUcUdzQ2FqcmMzb3h1ckNwWEhZV0F5UVhhQVJuV3Iyc3RyempfYzNraFRnQlAzdEw1Vm9NQUZYZ1hrd1ptcGFQNTU1aXBsVVBfRl8zRnc?oc=5",
-          "source": "udn",
-          "published_at": "2026/12/16 10:14",
-          "sort_time": "2026-12-16T10:14:13+08:00",
+          "title": "饗賓旭集、饗饗、URBAN PARADISE 都開在信義商圈！高價吃到飽為何不怕自家品牌搶客？",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yUlc1bXFESWpxN3Q5NkhHSFlOS2hTVkREcjJhUDlMTU5wZDQ3Z1g1MjFfdTMwaEtYMEp1V21RYWxWQV9fTW0tM0xtU0ptcGF6VEFTRw?oc=5",
+          "source": "未來商務",
+          "published_at": "2026/12/17 11:00",
+          "sort_time": "2026-12-17T11:00:00+08:00",
+          "snippet": "未來商務 午盤精選／饗食天堂母公司饗賓今起競拍 每股底價150元 LINE TODAY 年底加菜金來了！3檔抽籤紅包有望賺破萬元 饗賓最高估賺4.7萬元 Yahoo股市"
+        },
+        {
+          "title": "饗賓明年1月5日上市",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzQTVqdFd4VE1zaVZ1UmhlQTRlRXZSeklvbGVMNG1STXpDVTZfYXlOZ1NoQmVqN1F3bWxucm8wQjBoNTBCRkVNdldXazhiN29EbDBSREt5U3dhQdIBX0FVX3lxTFBsbzgwdHg1Q3Zsc1Q5blhJMHVuXzdNcmFVcl8yMzBGa3pWRE1VVjh6VTQxbmhVR3Jud3d6U3NBRERXNFRXalJWZGMtSF9MS0Q0VE9Ta2pJLUJ1NU5BbXVz?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026/12/17 00:24",
+          "sort_time": "2026-12-17T00:24:32+08:00",
           "snippet": ""
         },
         {
-          "title": "吃到飽4千照樣一位難求！饗賓將上市，靠「這招」年收破百億－數位時代",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBNTRyTTNVRnVqVElrdFFPQXR6bXJqcnd3UUkteEhYeVBzNVRLMm1xX1lMTGJDdmNZMGhfWExtOTNHbFhZbGtZUjFsbEwxOHBhWDZ5OHhicy0tUDhtcXRxZlkyd3VsQQ?oc=5",
-          "source": "商業周刊",
-          "published_at": "2026/12/14 17:41",
-          "sort_time": "2026-12-14T17:41:16+08:00",
-          "snippet": ""
+          "title": "「吃到飽」霸主來了！饗賓抽中拼賺5.65萬　4檔抽籤股一次看",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zUVVYZE9abk92V3p5RktXRHpuaEhLWXlYWkFRR2ZhdzVTM293eDN4eXk4LUhsRmZMQjEzS0VoQzFnUnE3b3NjNjdJcTROUFN5Q1HSAVBBVV95cUxNQ3BYTjVrZFdoV3NONkh5dURQX1VCY3ZjOG1EdkpyUEpCcXVUdllrOWlQeV9kYlA3cWxCbUR4S251QTVpZ2d2WXdOY2JDWnJlZA?oc=5",
+          "source": "ETtoday財經雲",
+          "published_at": "2026/12/16 06:00",
+          "sort_time": "2026-12-16T06:00:00+08:00",
+          "snippet": "「吃到飽」霸主來了！饗賓抽中拼賺5.65萬 4檔抽籤股一次看"
         }
       ],
       "valuation": {
         "min_price": 150.0,
-        "market_price": 242.5,
+        "market_price": 246.5,
         "market_price_source": "Yahoo股市 (7883.TWO)",
-        "spread_to_min_pct": 61.7,
-        "estimated_underwriting_price": 192.0,
-        "underwriting_price_is_exact": true,
+        "spread_to_min_pct": 64.3,
+        "estimated_underwriting_price": 177.0,
+        "underwriting_price_is_exact": false,
         "annualized_eps_label": "15.16 元（近四季累計實際 EPS）",
-        "pe_range_label": "12.1x ~ 17.4x",
-        "pe_fair_low": 183.4,
+        "pe_range_label": "12.0x ~ 17.5x",
+        "pe_fair_low": 181.9,
         "pe_fair_mid": 204.7,
-        "pe_fair_high": 263.8,
+        "pe_fair_high": 265.3,
         "consensus_low": 192.0,
-        "consensus_mid": 207.8,
-        "consensus_high": 242.5,
+        "consensus_mid": 214.4,
+        "consensus_high": 246.5,
         "has_target": true,
         "target_basis": "興櫃/二級市場最新市價",
         "target_sources": [
           {
             "label": "興櫃/二級市場市價",
-            "price": 242.5
+            "price": 246.5
           },
           {
             "label": "同業本益比合理價中位數",
             "price": 204.7
           },
           {
-            "label": "新聞報導之暫定承銷價",
-            "price": 192.0
-          },
-          {
             "label": "永豐報告目標價",
             "price": 192.0
           }
         ],
-        "suggested_bid_low": 206.1,
-        "suggested_bid_high": 223.1,
+        "suggested_bid_low": 209.5,
+        "suggested_bid_high": 226.8,
         "factset": {
           "has_factset": false,
           "target_mean": 0.0,
@@ -207,10 +203,10 @@
               "published_at": "Sun, 13 Dec 2026"
             },
             {
-              "title": "7883饗賓整股現價242.5｜豐雲學堂 2026 年 12 月 15 日 - 永豐金證券",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xRmlfY3llMWlZakpPRklyY2E3aWVIdXczRkNXWHBCLXJkaWd2VUdKTjloSzUyMV9IbFVvb09FeGtkSGxhRnBNNGlrT0FpS2tfSmZZRmdqQi1qeU5T?oc=5",
+              "title": "最新3檔股票抽籤出爐！吃到飽龍頭饗賓（7883）抽中價差達5.4萬，AI伺服器神達(3706)、貴金屬回收金益鼎(8390)申購時程與基本面報你知｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxObTlPQVZlcVpwTnlsTWxaV1ZVek1tMF9Wblh2WEt1UEhDbkFnZVNzQVBHdWhCYmJBTWRkWVJPWFFncTJycjdHSW9jb2owZzYtOFBKZU5tWnFTZ0NQbUxFMjdfVFlUTFhIZTV6cDZBQmg1RC03SXFRV1J1V3RYOVBOaEdwQVczbGQ5QXhRLWRhVUxuRHNmbk5wZ0xCU1h1S0tyY0VvSWw4WGIyMWtFbk5FTUJZb2w5S2lYd1diakVTOFN1em1zWU02NjBmRWMycllDdTJqMVBGQXRxLTZVSDFMSzZTT005Z3E2ek9veGRhX2s4YkdWLVRZbGctMkk0UFlIc3ljdTFxRlZIai1GRU43QzdOdGhIbGxqN0lhbGZrb3dVaGVGMjZBNWJyeXhvbnlzUnMxTHppZ2xDUkdsTnZLUkR0cTlKRXZmRllCbUpMclM1dTV4bzE4Sml3QTFiRVBRU1ZDZm5DQWpqUGxzSHZVOTNpNkZiVUpsTEZCYl9sX0RJTUs3TThHSXdEMC1RRHZWUmlmRXN5MHY2ZFEzLUppODhwc0gzRFZubjJMcWR3eTN6TldVeGdodzRYYzRjbFptUnNQeHVnenU4VjdaRVdHcXZWa3lHd0NLRmp3dDdEcGZUdmV3UXBzbXRwb0NDTElhelI3ekUzTnQwZS12UWxLQTlmMllNeHlTam51SllBSzk4ZTY2RUlOV1EwZ0d2ZlhaUkxKOWlDWEVuZDFBUndLR2lVb0JfRFJOMm94NnVGQzhudEhxVGpqVmQtNGZZM1VfUWlOcVFtMXR5UTE1Q3ZuR0djdTRXUVNzVEZkakt2eXlSaUdMYjlUVDdXdnhGdjZVOXUyRG40SmlJQldZdjVJYllqVFNXb05XOVIxb3UxUG9VaW9vbDF5QUdzNE9sb25MUFozQUE3V21OaXBaeEdQcGNYRllFX1VKdDNCdGstd1RodU9vRzl0ZlhFNnVmdFRyTGszOGt5V096SHRfZjJmN2F1ZzExRzhQclE?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
-              "published_at": "Tue, 31 Mar 2026"
+              "published_at": "Fri, 18 Dec 2026"
             }
           ],
           "extracted_targets": [
@@ -219,35 +215,35 @@
         },
         "sector_macro": {
           "sector_name": "觀光餐旅",
-          "data_date": "1151217",
+          "data_date": "1151218",
           "has_peers": true,
           "peer_count": 8,
           "peer_basis": "官方產業別「觀光餐旅」（同 Goodinfo 產業別）＋ 產業價值鏈「食品 > 餐飲連鎖」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）",
           "peer_note": "",
-          "pe_low": 12.1,
+          "pe_low": 12.0,
           "pe_mid": 13.5,
-          "pe_high": 17.4,
-          "avg_pe": 15.8,
+          "pe_high": 17.5,
+          "avg_pe": 15.6,
           "median_pe": 13.5,
-          "avg_pb": 2.24,
-          "avg_yield": 5.87,
+          "avg_pb": 2.22,
+          "avg_yield": 5.9,
           "sampled_peers": [
-            "三商餐飲(7705) PE 11.1x / PB 1.14x",
-            "新天地(8940) PE 17.2x / PB 1.10x",
-            "八方雲集(2753) PE 12.9x / PB 3.28x",
-            "揚秦(2755) PE 14.1x / PB 3.15x",
-            "亞洲藏壽司(2754) PE 12.2x / PB 1.25x",
-            "六角(2732) PE 18.2x / PB 1.57x",
-            "王品(2727) PE 12.0x / PB 4.06x",
-            "瓦城(2729) PE 29.1x / PB 2.33x"
+            "三商餐飲(7705) PE 11.2x / PB 1.14x",
+            "新天地(8940) PE 17.2x / PB 1.11x",
+            "八方雲集(2753) PE 13.0x / PB 3.32x",
+            "揚秦(2755) PE 13.9x / PB 3.11x",
+            "亞洲藏壽司(2754) PE 11.7x / PB 1.21x",
+            "六角(2732) PE 18.3x / PB 1.58x",
+            "王品(2727) PE 12.2x / PB 4.12x",
+            "瓦城(2729) PE 27.5x / PB 2.20x"
           ],
           "cycle_note": "本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。"
         },
         "methodology_lines": [
-          "【MOPS 承銷報告定價依據】主辦承銷商（元大）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 150.0 元，推估暫定公開申購承銷價約 192.0 元。",
-          "【二級市場/興櫃即時比價】目前市場參考價為 242.5 元（較競拍底價 150.0 元溢價 +61.7%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 206.1 ～ 223.1 元）。",
-          "【同業本益比估值模型】以滾動年化 EPS 15.16 元（近四季累計實際 EPS） × 同業本益比區間（12.1x～17.4x，中位數 13.5x）推算，基本面合理價值區間約 183.4 ～ 263.8 元（中位數 204.7 元）。",
-          "【同業本益比（證交所/櫃買官方數據）】同業選取依據：官方產業別「觀光餐旅」（同 Goodinfo 產業別）＋ 產業價值鏈「食品 > 餐飲連鎖」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。採樣同業：三商餐飲(7705) PE 11.1x / PB 1.14x、新天地(8940) PE 17.2x / PB 1.10x、八方雲集(2753) PE 12.9x / PB 3.28x、揚秦(2755) PE 14.1x / PB 3.15x、亞洲藏壽司(2754) PE 12.2x / PB 1.25x、六角(2732) PE 18.2x / PB 1.57x、王品(2727) PE 12.0x / PB 4.06x、瓦城(2729) PE 29.1x / PB 2.33x（平均 PE 15.8x、中位數 PE 13.5x、平均 PB 2.24x、平均殖利率 5.87%）。",
+          "【MOPS 承銷報告定價依據】主辦承銷商（元大）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 150.0 元，推估暫定公開申購承銷價約 177.0 元。",
+          "【二級市場/興櫃即時比價】目前市場參考價為 246.5 元（較競拍底價 150.0 元溢價 +64.3%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 209.5 ～ 226.8 元）。",
+          "【同業本益比估值模型】以滾動年化 EPS 15.16 元（近四季累計實際 EPS） × 同業本益比區間（12.0x～17.5x，中位數 13.5x）推算，基本面合理價值區間約 181.9 ～ 265.3 元（中位數 204.7 元）。",
+          "【同業本益比（證交所/櫃買官方數據）】同業選取依據：官方產業別「觀光餐旅」（同 Goodinfo 產業別）＋ 產業價值鏈「食品 > 餐飲連鎖」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。採樣同業：三商餐飲(7705) PE 11.2x / PB 1.14x、新天地(8940) PE 17.2x / PB 1.11x、八方雲集(2753) PE 13.0x / PB 3.32x、揚秦(2755) PE 13.9x / PB 3.11x、亞洲藏壽司(2754) PE 11.7x / PB 1.21x、六角(2732) PE 18.3x / PB 1.58x、王品(2727) PE 12.2x / PB 4.12x、瓦城(2729) PE 27.5x / PB 2.20x（平均 PE 15.6x、中位數 PE 13.5x、平均 PB 2.22x、平均殖利率 5.90%）。",
           "【產業景氣】本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
           "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告，並從報告中萃取出參考定價：192.0 元（已納入上方共識價格計算）。"
         ]
@@ -259,7 +255,7 @@
         "predicted_low_band": 150.0,
         "predicted_high_band": 195.22,
         "emerging_price": 240.07,
-        "news_count": 85,
+        "news_count": 90,
         "tiers": {
           "A": {
             "price": 163.12,
@@ -279,19 +275,19 @@
         "budget_twd": 1000000,
         "heat_level": "⚡ 中高熱度攻守兼備型",
         "heat_score": 69,
-        "target_ref_price": 242.5,
-        "target_ref_label": "興櫃/二級市場最新市價 242.5 元",
+        "target_ref_price": 246.5,
+        "target_ref_label": "興櫃/二級市場最新市價 246.5 元",
         "has_target": true,
         "target_basis": "興櫃/二級市場最新市價",
-        "hard_cap_price": 223.1,
-        "hard_cap_with_fee": 233.14,
+        "hard_cap_price": 226.8,
+        "hard_cap_with_fee": 237.01,
         "total_lots": 5,
         "weighted_avg_bid": 178.72,
         "weighted_all_in_cost": 187.0,
         "total_initial_margin_twd": 448000,
         "total_settlement_twd": 935012,
-        "total_est_profit_twd": 272153,
-        "total_roi_pct": 29.1,
+        "total_est_profit_twd": 292065,
+        "total_roi_pct": 31.2,
         "tranches": [
           {
             "tranche_name": "A 單【貼近最低得標價】",
@@ -303,10 +299,10 @@
             "win_fee_twd": 15081,
             "initial_margin_twd": 163520,
             "settlement_twd": 341321,
-            "est_net_profit_twd": 141545,
-            "est_roi_pct": 41.5,
+            "est_net_profit_twd": 149510,
+            "est_roi_pct": 43.8,
             "win_prob_pct": 66.0,
-            "expected_roi_pct": 27.4
+            "expected_roi_pct": 28.9
           },
           {
             "tranche_name": "B 單【中庸】",
@@ -318,10 +314,10 @@
             "win_fee_twd": 8325,
             "initial_margin_twd": 88460,
             "settlement_twd": 184445,
-            "est_net_profit_twd": 56988,
-            "est_roi_pct": 30.9,
+            "est_net_profit_twd": 60970,
+            "est_roi_pct": 33.1,
             "win_prob_pct": 75.0,
-            "expected_roi_pct": 23.2
+            "expected_roi_pct": 24.8
           },
           {
             "tranche_name": "C 單【確定得標】",
@@ -333,10 +329,10 @@
             "win_fee_twd": 18006,
             "initial_margin_twd": 196020,
             "settlement_twd": 409246,
-            "est_net_profit_twd": 73620,
-            "est_roi_pct": 18.0,
+            "est_net_profit_twd": 81585,
+            "est_roi_pct": 19.9,
             "win_prob_pct": 89.0,
-            "expected_roi_pct": 16.0
+            "expected_roi_pct": 17.7
           }
         ],
         "reasoning_steps": [
@@ -345,9 +341,9 @@
             "title": "怎麼看這產業？（觀光餐旅（餐飲連鎖） 景氣位階 ＆ 同業估值對標）",
             "bullets": [
               "【產業分類與景氣位階】隸屬於「觀光餐旅（餐飲連鎖）」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
-              "【同業估值對標】依官方產業別「觀光餐旅」（同 Goodinfo 產業別）＋ 產業價值鏈「食品 > 餐飲連鎖」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：三商餐飲(7705) PE 11.1x / PB 1.14x、新天地(8940) PE 17.2x / PB 1.10x、八方雲集(2753) PE 12.9x / PB 3.28x、揚秦(2755) PE 14.1x / PB 3.15x 等 8 家（平均本益比 15.8x、中位數 13.5x、平均股價淨值比 2.24x）。"
+              "【同業估值對標】依官方產業別「觀光餐旅」（同 Goodinfo 產業別）＋ 產業價值鏈「食品 > 餐飲連鎖」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：三商餐飲(7705) PE 11.2x / PB 1.14x、新天地(8940) PE 17.2x / PB 1.11x、八方雲集(2753) PE 13.0x / PB 3.32x、揚秦(2755) PE 13.9x / PB 3.11x 等 8 家（平均本益比 15.6x、中位數 13.5x、平均股價淨值比 2.22x）。"
             ],
-            "detail": "【產業分類與景氣位階】隸屬於「觀光餐旅（餐飲連鎖）」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。 【同業估值對標】依官方產業別「觀光餐旅」（同 Goodinfo 產業別）＋ 產業價值鏈「食品 > 餐飲連鎖」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：三商餐飲(7705) PE 11.1x / PB 1.14x、新天地(8940) PE 17.2x / PB 1.10x、八方雲集(2753) PE 12.9x / PB 3.28x、揚秦(2755) PE 14.1x / PB 3.15x 等 8 家（平均本益比 15.8x、中位數 13.5x、平均股價淨值比 2.24x）。"
+            "detail": "【產業分類與景氣位階】隸屬於「觀光餐旅（餐飲連鎖）」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。 【同業估值對標】依官方產業別「觀光餐旅」（同 Goodinfo 產業別）＋ 產業價值鏈「食品 > 餐飲連鎖」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）。對標同業：三商餐飲(7705) PE 11.2x / PB 1.14x、新天地(8940) PE 17.2x / PB 1.11x、八方雲集(2753) PE 13.0x / PB 3.32x、揚秦(2755) PE 13.9x / PB 3.11x 等 8 家（平均本益比 15.6x、中位數 13.5x、平均股價淨值比 2.22x）。"
           },
           {
             "step_num": "觀點 2",
@@ -355,20 +351,20 @@
             "bullets": [
               "【主要業務定位】餐館業。",
               "【營收與獲利體質】營收維持穩健雙位數成長（單月年增 10.07%、累計年增 20.35%）；高毛利護城河（毛利率 40.37%、營益率 7.47%）；競拍釋出總張數達 4,256 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 40.37%、營益率 7.47%、近期累計 EPS 15.16 元 (近4季累計)。",
-              "【近期營運催化劑】午盤精選／饗食天堂母公司饗賓今起競拍 每股底價150元；新股掛牌》饗賓預計2027年1月5日上市！12月17日起競拍、底價150元，申購價暫定192元 | 魏鑫陽 | 財經。"
+              "【近期營運催化劑】漲價有理？》「放鳥」加重食材成本 饗賓先漲饗食天堂；桃園人賺翻！雞湯大叔5店「市民卡88折」饗賓貓將插旗華泰- 生活。"
             ],
-            "detail": "【主要業務定位】餐館業。 【營收與獲利體質】營收維持穩健雙位數成長（單月年增 10.07%、累計年增 20.35%）；高毛利護城河（毛利率 40.37%、營益率 7.47%）；競拍釋出總張數達 4,256 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 40.37%、營益率 7.47%、近期累計 EPS 15.16 元 (近4季累計)。 【近期營運催化劑】午盤精選／饗食天堂母公司饗賓今起競拍 每股底價150元；新股掛牌》饗賓預計2027年1月5日上市！12月17日起競拍、底價150元，申購價暫定192元 | 魏鑫陽 | 財經。"
+            "detail": "【主要業務定位】餐館業。 【營收與獲利體質】營收維持穩健雙位數成長（單月年增 10.07%、累計年增 20.35%）；高毛利護城河（毛利率 40.37%、營益率 7.47%）；競拍釋出總張數達 4,256 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 40.37%、營益率 7.47%、近期累計 EPS 15.16 元 (近4季累計)。 【近期營運催化劑】漲價有理？》「放鳥」加重食材成本 饗賓先漲饗食天堂；桃園人賺翻！雞湯大叔5店「市民卡88折」饗賓貓將插旗華泰- 生活。"
           },
           {
             "step_num": "觀點 3",
             "title": "為什麼這樣投？（定價安全邊際 ＆ 5 張百萬資金配置理由）",
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。",
-              "【個股定價錨點與安全邊際】競拍底價 150.0 元 ｜ 暫定承銷價 192.0 元 ｜ 同業 PE 合理估值中位數 204.7 元 ｜ 對比興櫃/二級市場最新市價 242.5 元（較底價溢價 +61.7%），本檔最高出價防線（Hard Cap）設於 223.1 元（含費成本 233.14 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 162.91 元（八成落在 150.0～195.22 元）。依據：投標前興櫃均價 240.07 元、競拍 4,256 張、近 20 檔市場冷熱校正 -7.5%；投標前 30 天新聞 85 篇（回測顯示加入後誤差未下降，本次未採用）。",
-              "【100 萬預算配置結論】最適投標總張數【5 張】（A單 163.12 元 ／ B單 176.12 元 ／ C單 195.62 元），加權含費總成本 187.0 元/股，預估潛在總淨利 NT$ +272,153 元（淨報酬率 +29.1%）。"
+              "【個股定價錨點與安全邊際】競拍底價 150.0 元 ｜ 暫定承銷價 177.0 元 ｜ 同業 PE 合理估值中位數 204.7 元 ｜ 對比興櫃/二級市場最新市價 246.5 元（較底價溢價 +64.3%），本檔最高出價防線（Hard Cap）設於 226.8 元（含費成本 237.01 元/股）。",
+              "【最低得標價預測】回測模型預測最低得標價約 162.91 元（八成落在 150.0～195.22 元）。依據：投標前興櫃均價 240.07 元、競拍 4,256 張、近 20 檔市場冷熱校正 -7.5%；投標前 30 天新聞 90 篇（回測顯示加入後誤差未下降，本次未採用）。",
+              "【100 萬預算配置結論】最適投標總張數【5 張】（A單 163.12 元 ／ B單 176.12 元 ／ C單 195.62 元），加權含費總成本 187.0 元/股，預估潛在總淨利 NT$ +292,065 元（淨報酬率 +31.2%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 150.0 元 ｜ 暫定承銷價 192.0 元 ｜ 同業 PE 合理估值中位數 204.7 元 ｜ 對比興櫃/二級市場最新市價 242.5 元（較底價溢價 +61.7%），本檔最高出價防線（Hard Cap）設於 223.1 元（含費成本 233.14 元/股）。 【最低得標價預測】回測模型預測最低得標價約 162.91 元（八成落在 150.0～195.22 元）。依據：投標前興櫃均價 240.07 元、競拍 4,256 張、近 20 檔市場冷熱校正 -7.5%；投標前 30 天新聞 85 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【5 張】（A單 163.12 元 ／ B單 176.12 元 ／ C單 195.62 元），加權含費總成本 187.0 元/股，預估潛在總淨利 NT$ +272,153 元（淨報酬率 +29.1%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「⚡ 中高熱度攻守兼備型」—— 基本面穩健且籌碼供給適中，建議採取「中樞主力＋低接狙擊」雙軌配置，兼顧得標率與超額價差。 【個股定價錨點與安全邊際】競拍底價 150.0 元 ｜ 暫定承銷價 177.0 元 ｜ 同業 PE 合理估值中位數 204.7 元 ｜ 對比興櫃/二級市場最新市價 246.5 元（較底價溢價 +64.3%），本檔最高出價防線（Hard Cap）設於 226.8 元（含費成本 237.01 元/股）。 【最低得標價預測】回測模型預測最低得標價約 162.91 元（八成落在 150.0～195.22 元）。依據：投標前興櫃均價 240.07 元、競拍 4,256 張、近 20 檔市場冷熱校正 -7.5%；投標前 30 天新聞 90 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【5 張】（A單 163.12 元 ／ B單 176.12 元 ／ C單 195.62 元），加權含費總成本 187.0 元/股，預估潛在總淨利 NT$ +292,065 元（淨報酬率 +31.2%）。"
           }
         ],
         "pricing_method": "backtest_model",
@@ -379,7 +375,7 @@
           "predicted_low_band": 150.0,
           "predicted_high_band": 195.22,
           "emerging_price": 240.07,
-          "news_count": 85,
+          "news_count": 90,
           "tiers": {
             "A": {
               "price": 163.12,
@@ -398,8 +394,8 @@
       },
       "bull_bear": {
         "status": "ok",
-        "material_sig": "f8292ccf0570188e",
-        "generated_on": "2026-12-18",
+        "material_sig": "25dc17b86b13303b",
+        "generated_on": "2026-12-19",
         "material_count": 14,
         "material_kinds": {
           "新聞": 11,
@@ -408,39 +404,39 @@
         "bull": {
           "points": [
             {
-              "text": "饗賓今年前三季稅後純益達7.47億元超越去年全年，每股純益達12.35元。",
+              "text": "饗賓今年前三季稅後純益已超越去年全年，每股純益達12.35元，展現規模轉化為獲利的能力。",
               "source": "鉅亨網",
               "kind": "新聞",
               "url": "https://news.cnyes.com/news/id/6694953",
               "title": "饗賓餐旅訂於1/5上市 明起競拍 底價為150元"
             },
             {
-              "text": "集團營收連續三年破百億，前三季稅後純益率提升至7.13%，獲利增速超越營收。",
-              "source": "工商時報",
-              "kind": "新聞",
-              "url": "https://www.ctee.com.tw/news/20261216700737-430201",
-              "title": "饗賓明年1月掛牌上市！22日起公開申購 承銷價暫定192元"
-            },
-            {
-              "text": "看好全台新商場商機，計畫明年新開逾20家分店，總店數將拓展至126家以上。",
+              "text": "公司擁有12大餐飲品牌與全台106家分店，並透過差異化品牌定位滿足多元聚餐情境需求。",
               "source": "鉅亨網",
               "kind": "新聞",
-              "url": "https://news.cnyes.com/news/id/6685126",
-              "title": "饗賓餐旅1月轉上市 設定「世界級精品餐飲集團」願景"
+              "url": "https://news.cnyes.com/news/id/6694953",
+              "title": "饗賓餐旅訂於1/5上市 明起競拍 底價為150元"
             },
             {
-              "text": "會員人數突破385萬且貢獻逾75%營收，嘉義食材運籌中心一期預計明年全面運轉。",
+              "text": "隨著全台新商場陸續開幕，饗賓預計明年新開逾20家分店，總店數將突破126家以上。",
               "source": "鉅亨網",
               "kind": "新聞",
-              "url": "https://news.cnyes.com/news/id/6685126",
-              "title": "饗賓餐旅1月轉上市 設定「世界級精品餐飲集團」願景"
+              "url": "https://news.cnyes.com/news/id/6694953",
+              "title": "饗賓餐旅訂於1/5上市 明起競拍 底價為150元"
             },
             {
-              "text": "旭集進駐台中大遠百拓展中台灣版圖，單店年營收上看5.5億元並躍居集團店后。",
-              "source": "鉅亨網",
+              "text": "饗賓前11月合併營收達127.12億元且年增20.35%，連續三年突破百億元規模。",
+              "source": "經濟日報",
               "kind": "新聞",
-              "url": "https://news.cnyes.com/news/id/6526865",
-              "title": "癌油事件不影響 饗賓如期開台中首家旭集 樂估單店年營收破5億元"
+              "url": "https://money.udn.com/money/story/11074/9942914",
+              "title": "饗賓明年1月5日上市！明起競拍底價150元 申購價暫定192元"
+            },
+            {
+              "text": "旗下品牌共享供應鏈與IT管理系統等資源，透過平台化經營持續提升整體營運效率。",
+              "source": "MoneyDJ理財網",
+              "kind": "新聞",
+              "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=4f0f9d2f-8ac5-437b-8021-e2edbabd7dba",
+              "title": "饗賓明起競拍、1/5轉上市；祭五大引擎拓市場版圖"
             }
           ],
           "target_prices": []
@@ -448,48 +444,442 @@
         "bear": {
           "points": [
             {
-              "text": "曾爆出使用到部分不符食安規定之香油產品，引發食材原料管理與食安疑慮。",
-              "source": "鉅亨網",
-              "kind": "新聞",
-              "url": "https://news.cnyes.com/news/id/6526865",
-              "title": "癌油事件不影響 饗賓如期開台中首家旭集 樂估單店年營收破5億元"
+              "text": "有網友認為上市之後的餐飲品質能不能持續維持下去才是觀察的重點所在。",
+              "source": "PTT Stock 板",
+              "kind": "網友意見",
+              "url": "https://www.ptt.cc/bbs/Stock/M.1797605441.A.BF8.html",
+              "title": "[新聞] 饗賓明年 1 月 5 日上市！明起競拍底價"
             },
             {
-              "text": "網友質疑部分餐飲漲價後營收未成長，第四季EPS可能表現不佳且擔憂快速擴張風險。",
+              "text": "部分網友質疑餐飲業者的成長性有限，且不看好台灣自助餐品牌開去國外的競爭力。",
               "source": "PTT Stock 板",
               "kind": "網友意見",
               "url": "https://www.ptt.cc/bbs/Stock/M.1796884621.A.AA7.html",
               "title": "[新聞] 饗賓明年1月掛牌！明年再開20家新店　海"
             },
             {
-              "text": "網友認為餐飲市場規模有限，且台灣自助餐模式走向海外市場在競爭力上恐面臨考驗。",
+              "text": "有網友指出有些公司喜歡快速擴張，讓人擔憂不知道財務與營運撐不撐得住。",
               "source": "PTT Stock 板",
               "kind": "網友意見",
               "url": "https://www.ptt.cc/bbs/Stock/M.1796884621.A.AA7.html",
               "title": "[新聞] 饗賓明年1月掛牌！明年再開20家新店　海"
             },
             {
-              "text": "網友指出國內餐飲市場整體面臨衰退，且有漢來等同業在自助餐領域競爭爭奪王座。",
+              "text": "網友討論認為部分餐飲漲價後營收可能未如預期成長，第四季每股盈餘恐不理想。",
+              "source": "PTT Stock 板",
+              "kind": "網友意見",
+              "url": "https://www.ptt.cc/bbs/Stock/M.1796884621.A.AA7.html",
+              "title": "[新聞] 饗賓明年1月掛牌！明年再開20家新店　海"
+            },
+            {
+              "text": "有網友留言表示今年整體的餐飲業表現其實是處於衰退的情況中。",
               "source": "PTT Stock 板",
               "kind": "網友意見",
               "url": "https://www.ptt.cc/bbs/Stock/M.1790812675.A.E41.html",
               "title": "[情報] 7883饗賓上市前現增每股暫定168元"
-            },
-            {
-              "text": "網友認為走不出台灣市場的餐飲成長有限，且若未漲價其利潤空間恐難以再提升。",
-              "source": "PTT Stock 板",
-              "kind": "網友意見",
-              "url": "https://www.ptt.cc/bbs/Stock/M.1782186612.A.862.html",
-              "title": "[新聞] 餐飲 IPO 潮 饗賓拚年底上市"
             }
           ],
           "target_prices": []
         },
-        "news_digest": "連鎖餐飲集團饗賓餐旅（7883）旗下擁有饗食天堂、旭集等12大品牌及106家分店，預計於2027年1月5日掛牌上市。公開承銷股數80%採競價拍賣，底價敲定每股150元，於12月17日至21日競拍；20%公開申購，承銷價暫定每股192元。營運方面，2026年前三季營收達104.76億元、稅後純益7.47億元，EPS為12.35元，獲利已超越2025年全年；明年規劃新開逾20家店，並預計2030年跨出海外。"
+        "news_digest": "饗賓餐旅（7883）預定於2027年1月5日掛牌上市，競價拍賣底價為150元，公開申購承銷價暫定192元。公司擁有12大餐飲品牌、全台逾百家分店，今年前三季稅後純益達7.47億元已超越去年全年，每股純益12.35元，前11月營收達127.12億元，連續三年突破百億規模。展望未來，饗賓計畫明年新開逾20家分店，總店數將達126家以上，並推動五大成長引擎，積極朝海外及世界級精品餐飲品牌邁進。"
       },
       "summary_overview": "【饗賓 (7883)】為集中交易市場之「初上市」競拍案，由元大證券主辦。本次競拍數量共 4,256 張，最低投標底價為 150 元（每標單最低預估保證金加處理費約 NT$ 75,400 元）。投標期間為 2026/12/17 至 2026/12/21，預計於 2026/12/23 開標、2027/01/05 撥券掛牌。",
-      "summary_news_digest": "連鎖餐飲集團饗賓餐旅（7883）旗下擁有饗食天堂、旭集等12大品牌及106家分店，預計於2027年1月5日掛牌上市。公開承銷股數80%採競價拍賣，底價敲定每股150元，於12月17日至21日競拍；20%公開申購，承銷價暫定每股192元。營運方面，2026年前三季營收達104.76億元、稅後純益7.47億元，EPS為12.35元，獲利已超越2025年全年；明年規劃新開逾20家店，並預計2030年跨出海外。",
+      "summary_news_digest": "饗賓餐旅（7883）預定於2027年1月5日掛牌上市，競價拍賣底價為150元，公開申購承銷價暫定192元。公司擁有12大餐飲品牌、全台逾百家分店，今年前三季稅後純益達7.47億元已超越去年全年，每股純益12.35元，前11月營收達127.12億元，連續三年突破百億規模。展望未來，饗賓計畫明年新開逾20家分店，總店數將達126家以上，並推動五大成長引擎，積極朝海外及世界級精品餐飲品牌邁進。",
       "summary_mode": "gemini_ai"
+    },
+    {
+      "security_name": "超秦",
+      "security_code": "8345",
+      "base_code": "8345",
+      "market": "集中交易市場",
+      "issue_type": "初上市",
+      "security_category": "股票 (IPO/現增)",
+      "is_cb": false,
+      "auction_method": "美國標",
+      "bid_start_date": "2026/12/22",
+      "bid_end_date": "2026/12/24",
+      "open_bid_date": "2026/12/29",
+      "listing_date": "2027/01/08",
+      "auction_quantity": "4,094",
+      "min_price": "23.48",
+      "min_bid_quantity": "1",
+      "max_bid_quantity": "588",
+      "margin_percentage": "50",
+      "processing_fee": "400",
+      "underwriter": "國泰",
+      "award_fee_rate": "5",
+      "total_award_amount": "0",
+      "status_code": "upcoming",
+      "status_label": "即將開始投標",
+      "days_left": 3,
+      "countdown_text": "距離開始投標還有 3 天",
+      "estimated_min_bid_value": 23480,
+      "estimated_min_margin": 12140,
+      "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
+      "yahoo_url": "https://tw.stock.yahoo.com/quote/8345",
+      "goodinfo_url": "https://goodinfo.tw/tw/StockBzPerformance.asp?STOCK_ID=8345",
+      "moneydj_url": "https://justdata.moneydj.com/z/zc/zca/zca_8345.djhtm",
+      "company_profile": {
+        "base_code": "8345",
+        "base_name": "超秦",
+        "official_industry": "農業科技",
+        "industry": "農業科技（加工食品）",
+        "business_scope": "電宰家禽及生鮮肉品買賣、肉品加工及加工肉品買賣、商品買賣",
+        "revenue_mix": "",
+        "capital_text": "6.00 億元",
+        "chairman": "卓靖倫",
+        "founded_date": "74/10/23",
+        "website": "",
+        "goodinfo_url": "https://goodinfo.tw/tw/StockDetail.asp?STOCK_ID=8345",
+        "profit_period": "115.3Q",
+        "gross_margin": "18.38%",
+        "operating_margin": "8.26%",
+        "pretax_margin": "8.89%",
+        "roe": "",
+        "roa": "",
+        "bps": "",
+        "debt_ratio": "",
+        "latest_month_label": "115/11",
+        "latest_month_revenue": "3.74 億元",
+        "latest_month_yoy": "5.59%",
+        "accumulated_revenue": "38.70 億元",
+        "accumulated_yoy": "6.37%",
+        "latest_quarter_label": "115.3Q",
+        "latest_quarter_revenue": "11.42 億元",
+        "latest_quarter_net_income": "82 百萬元",
+        "latest_quarter_eps": "1.37 元",
+        "recent_4q_eps": "2.23 元 (近2季累計)",
+        "summary_text": "【所屬產業】超秦（8345）隸屬於「農業科技（加工食品）」\n【主要業務】電宰家禽及生鮮肉品買賣、肉品加工及加工肉品買賣、商品買賣\n【營收規模】最新 (115/11) 單月營收 3.74 億元（年增 5.59%） ｜ 累計營收 38.70 億元（年增 6.37%） ｜ 最新季報 (115.3Q) 單季營收 11.42 億元、稅後淨利 82 百萬元\n【利潤率指標 (115.3Q)】毛利率 18.38% ｜ 營益率 8.26% ｜ 稅前淨利率 8.89%\n【每股獲利與淨值】最新單季 EPS 1.37 元 ｜ 近四季累計 EPS 2.23 元 (近2季累計)",
+        "summary_lines": [
+          "【所屬產業】超秦（8345）隸屬於「農業科技（加工食品）」",
+          "【主要業務】電宰家禽及生鮮肉品買賣、肉品加工及加工肉品買賣、商品買賣",
+          "【營收規模】最新 (115/11) 單月營收 3.74 億元（年增 5.59%） ｜ 累計營收 38.70 億元（年增 6.37%） ｜ 最新季報 (115.3Q) 單季營收 11.42 億元、稅後淨利 82 百萬元",
+          "【利潤率指標 (115.3Q)】毛利率 18.38% ｜ 營益率 8.26% ｜ 稅前淨利率 8.89%",
+          "【每股獲利與淨值】最新單季 EPS 1.37 元 ｜ 近四季累計 EPS 2.23 元 (近2季累計)"
+        ]
+      },
+      "news": [
+        {
+          "title": "肉雞大廠超秦拚2027年元月掛牌 一條龍整合發威擴大獲利",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HbGVQb2RPR000dE4yYTlJN21CRzhZZW1wWUtIZ2NOanZ1XzNiTEJSQTZxT1lsbXVQSGZBelh5U01rS0dQOU5ERnJKUjRPNU1GTGlXRXZCLWg3UdIBX0FVX3lxTFBQYk9sdE1HRGNUOGRkMWRwUXpzVmNaaVNPaFRxMzNIeEs2M0lQaXJXTVFybjhLdDF4TEVtUmRyY3hmNGlmbFJKZ251NDh1X1hIZzNsTTBrMWszQlhaakxZ?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026/12/18 15:00",
+          "sort_time": "2026-12-18T15:00:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "超秦IPO案敲定1/8掛牌交易 朝供應餐飲、家庭即食市場大力開發",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjYlRFZFU0MnVNMEMxVHRkQUlVTWUwRmtBYVR6TVY1LW5FUlJKZ0xyVzExT21KVWYwRmtuSldtbE5mSnh6RmRUNldjU1JwM28?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026/12/18 11:17",
+          "sort_time": "2026-12-18T11:17:19+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "超秦Q4看穩健、明年營運可望較今年成長",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWktiYTdWc2YxaVNqUEJQZkw5bnFGckJzZmJRbXVBbzhaU0pMN1dRYk45VGxub2N0aFpSaUt3ZkJpUkF6S00yajB2MjJ5U2FNUExFS21iMXZUSWliWVgwNl9jQjFQNGxGOGt0S0RpaExhNGx1dlZRcUp4SWtYODd1MjJZSU1MZWRoTzUyNm92ZWt3dUhGMEpHNXFwd3VIdHBVVXVZUmptd0xON0U4bUIzR09TdnFUMEpTU3RIMnFUcUY2OHRxQ0VsLWRMemY0M2h5cFhENW1IdHpVZmlaTDQ3VXg0X0lHOVRIR0liZVJnbFJGOVlhTWJFVUN0RXFienNRU3o3OXliUjBnUm43ajl3cmJKdWp3eU9OQndIMElCOA?oc=5",
+          "source": "Yahoo股市",
+          "published_at": "2026/12/15 13:07",
+          "sort_time": "2026-12-15T13:07:36+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "超秦：餐飲缺工帶動雞肉分切商機有助提升毛利| 產經",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aYi1jaHpLSXJ1V3B5MTBOWHpiTHJzS3ZRRXdjTmpNSVREOWJ3c2p5bzRmVUdZZG5vcGc0d1hXUC1iQUN2dm9sM1VEcUEtNFJ1SWpCbl81VVliY052dmc?oc=5",
+          "source": "中央社 CNA",
+          "published_at": "2026/12/14 18:21",
+          "sort_time": "2026-12-14T18:21:00+08:00",
+          "snippet": ""
+        },
+        {
+          "title": "超秦冀為餐飲業專業後廚房，深化三大布局- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV0hpQ2NDbld0UWpWSjloMl9NeDhzTHVjcWtDaXNZOUhFeEdoVDNPWTB5V2JIaTdFSGhwWlBDQkxXRlRmQngtVjR2Y2U1UVJOMVU5TjlYeWxUMVhPYWZZZXppMm1RUVRtczVDQVoxZlZobTNORTUyTG9haGFwaElnWkJpa29GSm5ZNV9aVUpnWVlNQQ?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026/12/14 14:39",
+          "sort_time": "2026-12-14T14:39:00+08:00",
+          "snippet": ""
+        }
+      ],
+      "valuation": {
+        "min_price": 23.48,
+        "market_price": 42.5,
+        "market_price_source": "Yahoo股市 (8345.TWO)",
+        "spread_to_min_pct": 81.0,
+        "estimated_underwriting_price": 27.7,
+        "underwriting_price_is_exact": false,
+        "annualized_eps_label": "4.46 元（由興櫃近 2 期財報年化推算）",
+        "pe_range_label": "12.1x ~ 20.7x",
+        "pe_fair_low": 54.0,
+        "pe_fair_mid": 58.4,
+        "pe_fair_high": 92.3,
+        "consensus_low": 42.5,
+        "consensus_mid": 50.5,
+        "consensus_high": 58.4,
+        "has_target": true,
+        "target_basis": "興櫃/二級市場最新市價",
+        "target_sources": [
+          {
+            "label": "興櫃/二級市場市價",
+            "price": 42.5
+          },
+          {
+            "label": "同業本益比合理價中位數",
+            "price": 58.4
+          }
+        ],
+        "suggested_bid_low": 36.1,
+        "suggested_bid_high": 39.1,
+        "factset": {
+          "has_factset": false,
+          "target_mean": 0.0,
+          "target_median": 0.0,
+          "target_high": 0.0,
+          "target_low": 0.0,
+          "analyst_count": 0,
+          "cnyes_url": "https://www.cnyes.com/twstock/8345"
+        },
+        "mops": {
+          "mops_prospectus_url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=8345&year=115&mtype=B",
+          "mops_company_url": "https://mops.twse.com.tw/mops/web/t05st03?co_id=8345",
+          "latest_doc_title": "公開說明書"
+        },
+        "sinotrade": {
+          "has_sinotrade_account": false,
+          "sinotrade_account_masked": "未設定 (使用公開檢索)",
+          "richclub_search_url": "https://www.sinotrade.com.tw/richclub/search?keyword=%E8%B6%85%E7%A7%A6",
+          "sinotrade_stock_url": "https://www.sinotrade.com.tw/Stock/Stock_3_1?stock=8345",
+          "sinotrade_ipo_url": "https://www.sinotrade.com.tw/richclub/IPO",
+          "articles": [
+            {
+              "title": "肉雞大廠超秦拚2027年元月掛牌 一條龍整合發威擴大獲利｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBQlp1Um9VMlYydUxZYjZTNnpqRGZpQ0toTWlKU3BkQUtfTXVxYmc2aWp3RS1FdDI3R1hUYjgyOC1zVHh6dFIxZGc5LU53NVNJYUNiZ1pic3VpeXdQblNKZnZyZ3NXTVZrOUVRLWhZNU9Ic0NpOWc?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Sun, 13 Dec 2026"
+            },
+            {
+              "title": "超秦：餐飲缺工帶動雞肉分切商機 有助提升毛利｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZdVE5SWpfYzJKQU5Ub0YwTVhfTmNBeW9GZlhKTFFhTVUzZTJ4eEg1WWlzN0hXWi1PSWFtSjBmbVJUQl9RQlZHX2ZNcTVwcXRXRUUtVVJ6WUZUa2lMQ0NRM3ZsM2hrWWR6N2huaXVqSldyZWVNWlE?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Sun, 13 Dec 2026"
+            },
+            {
+              "title": "雞價回穩帶動營運升溫 超秦拚明年1月掛牌｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XaUJYQ3RaSG5OSUNNR0M3eTFKZTAzT3M0dVNwZDVOZjVGUWR6dVBkNFVqWEpfUTdCWnNoYkNha1BoZHhiX18yR0NfNGxjNVJnT3c5SHJyY1lET3FLWngyOXhVY1dXWjZ6eFluOTRLSkYwZkZ0Vmc?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Sun, 13 Dec 2026"
+            },
+            {
+              "title": "超秦明年元月上市！董事長揭 AI 養雞新模式、搶攻雞肉加工商機｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tdkRoSWNJQTd0Y2UzeVA0MTV5UTk1QjM4RF9Wck1UTTRYWWN6QXQzbElUME5UY2JBWjByUU1HRWZqUWFVRk8tTHRXVXpuM1EzYjhuaVV0c0hfRmNIX0YyMm1FSThhNlZ0QW5wRkEtLWoyMDVpd0E?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Sun, 13 Dec 2026"
+            },
+            {
+              "title": "超秦登興櫃首日飆漲五成、勇奪農科股王 卓靖倫接班翻轉家業｜新聞快訊｜豐雲學堂 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DS05OYmVneUczNXRrUk5aZHBTTWt5TXVUblZ5TFlFQVA4aEpBY05LNm1IRkt6MHJFdllBU1VUMUQ0MzRYdHF2NlVJbFBBdWc2ZlhFT2dFVEQtaklTVElNUlVZdXR3MnBpQjdqdUxoaWdXclFZNFE?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Tue, 17 Jun 2025"
+            }
+          ],
+          "extracted_targets": []
+        },
+        "sector_macro": {
+          "sector_name": "農業科技",
+          "data_date": "1151218",
+          "has_peers": true,
+          "peer_count": 8,
+          "peer_basis": "產業價值鏈「食品 > 原物料、食品 > 加工食品、食品 > 冷凍、罐頭、脫水、醃漬食品 等 4 個環節」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）；同官方產業別的同業不足，已納入同環節的跨產業別公司",
+          "peer_note": "",
+          "pe_low": 12.1,
+          "pe_mid": 13.1,
+          "pe_high": 20.7,
+          "avg_pe": 18.4,
+          "median_pe": 13.1,
+          "avg_pb": 1.84,
+          "avg_yield": 5.1,
+          "sampled_peers": [
+            "茂生農經(1240) PE 11.3x / PB 1.59x",
+            "惠光(6508) PE 28.0x / PB 0.90x",
+            "裕國(8905) PE 41.0x / PB 1.58x",
+            "卜蜂(1215) PE 13.2x / PB 2.63x",
+            "大成(1210) PE 12.4x / PB 1.63x",
+            "統一(1216) PE 18.3x / PB 3.03x",
+            "漢田生技(1294) PE 13.0x / PB 2.16x",
+            "綠茵(6846) PE 10.4x / PB 1.19x"
+          ],
+          "cycle_note": "本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。"
+        },
+        "methodology_lines": [
+          "【MOPS 承銷報告定價依據】主辦承銷商（國泰）於 MOPS 公開說明書中，依法採用「採樣同業本益比法 / 股價淨值比法」訂定競拍底價 23.48 元，推估暫定公開申購承銷價約 27.7 元。",
+          "【二級市場/興櫃即時比價】目前市場參考價為 42.5 元（較競拍底價 23.48 元溢價 +81.0%），歷史統計競拍得標均價常落於興櫃市價之 85～92 折區間（約 36.1 ～ 39.1 元）。",
+          "【同業本益比估值模型】以滾動年化 EPS 4.46 元（由興櫃近 2 期財報年化推算） × 同業本益比區間（12.1x～20.7x，中位數 13.1x）推算，基本面合理價值區間約 54.0 ～ 92.3 元（中位數 58.4 元）。",
+          "【同業本益比（證交所/櫃買官方數據）】同業選取依據：產業價值鏈「食品 > 原物料、食品 > 加工食品、食品 > 冷凍、罐頭、脫水、醃漬食品 等 4 個環節」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）；同官方產業別的同業不足，已納入同環節的跨產業別公司。採樣同業：茂生農經(1240) PE 11.3x / PB 1.59x、惠光(6508) PE 28.0x / PB 0.90x、裕國(8905) PE 41.0x / PB 1.58x、卜蜂(1215) PE 13.2x / PB 2.63x、大成(1210) PE 12.4x / PB 1.63x、統一(1216) PE 18.3x / PB 3.03x、漢田生技(1294) PE 13.0x / PB 2.16x、綠茵(6846) PE 10.4x / PB 1.19x（平均 PE 18.4x、中位數 PE 13.1x、平均 PB 1.84x、平均殖利率 5.10%）。",
+          "【產業景氣】本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
+          "【永豐金證券 / 豐雲學堂資料庫 (未設定 (使用公開檢索))】已成功檢索 5 篇永豐研究快訊/專欄報告（已納入綜合評估，點擊下方文章標題可直接閱讀全文）。"
+        ]
+      },
+      "bid_prediction": {
+        "predicted_post_listing": 33.26,
+        "breakeven_bid": 31.69,
+        "predicted_lowest_win": 28.32,
+        "predicted_low_band": 23.48,
+        "predicted_high_band": 33.94,
+        "emerging_price": 42.58,
+        "news_count": 37,
+        "tiers": {
+          "A": {
+            "price": 28.42,
+            "win_prob_pct": 68.0
+          },
+          "B": {
+            "price": 30.62,
+            "win_prob_pct": 75.0
+          },
+          "C": {
+            "price": 34.02,
+            "win_prob_pct": 89.0
+          }
+        }
+      },
+      "ai_strategy": {
+        "budget_twd": 1000000,
+        "heat_level": "🛡️ 溫和價值防禦型",
+        "heat_score": 45,
+        "target_ref_price": 42.5,
+        "target_ref_label": "興櫃/二級市場最新市價 42.5 元",
+        "has_target": true,
+        "target_basis": "興櫃/二級市場最新市價",
+        "hard_cap_price": 39.1,
+        "hard_cap_with_fee": 40.86,
+        "total_lots": 31,
+        "weighted_avg_bid": 30.97,
+        "weighted_all_in_cost": 32.4,
+        "total_initial_margin_twd": 481210,
+        "total_settlement_twd": 1004421,
+        "total_est_profit_twd": 307282,
+        "total_roi_pct": 30.6,
+        "tranches": [
+          {
+            "tranche_name": "A 單【貼近最低得標價】",
+            "role_desc": "直接採用模型預測最低得標價 28.32 元（不加碼），成本最低但可能落標",
+            "bid_price": 28.42,
+            "all_in_cost_per_share": 29.74,
+            "lots": 9,
+            "bid_principal_twd": 255780,
+            "win_fee_twd": 11910,
+            "initial_margin_twd": 128290,
+            "settlement_twd": 267690,
+            "est_net_profit_twd": 113127,
+            "est_roi_pct": 42.3,
+            "win_prob_pct": 68.0,
+            "expected_roi_pct": 28.8
+          },
+          {
+            "tranche_name": "B 單【中庸】",
+            "role_desc": "涵蓋 75% 的歷史預測誤差，在得標機率與成本之間取平衡",
+            "bid_price": 30.62,
+            "all_in_cost_per_share": 32.03,
+            "lots": 13,
+            "bid_principal_twd": 398060,
+            "win_fee_twd": 18313,
+            "initial_margin_twd": 199430,
+            "settlement_twd": 416373,
+            "est_net_profit_twd": 133696,
+            "est_roi_pct": 32.1,
+            "win_prob_pct": 75.0,
+            "expected_roi_pct": 24.1
+          },
+          {
+            "tranche_name": "C 單【確定得標】",
+            "role_desc": "涵蓋 90% 的歷史預測誤差，以較高成本換取高得標機率",
+            "bid_price": 34.02,
+            "all_in_cost_per_share": 35.6,
+            "lots": 9,
+            "bid_principal_twd": 306180,
+            "win_fee_twd": 14178,
+            "initial_margin_twd": 153490,
+            "settlement_twd": 320358,
+            "est_net_profit_twd": 60459,
+            "est_roi_pct": 18.9,
+            "win_prob_pct": 89.0,
+            "expected_roi_pct": 16.8
+          }
+        ],
+        "reasoning_steps": [
+          {
+            "step_num": "觀點 1",
+            "title": "怎麼看這產業？（農業科技（加工食品） 景氣位階 ＆ 同業估值對標）",
+            "bullets": [
+              "【產業分類與景氣位階】隸屬於「農業科技（加工食品）」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。",
+              "【同業估值對標】依產業價值鏈「食品 > 原物料、食品 > 加工食品、食品 > 冷凍、罐頭、脫水、醃漬食品 等 4 個環節」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）；同官方產業別的同業不足，已納入同環節的跨產業別公司。對標同業：茂生農經(1240) PE 11.3x / PB 1.59x、惠光(6508) PE 28.0x / PB 0.90x、裕國(8905) PE 41.0x / PB 1.58x、卜蜂(1215) PE 13.2x / PB 2.63x 等 8 家（平均本益比 18.4x、中位數 13.1x、平均股價淨值比 1.84x）。"
+            ],
+            "detail": "【產業分類與景氣位階】隸屬於「農業科技（加工食品）」。本產業暫無專屬景氣判讀，請參考公開說明書之產業概況與下方產業總覽連結。 【同業估值對標】依產業價值鏈「食品 > 原物料、食品 > 加工食品、食品 > 冷凍、罐頭、脫水、醃漬食品 等 4 個環節」同環節之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）；同官方產業別的同業不足，已納入同環節的跨產業別公司。對標同業：茂生農經(1240) PE 11.3x / PB 1.59x、惠光(6508) PE 28.0x / PB 0.90x、裕國(8905) PE 41.0x / PB 1.58x、卜蜂(1215) PE 13.2x / PB 2.63x 等 8 家（平均本益比 18.4x、中位數 13.1x、平均股價淨值比 1.84x）。"
+          },
+          {
+            "step_num": "觀點 2",
+            "title": "怎麼看這個股？（超秦 核心業務、成長動能 ＆ 獲利護城河）",
+            "bullets": [
+              "【主要業務定位】電宰家禽及生鮮肉品買賣、肉品加工及加工肉品買賣、商品買賣。",
+              "【營收與獲利體質】近期營收動能較溫和（單月年增 5.59%），出價宜嚴守安全邊際；競拍釋出總張數達 4,094 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 18.38%、營益率 8.26%、近期累計 EPS 2.23 元 (近2季累計)。",
+              "【近期營運催化劑】肉雞大廠超秦拚2027年元月掛牌 一條龍整合發威擴大獲利；超秦IPO案敲定1/8掛牌交易 朝供應餐飲、家庭即食市場大力開發。"
+            ],
+            "detail": "【主要業務定位】電宰家禽及生鮮肉品買賣、肉品加工及加工肉品買賣、商品買賣。 【營收與獲利體質】近期營收動能較溫和（單月年增 5.59%），出價宜嚴守安全邊際；競拍釋出總張數達 4,094 張（籌碼供給充裕，有利於中後段低接標單成交）。最新毛利率 18.38%、營益率 8.26%、近期累計 EPS 2.23 元 (近2季累計)。 【近期營運催化劑】肉雞大廠超秦拚2027年元月掛牌 一條龍整合發威擴大獲利；超秦IPO案敲定1/8掛牌交易 朝供應餐飲、家庭即食市場大力開發。"
+          },
+          {
+            "step_num": "觀點 3",
+            "title": "為什麼這樣投？（定價安全邊際 ＆ 31 張百萬資金配置理由）",
+            "bullets": [
+              "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。",
+              "【個股定價錨點與安全邊際】競拍底價 23.48 元 ｜ 暫定承銷價 27.7 元 ｜ 同業 PE 合理估值中位數 58.4 元 ｜ 對比興櫃/二級市場最新市價 42.5 元（較底價溢價 +81.0%），本檔最高出價防線（Hard Cap）設於 39.1 元（含費成本 40.86 元/股）。",
+              "【最低得標價預測】回測模型預測最低得標價約 28.32 元（八成落在 23.48～33.94 元）。依據：投標前興櫃均價 42.58 元、競拍 4,094 張、近 20 檔市場冷熱校正 -7.5%；投標前 30 天新聞 37 篇（回測顯示加入後誤差未下降，本次未採用）。",
+              "【100 萬預算配置結論】最適投標總張數【31 張】（A單 28.42 元 ／ B單 30.62 元 ／ C單 34.02 元），加權含費總成本 32.4 元/股，預估潛在總淨利 NT$ +307,282 元（淨報酬率 +30.6%）。"
+            ],
+            "detail": "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。 【個股定價錨點與安全邊際】競拍底價 23.48 元 ｜ 暫定承銷價 27.7 元 ｜ 同業 PE 合理估值中位數 58.4 元 ｜ 對比興櫃/二級市場最新市價 42.5 元（較底價溢價 +81.0%），本檔最高出價防線（Hard Cap）設於 39.1 元（含費成本 40.86 元/股）。 【最低得標價預測】回測模型預測最低得標價約 28.32 元（八成落在 23.48～33.94 元）。依據：投標前興櫃均價 42.58 元、競拍 4,094 張、近 20 檔市場冷熱校正 -7.5%；投標前 30 天新聞 37 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【31 張】（A單 28.42 元 ／ B單 30.62 元 ／ C單 34.02 元），加權含費總成本 32.4 元/股，預估潛在總淨利 NT$ +307,282 元（淨報酬率 +30.6%）。"
+          }
+        ],
+        "pricing_method": "backtest_model",
+        "bid_prediction": {
+          "predicted_post_listing": 33.26,
+          "breakeven_bid": 31.69,
+          "predicted_lowest_win": 28.32,
+          "predicted_low_band": 23.48,
+          "predicted_high_band": 33.94,
+          "emerging_price": 42.58,
+          "news_count": 37,
+          "tiers": {
+            "A": {
+              "price": 28.42,
+              "win_prob_pct": 68.0
+            },
+            "B": {
+              "price": 30.62,
+              "win_prob_pct": 75.0
+            },
+            "C": {
+              "price": 34.02,
+              "win_prob_pct": 89.0
+            }
+          }
+        }
+      },
+      "bull_bear": {
+        "status": "failed",
+        "material_count": 0,
+        "material_kinds": {},
+        "bull": {
+          "points": [],
+          "target_prices": []
+        },
+        "bear": {
+          "points": [],
+          "target_prices": []
+        },
+        "error": "TypeError"
+      },
+      "summary_overview": "【超秦 (8345)】為集中交易市場之「初上市」競拍案，由國泰證券主辦。本次競拍數量共 4,094 張，最低投標底價為 23.48 元（每標單最低預估保證金加處理費約 NT$ 12,140 元）。投標期間為 2026/12/22 至 2026/12/24，預計於 2026/12/29 開標、2027/01/08 撥券掛牌。",
+      "summary_news_digest": "綜合 經濟日報、鉅亨網、Yahoo股市 等共 5 則近期新聞焦點：(1) 肉雞大廠超秦拚2027年元月掛牌 一條龍整合發威擴大獲利（經濟日報）；(2) 超秦IPO案敲定1/8掛牌交易 朝供應餐飲、家庭即食市場大力開發（鉅亨網）；(3) 超秦Q4看穩健、明年營運可望較今年成長（Yahoo股市）；(4) 超秦：餐飲缺工帶動雞肉分切商機有助提升毛利| 產經（中央社 CNA）。",
+      "summary_mode": "extractive",
+      "change_badge": "🆕 新增競拍標的"
     }
   ],
   "bid_model": {
@@ -672,7 +1062,7 @@
       "return_at_lowest_win_loss_rate_pct": 31.0,
       "return_at_lowest_win_recent_median_pct": 4.6
     },
-    "fitted_on": "2026-12-18",
+    "fitted_on": "2026-12-19",
     "available": true,
     "formula": "ln(最低得標價/底價) = +0.455 +0.816×ln(興櫃價/底價) -0.081×ln(競拍張數) -0.078（近 20 檔市場冷熱校正）",
     "live_tracking": {
@@ -744,9 +1134,17 @@
     "kyl419526@gmail.com"
   ],
   "changes": {
-    "has_changes": false,
-    "new_items": [],
+    "has_changes": true,
+    "new_items": [
+      {
+        "security_code": "8345",
+        "security_name": "超秦",
+        "status_label": "即將開始投標"
+      }
+    ],
     "status_changed_items": [],
-    "summary_list": []
+    "summary_list": [
+      "🆕 新增競拍標的：超秦 (8345) — 目前狀態「即將開始投標」"
+    ]
   }
 }
