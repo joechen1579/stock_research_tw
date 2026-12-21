@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "predictions": {
   "6599_2026-12-17": {
    "name": "普達系統",
@@ -56,7 +56,7 @@
    "name": "饗賓",
    "code": "7883",
    "open_date": "2026-12-23",
-   "predicted_on": "2026-12-20",
+   "predicted_on": "2026-12-21",
    "frozen": false,
    "floor_price": 150.0,
    "predicted_lowest_win": 162.91,
@@ -68,7 +68,7 @@
    "name": "超秦",
    "code": "8345",
    "open_date": "2026-12-29",
-   "predicted_on": "2026-12-20",
+   "predicted_on": "2026-12-21",
    "frozen": false,
    "floor_price": 23.48,
    "predicted_lowest_win": 28.32,
