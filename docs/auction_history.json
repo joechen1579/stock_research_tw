@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "records": [
   {
    "key": "7881_2026-12-17",
@@ -99,7 +99,7 @@
    "qualified_lots": 9909.0,
    "emerging_price": 68.78,
    "news_count": 24,
-   "post_listing_avg": null
+   "post_listing_avg": 53.5
   },
   {
    "key": "7872_2026-12-09",
@@ -119,7 +119,7 @@
    "qualified_lots": 11406.0,
    "emerging_price": 38.36,
    "news_count": 28,
-   "post_listing_avg": null
+   "post_listing_avg": 30.48
   },
   {
    "key": "7861_2026-12-09",
@@ -139,7 +139,7 @@
    "qualified_lots": 6690.0,
    "emerging_price": 632.32,
    "news_count": 43,
-   "post_listing_avg": null
+   "post_listing_avg": 453.67
   },
   {
    "key": "7843_2026-12-09",
@@ -159,7 +159,7 @@
    "qualified_lots": 5321.0,
    "emerging_price": 66.44,
    "news_count": 16,
-   "post_listing_avg": null
+   "post_listing_avg": 43.1
   },
   {
    "key": "7801_2026-12-09",
@@ -179,7 +179,7 @@
    "qualified_lots": 4703.0,
    "emerging_price": 52.23,
    "news_count": 15,
-   "post_listing_avg": null
+   "post_listing_avg": 69.53
   },
   {
    "key": "4565_2026-12-09",
@@ -199,7 +199,7 @@
    "qualified_lots": 22536.0,
    "emerging_price": 99.59,
    "news_count": 17,
-   "post_listing_avg": null
+   "post_listing_avg": 90.33
   },
   {
    "key": "8058_2026-12-08",
