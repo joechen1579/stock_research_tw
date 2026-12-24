@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "records": [
+  {
+   "key": "7883_2026-12-23",
+   "code": "7883",
+   "name": "饗賓",
+   "market": "集中交易市場",
+   "bid_start": "2026-12-17",
+   "open_date": "2026-12-23",
+   "listing_date": "2027-01-05",
+   "floor_price": 150.0,
+   "auction_lots": 4256.0,
+   "lowest_win": 163.8,
+   "highest_win": 222.88,
+   "avg_win": 188.55,
+   "underwriting_price": 188.55,
+   "qualified_bids": 1177.0,
+   "qualified_lots": 10654.0,
+   "emerging_price": 240.07,
+   "news_count": 71,
+   "post_listing_avg": null
+  },
   {
    "key": "7881_2026-12-17",
    "code": "7881",
@@ -1980,26 +2000,6 @@
    "emerging_price": 47.47,
    "news_count": 11,
    "post_listing_avg": 38.73
-  },
-  {
-   "key": "4585_2025-09-17",
-   "code": "4585",
-   "name": "達明",
-   "market": "集中交易市場",
-   "bid_start": "2025-09-11",
-   "open_date": "2025-09-17",
-   "listing_date": "2025-09-26",
-   "floor_price": 200.0,
-   "auction_lots": 9216.0,
-   "lowest_win": 351.0,
-   "highest_win": 620.0,
-   "avg_win": 433.99,
-   "underwriting_price": 238.0,
-   "qualified_bids": 7149.0,
-   "qualified_lots": 22947.0,
-   "emerging_price": 678.89,
-   "news_count": 26,
-   "post_listing_avg": 460.5
   }
  ]
 }
