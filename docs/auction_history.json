@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "records": [
   {
    "key": "7883_2026-12-23",
@@ -99,7 +99,7 @@
    "qualified_lots": 5810.0,
    "emerging_price": 0.0,
    "news_count": 21,
-   "post_listing_avg": null
+   "post_listing_avg": 81.47
   },
   {
    "key": "7901_2026-12-09",
