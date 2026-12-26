@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "predictions": {
   "6599_2026-12-17": {
    "name": "普達系統",
@@ -85,7 +85,7 @@
    "name": "仲恩生醫",
    "code": "7729",
    "open_date": "2026-12-31",
-   "predicted_on": "2026-12-25",
+   "predicted_on": "2026-12-26",
    "frozen": false,
    "floor_price": 130.0,
    "predicted_lowest_win": 130.0,
@@ -97,7 +97,7 @@
    "name": "碩正",
    "code": "7669",
    "open_date": "2026-12-31",
-   "predicted_on": "2026-12-25",
+   "predicted_on": "2026-12-26",
    "frozen": false,
    "floor_price": 306.67,
    "predicted_lowest_win": 306.67,

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 09:21:17 (TST)",
-  "reference_date": "2026/12/25",
+  "updated_at": "2026-12-26 09:12:01 (TST)",
+  "reference_date": "2026/12/26",
   "source_url": "https://www.twse.com.tw/zh/announcement/auction.html",
   "stats": {
     "total_active": 3,
@@ -35,8 +35,8 @@
       "total_award_amount": "0",
       "status_code": "bidding",
       "status_label": "投標進行中",
-      "days_left": 4,
-      "countdown_text": "距離截標還有 4 天",
+      "days_left": 3,
+      "countdown_text": "距離截標還有 3 天",
       "estimated_min_bid_value": 130000,
       "estimated_min_margin": 65400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -87,8 +87,8 @@
           "title": "仲恩生醫邁向上市，幹細胞新藥目標 2027 年取台日雙藥證",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOE5ZdV9mQVlYRERuV3FSdGtSYzZ6a29FNnRhZm90dW81RUhYVW5DNEh3aDZBZlFxX2Z6WG5SNmdFdUw5c1d1cWpOZVBaVGFPYnc4XzZWMGJPaWlzeUhFcm5Qc1B1bFBpQlB1dWZTUEMyOFVnWkpIU3h3a2o5WDFwRA?oc=5",
           "source": "GeneOnline",
-          "published_at": "2026/12/23 21:19",
-          "sort_time": "2026-12-23T21:19:25+08:00",
+          "published_at": "2026/12/24 16:00",
+          "sort_time": "2026-12-24T16:00:00+08:00",
           "snippet": ""
         },
         {
@@ -384,22 +384,71 @@
         }
       },
       "bull_bear": {
-        "status": "failed",
-        "material_count": 0,
-        "material_kinds": {},
+        "status": "ok",
+        "material_sig": "fcd40b0beb56641a",
+        "generated_on": "2026-12-26",
+        "material_count": 14,
+        "material_kinds": {
+          "新聞": 11,
+          "網友意見": 3
+        },
         "bull": {
-          "points": [],
+          "points": [
+            {
+              "text": "旗下幹細胞新藥獲美日孤兒藥認定，目標2027年取得台日雙藥證並啟動美國二期臨床。",
+              "source": "鉅亨網",
+              "kind": "新聞",
+              "url": "https://news.cnyes.com/news/id/6684562",
+              "title": "仲恩預計明年1月中旬掛牌上市 目標明年取得台日雙藥證"
+            },
+            {
+              "text": "核心產品在台日二期臨床顯示，於病情較嚴重次族群具延緩疾病進展之一致療效趨勢。",
+              "source": "ETtoday財經雲",
+              "kind": "新聞",
+              "url": "https://finance.ettoday.net/news/3289335",
+              "title": "仲恩生醫預計明年1月上市 幹細胞新藥拚2027年取得台日藥證"
+            },
+            {
+              "text": "已建置符合規範製劑廠並獲日本認定，完成日韓授權且日本通路與試量產已展開布局。",
+              "source": "經濟日報",
+              "kind": "新聞",
+              "url": "https://money.udn.com/money/story/5612/9941696",
+              "title": "仲恩生醫明年元月上旬161元參考價上市 拚明年台日雙藥證"
+            },
+            {
+              "text": "網友分析指出幹細胞新藥符合再生醫療法規，台日皆有提早上市的附條件許可審查制度。",
+              "source": "PTT Stock 板",
+              "kind": "網友意見",
+              "url": "https://www.ptt.cc/bbs/Stock/M.1794210893.A.9FE.html",
+              "title": "Re: [標的] 7729仲恩生醫-再次挑戰生技股-取證機率篇"
+            },
+            {
+              "text": "網友指出友華藥廠參與仲恩私募鎖定籌碼，且台日雙盲臨床試驗皆展現一致療效訊號。",
+              "source": "PTT Stock 板",
+              "kind": "網友意見",
+              "url": "https://www.ptt.cc/bbs/Stock/M.1789994529.A.EEC.html",
+              "title": "Re: [標的] 7729仲恩生醫-再次挑戰生技股-為何重壓篇"
+            }
+          ],
           "target_prices": []
         },
         "bear": {
-          "points": [],
+          "points": [
+            {
+              "text": "因最近三十個營業日起迄兩營業日最後加權平均成交價漲幅達111.1%，遭列為注意股。",
+              "source": "PTT Stock 板",
+              "kind": "網友意見",
+              "url": "https://www.ptt.cc/bbs/Stock/M.1790042925.A.2DB.html",
+              "title": "[新聞] 《興櫃股》注意股：仲恩生醫 近5日漲61."
+            }
+          ],
           "target_prices": []
         },
-        "error": "TypeError"
+        "news_digest": "仲恩生醫（7729）預計於2027年1月中旬掛牌上市，初次上市現增發行9,318張，競拍底價訂為每股130元，暫定發行價158.6元。公司核心幹細胞新藥Stemchymal已獲美日孤兒藥認定，已於台日申請藥證，目標2027年取證，並預計於2027年第1季啟動美國臨床二期試驗。"
       },
       "summary_overview": "【仲恩生醫 (7729)】為集中交易市場之「初上市」競拍案，由台中銀證券主辦。本次競拍數量共 6,337 張，最低投標底價為 130 元（每標單最低預估保證金加處理費約 NT$ 65,400 元）。投標期間為 2026/12/24 至 2026/12/29，預計於 2026/12/31 開標、2027/01/12 撥券掛牌。",
-      "summary_news_digest": "綜合 GeneOnline、環球生技月刊、Yahoo股市 等共 5 則近期新聞焦點：(1) 仲恩生醫邁向上市，幹細胞新藥目標 2027 年取台日雙藥證（GeneOnline）；(2) 仲恩生醫(7729)初上市前現增案，每股暫定158.6元、12/30~116/1/4公開申購（環球生技月刊）；(3) 瞄準《一公升的眼淚》商機 「孤兒藥」廠仲恩生醫明年元月中掛牌（Yahoo股市）；(4) 仲恩生醫(7729)將於115年12月16日召開股票上市前業績發表會- 生技投資第一站（生技投資第一站-Genet觀點）。",
-      "summary_mode": "extractive"
+      "summary_news_digest": "仲恩生醫（7729）預計於2027年1月中旬掛牌上市，初次上市現增發行9,318張，競拍底價訂為每股130元，暫定發行價158.6元。公司核心幹細胞新藥Stemchymal已獲美日孤兒藥認定，已於台日申請藥證，目標2027年取證，並預計於2027年第1季啟動美國臨床二期試驗。",
+      "summary_mode": "gemini_ai"
     },
     {
       "security_name": "碩正",
@@ -425,8 +474,8 @@
       "total_award_amount": "0",
       "status_code": "bidding",
       "status_label": "投標進行中",
-      "days_left": 4,
-      "countdown_text": "距離截標還有 4 天",
+      "days_left": 3,
+      "countdown_text": "距離截標還有 3 天",
       "estimated_min_bid_value": 306670,
       "estimated_min_margin": 153735,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -490,20 +539,20 @@
           "snippet": ""
         },
         {
+          "title": "先進封裝需求旺！碩正12/24啟動競拍 暫定承銷價368元",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVVlMN1FTTHdLNFFZc1d1bE1aNXR6bkxEYVNyLXFMQndCV2k2TjJ3eGF5SmR5ZDdvX3lsYTVxX2pCenJhbzhTY2ZtZDQ4aXpsLXdtc2dsd2hVcjRnc2poQld4d0F0XzV0eUY1NUxYYUt4eDN4V0l1NmwxMjFGMjI3SEpB?oc=5",
+          "source": "壹蘋新聞網",
+          "published_at": "2026/12/23 11:18",
+          "sort_time": "2026-12-23T11:18:00+08:00",
+          "snippet": ""
+        },
+        {
           "title": "碩正科技1/12上櫃 暫定承銷價368元 前三季營益率逾五成",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GeUtuY25WUzNwLVpOYzRBM0w3ZDRjNllYRWdKZThRSWg5Szk3aEVqRVo5LXpLQ0dLdXlNUkgyY0VCZk5lY3RsLXcwZ2JEUWc1TGFMRXhYcVBNeXdLSDkya1RwQk1GN3A2OFRYSGMxNHRVRmFyeGdaUnVR?oc=5",
           "source": "BigGo 財經",
           "published_at": "2026/12/23 04:25",
           "sort_time": "2026-12-23T04:25:00+08:00",
           "snippet": ""
-        },
-        {
-          "title": "碩正擬明年1/12上櫃　競拍底價每股306.67元",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tTVJsSzZvSXJ1X1RhYVd5NGhIU2FtMzhVVnJUUGcwWTItcFBPbWVvb0xvcEN1d3I2WHhDYTNmSThaeXk4ODhid0xXcXFVaWxGUVg2WENTeGxqUdIBX0FVX3lxTE1RN2tMWjd4d1Q3REV5VzFDNGNGZlQyUzVJNERGSmZpS2ZkOVp6cUd3amZQNVhLLVo2Ym9TcldLcDM4X3lOMHRvWlhpR2tKWEJmdlUzWTQ3Sm51TnlCLVBB?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026/12/22 20:21",
-          "sort_time": "2026-12-22T20:21:37+08:00",
-          "snippet": "碩正擬明年1/12上櫃 競拍底價每股306.67元"
         },
         {
           "title": "先進封裝材料廠碩正1/12上櫃，暫定承銷價368元 - 頭條新聞 - 新聞",
@@ -527,7 +576,7 @@
         "pe_fair_mid": 136.5,
         "pe_fair_high": 195.9,
         "consensus_low": 368.0,
-        "consensus_mid": 370.8,
+        "consensus_mid": 370.1,
         "consensus_high": 376.5,
         "has_target": true,
         "target_basis": "興櫃/二級市場最新市價",
@@ -535,6 +584,10 @@
           {
             "label": "興櫃/二級市場市價",
             "price": 376.5
+          },
+          {
+            "label": "新聞報導之暫定承銷價",
+            "price": 368.0
           },
           {
             "label": "新聞報導之暫定承銷價",
@@ -643,7 +696,7 @@
         "predicted_low_band": 306.67,
         "predicted_high_band": 367.67,
         "emerging_price": 378.68,
-        "news_count": 18,
+        "news_count": 16,
         "tiers": {
           "A": {
             "price": 307.12,
@@ -749,10 +802,10 @@
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。",
               "【個股定價錨點與安全邊際】競拍底價 306.67 元 ｜ 暫定承銷價 368.0 元 ｜ 同業 PE 合理估值中位數 136.5 元 ｜ 對比興櫃/二級市場最新市價 376.5 元（較底價溢價 +22.8%），本檔最高出價防線（Hard Cap）設於 346.4 元（含費成本 361.99 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 306.67 元（八成落在 306.67～367.67 元）。依據：投標前興櫃均價 378.68 元、競拍 2,040 張、近 20 檔市場冷熱校正 -8.5%；投標前 30 天新聞 18 篇（回測顯示加入後誤差未下降，本次未採用）。",
+              "【最低得標價預測】回測模型預測最低得標價約 306.67 元（八成落在 306.67～367.67 元）。依據：投標前興櫃均價 378.68 元、競拍 2,040 張、近 20 檔市場冷熱校正 -8.5%；投標前 30 天新聞 16 篇（回測顯示加入後誤差未下降，本次未採用）。",
               "【100 萬預算配置結論】最適投標總張數【3 張】（A單 307.12 元 ／ B單 327.12 元 ／ C單 368.12 元），加權含費總成本 349.56 元/股，預估潛在總淨利 NT$ +75,864 元（淨報酬率 +7.2%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 306.67 元 ｜ 暫定承銷價 368.0 元 ｜ 同業 PE 合理估值中位數 136.5 元 ｜ 對比興櫃/二級市場最新市價 376.5 元（較底價溢價 +22.8%），本檔最高出價防線（Hard Cap）設於 346.4 元（含費成本 361.99 元/股）。 【最低得標價預測】回測模型預測最低得標價約 306.67 元（八成落在 306.67～367.67 元）。依據：投標前興櫃均價 378.68 元、競拍 2,040 張、近 20 檔市場冷熱校正 -8.5%；投標前 30 天新聞 18 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【3 張】（A單 307.12 元 ／ B單 327.12 元 ／ C單 368.12 元），加權含費總成本 349.56 元/股，預估潛在總淨利 NT$ +75,864 元（淨報酬率 +7.2%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🔥 高熱度積極搶標型」—— 基本面成長強勁且題材吸睛，市場搶標意願高，建議將主力資金配置於區間中上緣，確保核心部位順利得標。 【個股定價錨點與安全邊際】競拍底價 306.67 元 ｜ 暫定承銷價 368.0 元 ｜ 同業 PE 合理估值中位數 136.5 元 ｜ 對比興櫃/二級市場最新市價 376.5 元（較底價溢價 +22.8%），本檔最高出價防線（Hard Cap）設於 346.4 元（含費成本 361.99 元/股）。 【最低得標價預測】回測模型預測最低得標價約 306.67 元（八成落在 306.67～367.67 元）。依據：投標前興櫃均價 378.68 元、競拍 2,040 張、近 20 檔市場冷熱校正 -8.5%；投標前 30 天新聞 16 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【3 張】（A單 307.12 元 ／ B單 327.12 元 ／ C單 368.12 元），加權含費總成本 349.56 元/股，預估潛在總淨利 NT$ +75,864 元（淨報酬率 +7.2%）。"
           }
         ],
         "pricing_method": "backtest_model",
@@ -763,7 +816,7 @@
           "predicted_low_band": 306.67,
           "predicted_high_band": 367.67,
           "emerging_price": 378.68,
-          "news_count": 18,
+          "news_count": 16,
           "tiers": {
             "A": {
               "price": 307.12,
@@ -782,50 +835,57 @@
       },
       "bull_bear": {
         "status": "ok",
-        "material_sig": "d64d96926e332a6f",
-        "generated_on": "2026-12-25",
+        "material_sig": "038d6dbc60209887",
+        "generated_on": "2026-12-26",
         "material_count": 14,
         "material_kinds": {
-          "新聞": 12,
-          "券商文章": 1,
+          "新聞": 11,
+          "券商文章": 2,
           "網友意見": 1
         },
         "bull": {
           "points": [
             {
-              "text": "碩正離型膜已全面導入2.5D、3D及FOPLP製程，出貨量與客戶擴產高度連動，營運規模可望擴大。",
+              "text": "離型膜打入先進封裝供應鏈，受惠客戶擴產，前三季EPS達6.35元創歷年新高。",
               "source": "東森財經新聞",
               "kind": "新聞",
               "url": "https://fnc.ebc.net.tw/fncnews/else/225222",
               "title": "準上櫃：碩正科技(7669)1/12上櫃，競拍底價306.67元，暫定承銷價368元"
             },
             {
-              "text": "公司自主研發膜材性能達到國際水準，新一代厚型研磨膠帶取得台韓專利，正配合一線大廠進行驗證。",
+              "text": "公司具備在地生產與客製化優勢，離型膜與膠帶已打入全球前五大與前十大封測廠。",
               "source": "TVBS新聞網",
               "kind": "新聞",
               "url": "https://news.tvbs.com.tw/money/4052462",
               "title": "打入半導體大廠供應鏈！碩正前三季毛利率飆68% 12月將上櫃"
             },
             {
-              "text": "高階產品放量推升獲利結構，2026年前三季毛利率達68.68%、營益率突破五成，獲利超越去年全年。",
-              "source": "news.nextapple",
+              "text": "先進封裝材料市場預期維持成長，離型膜切入2.5D、3D及面板級扇出型封裝製程。",
+              "source": "MoneyDJ理財網",
               "kind": "新聞",
-              "url": "https://news.nextapple.com/finance/20261223/C79610261A18587D7899388097EF1233",
-              "title": "先進封裝需求旺！碩正12/24啟動競拍 暫定承銷價368元"
+              "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7c7898b4-0273-485e-bdcc-4ee292ce74df",
+              "title": "先進封裝材料廠碩正1/12上櫃，暫定承銷價368元"
             },
             {
-              "text": "PTT網友認為受惠AI浪潮帶動先進封裝需求，公司技術高且毛利優異，產品放量後具備千金股潛力。",
-              "source": "PTT Stock 板",
-              "kind": "網友意見",
-              "url": "https://www.ptt.cc/bbs/Stock/M.1772024640.A.554.html",
-              "title": "[標的] 7669碩正科技 潛力千金多"
+              "text": "二廠完工預計第四季量產，可望紓解目前滿載且研磨膠帶產能嚴重不足的問題。",
+              "source": "TVBS新聞網",
+              "kind": "新聞",
+              "url": "https://news.tvbs.com.tw/money/4052462",
+              "title": "打入半導體大廠供應鏈！碩正前三季毛利率飆68% 12月將上櫃"
+            },
+            {
+              "text": "自主研發的新一代厚型研磨膠帶取得專利，正配合一線半導體大廠進行產品驗證。",
+              "source": "MoneyDJ理財網",
+              "kind": "新聞",
+              "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2d648b37-ba31-4cac-9037-a6fee5ced70f",
+              "title": "碩正科技明年營運有望續雙位數增；搶先進封裝商機"
             }
           ],
           "target_prices": [
             {
               "price": 900.0,
               "by": "PTT網友 TT991",
-              "note": "短期進退場預期目標價",
+              "note": "短期目標價，看好AI浪潮帶動先進封裝需求放量",
               "source": "PTT Stock 板",
               "kind": "網友意見",
               "url": "https://www.ptt.cc/bbs/Stock/M.1772024640.A.554.html"
@@ -835,14 +895,14 @@
         "bear": {
           "points": [
             {
-              "text": "碩正目前現有產能已呈現滿載，尤其研磨膠帶產能嚴重不足，短期面臨產能受限問題需待二廠投產緩解。",
-              "source": "TVBS新聞網",
-              "kind": "新聞",
-              "url": "https://news.tvbs.com.tw/money/4052462",
-              "title": "打入半導體大廠供應鏈！碩正前三季毛利率飆68% 12月將上櫃"
+              "text": "網友指出興櫃股票多屬籌碼戰，且無漲跌幅限制，需承受較高的價格劇烈波動風險。",
+              "source": "PTT Stock 板",
+              "kind": "網友意見",
+              "url": "https://www.ptt.cc/bbs/Stock/M.1772024640.A.554.html",
+              "title": "[標的] 7669碩正科技 潛力千金多"
             },
             {
-              "text": "PTT網友指出興櫃股票多屬籌碼戰且無漲跌幅限制，盤中曾跌破700元停損點，追價面臨波動劇烈風險。",
+              "text": "網友討論提及盤中曾跌破700元停損價位，顯示短期價格波動大且具下檔風險。",
               "source": "PTT Stock 板",
               "kind": "網友意見",
               "url": "https://www.ptt.cc/bbs/Stock/M.1772024640.A.554.html",
@@ -851,10 +911,10 @@
           ],
           "target_prices": []
         },
-        "news_digest": "先進封裝材料廠碩正科技（7669）預計於2027年1月12日掛牌上櫃，競拍底價為306.67元，暫定承銷價368元。公司深耕高階離型膜與研磨膠帶，已切入台積電等大廠2.5D、3D先進封裝製程。受惠產能利用率攀升，2026年前三季毛利率達68.68%、營益率達52.72%，前三季EPS達6.35元，獲利已提前超越去年全年水準。"
+        "news_digest": "半導體先進封裝材料廠碩正預計於2027年1月12日掛牌上櫃，競拍底價306.67元，暫定承銷價368元。公司主力產品為離型膜與研磨膠帶，切入台積電等大廠供應鏈。2026年前三季毛利率達68.68%、營益率52.72%，EPS為6.35元，提前創歷史新高；前11月累計營收達4.74億元，年增110.65%。董事會亦通過6.5億元資本支出於台南建廠擴產。"
       },
       "summary_overview": "【碩正 (7669)】為櫃檯買賣之「初上櫃」競拍案，由元大證券主辦。本次競拍數量共 2,040 張，最低投標底價為 306.67 元（每標單最低預估保證金加處理費約 NT$ 153,735 元）。投標期間為 2026/12/24 至 2026/12/29，預計於 2026/12/31 開標、2027/01/12 撥券掛牌。",
-      "summary_news_digest": "先進封裝材料廠碩正科技（7669）預計於2027年1月12日掛牌上櫃，競拍底價為306.67元，暫定承銷價368元。公司深耕高階離型膜與研磨膠帶，已切入台積電等大廠2.5D、3D先進封裝製程。受惠產能利用率攀升，2026年前三季毛利率達68.68%、營益率達52.72%，前三季EPS達6.35元，獲利已提前超越去年全年水準。",
+      "summary_news_digest": "半導體先進封裝材料廠碩正預計於2027年1月12日掛牌上櫃，競拍底價306.67元，暫定承銷價368元。公司主力產品為離型膜與研磨膠帶，切入台積電等大廠供應鏈。2026年前三季毛利率達68.68%、營益率52.72%，EPS為6.35元，提前創歷史新高；前11月累計營收達4.74億元，年增110.65%。董事會亦通過6.5億元資本支出於台南建廠擴產。",
       "summary_mode": "gemini_ai"
     },
     {
@@ -881,8 +941,8 @@
       "total_award_amount": "0",
       "status_code": "waiting_open",
       "status_label": "已截標・待開標",
-      "days_left": 4,
-      "countdown_text": "距離開標還有 4 天",
+      "days_left": 3,
+      "countdown_text": "距離開標還有 3 天",
       "estimated_min_bid_value": 23480,
       "estimated_min_margin": 12140,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -955,18 +1015,18 @@
         },
         {
           "title": "超秦競拍 底價23.48元 下月8日掛牌上市",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAteExpZGE4eWFMZEtmNEFZQjBobTVYWFBKbEFWdU5HWkhDOVR0MlBEMk40U1NoSXZ0dHNmbXVaMjJvUFFCZHJ3NzRhWEo0MXZV0gFWQVVfeXFMTlR2NDk3OGNTRHROVDRaRFpwZTIwaVdoT1hUYU0yek00SjRKWTVLc0JKNVF6Nmo5Qk1Za21UbklGbVpqWnRaRUljMDNrNEFPV1pLZ1dLZHc?oc=5",
-          "source": "udn",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KdE5rS3NlanNyMmdnZTFjanpneGljQ2hfVjc4TGFwSXZOOHMydlJodTREX1JpNUpmc25kbndBNF9tVHd4bWcwV2ZyUHFJSzNHVkRqSktZNHZ3VU3SAWBBVV95cUxObFFsdmg0bXlkY0RkdkpJWVpEWlNPSHNQUEZEYVZjMlhhdDRNQjNINEV0am81TXgyd2ZJOUp3UWhTamNSNUVETFF5blVHZ1V4dEVTUmNNU1g3NnkwbnhTQ28?oc=5",
+          "source": "經濟日報",
           "published_at": "2026/12/22 01:10",
           "sort_time": "2026-12-22T01:10:21+08:00",
           "snippet": ""
         },
         {
-          "title": "超秦明起上市前競拍底價爲23.48元 明年1/8掛牌IPO",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oZFFPZ0hiOG45S3J6aTJ6S2tOczM0SC1zWm5ZdHloVEhvYVNqME1TRVpidHZkZ1c0dVVKaEx1RGZxbnRvRHo3WEV2WEZUX3c?oc=5",
-          "source": "鉅亨網",
-          "published_at": "2026/12/21 17:06",
-          "sort_time": "2026-12-21T17:06:44+08:00",
+          "title": "從電宰到連鎖餐飲「超秦」打造肉雞帝國",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWMFZVMVJnLTROdE1DMk1jRTlNNi1ZUWFCX1Nnc2VGRmROMkZiRmh4bVVlX2xqWVgzb3Z2NWRNNjBSTUFqb29GQmp4NzJFNm5xcmtvbFZB?oc=5",
+          "source": "農傳媒",
+          "published_at": "2026/05/15 11:23",
+          "sort_time": "2026-05-15T11:23:27+08:00",
           "snippet": ""
         }
       ],
@@ -1027,6 +1087,12 @@
               "published_at": "Sun, 13 Dec 2026"
             },
             {
+              "title": "國泰綜合證券股份有限公司等包銷超秦企業股份有限公司(股票代號：8345) 初次上市前普通股股票 - 永豐金證券",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVJoY0puVDduSHlxb1VlUGZlUTJpRGRGZC01a2I2R1N4YmRKVGhBVWpYRjVkeWtka0dJcUlmY0xVeVJBWFhfNGRKa2VoOU4wazlYR3kxbVVRaG9xNUxHdi01VVFVUDJyOVpuS24taXdYUjZYeDZpMDVmczhQNTFFR2VITGUxTW1mVUdKdGlWZmJhckkwYlRwVQ?oc=5",
+              "source": "永豐金證券 / 豐雲學堂",
+              "published_at": "Tue, 22 Dec 2026"
+            },
+            {
               "title": "超秦：餐飲缺工帶動雞肉分切商機 有助提升毛利｜新聞快訊｜豐雲學堂 - 永豐金證券",
               "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZdVE5SWpfYzJKQU5Ub0YwTVhfTmNBeW9GZlhKTFFhTVUzZTJ4eEg1WWlzN0hXWi1PSWFtSjBmbVJUQl9RQlZHX2ZNcTVwcXRXRUUtVVJ6WUZUa2lMQ0NRM3ZsM2hrWWR6N2huaXVqSldyZWVNWlE?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
@@ -1037,12 +1103,6 @@
               "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XaUJYQ3RaSG5OSUNNR0M3eTFKZTAzT3M0dVNwZDVOZjVGUWR6dVBkNFVqWEpfUTdCWnNoYkNha1BoZHhiX18yR0NfNGxjNVJnT3c5SHJyY1lET3FLWngyOXhVY1dXWjZ6eFluOTRLSkYwZkZ0Vmc?oc=5",
               "source": "永豐金證券 / 豐雲學堂",
               "published_at": "Sun, 13 Dec 2026"
-            },
-            {
-              "title": "超秦競拍 底價23.48元 下月8日掛牌上市｜新聞快訊｜豐雲學堂 - 永豐金證券",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3anNBNGdrU0x6TnhnSGlOWDNIZmZFdGxkWmt4NlNJLXZHYU5PX1ZkNDZhbUNqWmVHdkF0TncyZ2NjRVMwMkNMS0dYZzJTdlI5OGFpemR5eXNlUS1vbzFSYUM1Xy1sZ0hWbEd1MzBTUktyRHdDYXc?oc=5",
-              "source": "永豐金證券 / 豐雲學堂",
-              "published_at": "Mon, 21 Dec 2026"
             },
             {
               "title": "新聞內容-91BB7EFD-AEEF-4160-8345-01674EA5A6CE - 永豐金證券",
@@ -1095,7 +1155,7 @@
         "predicted_low_band": 23.48,
         "predicted_high_band": 33.18,
         "emerging_price": 41.87,
-        "news_count": 34,
+        "news_count": 32,
         "tiers": {
           "A": {
             "price": 27.72,
@@ -1201,10 +1261,10 @@
             "bullets": [
               "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。",
               "【個股定價錨點與安全邊際】競拍底價 23.48 元 ｜ 暫定承銷價 27.7 元 ｜ 同業 PE 合理估值中位數 57.3 元 ｜ 對比興櫃/二級市場最新市價 41.0 元（較底價溢價 +74.6%），本檔最高出價防線（Hard Cap）設於 37.7 元（含費成本 39.4 元/股）。",
-              "【最低得標價預測】回測模型預測最低得標價約 27.68 元（八成落在 23.48～33.18 元）。依據：投標前興櫃均價 41.87 元、競拍 4,094 張、近 20 檔市場冷熱校正 -8.5%；投標前 30 天新聞 34 篇（回測顯示加入後誤差未下降，本次未採用）。",
+              "【最低得標價預測】回測模型預測最低得標價約 27.68 元（八成落在 23.48～33.18 元）。依據：投標前興櫃均價 41.87 元、競拍 4,094 張、近 20 檔市場冷熱校正 -8.5%；投標前 30 天新聞 32 篇（回測顯示加入後誤差未下降，本次未採用）。",
               "【100 萬預算配置結論】最適投標總張數【32 張】（A單 27.72 元 ／ B單 29.62 元 ／ C單 33.22 元），加權含費總成本 31.55 元/股，預估潛在總淨利 NT$ +296,769 元（淨報酬率 +29.4%）。"
             ],
-            "detail": "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。 【個股定價錨點與安全邊際】競拍底價 23.48 元 ｜ 暫定承銷價 27.7 元 ｜ 同業 PE 合理估值中位數 57.3 元 ｜ 對比興櫃/二級市場最新市價 41.0 元（較底價溢價 +74.6%），本檔最高出價防線（Hard Cap）設於 37.7 元（含費成本 39.4 元/股）。 【最低得標價預測】回測模型預測最低得標價約 27.68 元（八成落在 23.48～33.18 元）。依據：投標前興櫃均價 41.87 元、競拍 4,094 張、近 20 檔市場冷熱校正 -8.5%；投標前 30 天新聞 34 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【32 張】（A單 27.72 元 ／ B單 29.62 元 ／ C單 33.22 元），加權含費總成本 31.55 元/股，預估潛在總淨利 NT$ +296,769 元（淨報酬率 +29.4%）。"
+            "detail": "【為何參與 ＆ 策略定調】評級為「🛡️ 溫和價值防禦型」—— 籌碼供給充裕或市場熱度溫和，無須過度追價，應以底價微幅加價分批低接，賺取高安全邊際折價。 【個股定價錨點與安全邊際】競拍底價 23.48 元 ｜ 暫定承銷價 27.7 元 ｜ 同業 PE 合理估值中位數 57.3 元 ｜ 對比興櫃/二級市場最新市價 41.0 元（較底價溢價 +74.6%），本檔最高出價防線（Hard Cap）設於 37.7 元（含費成本 39.4 元/股）。 【最低得標價預測】回測模型預測最低得標價約 27.68 元（八成落在 23.48～33.18 元）。依據：投標前興櫃均價 41.87 元、競拍 4,094 張、近 20 檔市場冷熱校正 -8.5%；投標前 30 天新聞 32 篇（回測顯示加入後誤差未下降，本次未採用）。 【100 萬預算配置結論】最適投標總張數【32 張】（A單 27.72 元 ／ B單 29.62 元 ／ C單 33.22 元），加權含費總成本 31.55 元/股，預估潛在總淨利 NT$ +296,769 元（淨報酬率 +29.4%）。"
           }
         ],
         "pricing_method": "backtest_model",
@@ -1215,7 +1275,7 @@
           "predicted_low_band": 23.48,
           "predicted_high_band": 33.18,
           "emerging_price": 41.87,
-          "news_count": 34,
+          "news_count": 32,
           "tiers": {
             "A": {
               "price": 27.72,
@@ -1233,23 +1293,71 @@
         }
       },
       "bull_bear": {
-        "status": "failed",
-        "material_count": 0,
-        "material_kinds": {},
+        "status": "ok",
+        "material_sig": "e3ed065ab8da31c3",
+        "generated_on": "2026-12-26",
+        "material_count": 14,
+        "material_kinds": {
+          "新聞": 13,
+          "網友意見": 1
+        },
         "bull": {
-          "points": [],
+          "points": [
+            {
+              "text": "雞肉具有民生消費剛性需求的特性，隨著國人健康意識提升及飲食結構改變，年消費量持續成長。",
+              "source": "鉅亨網",
+              "kind": "新聞",
+              "url": "https://news.cnyes.com/news/id/6700534",
+              "title": "超秦明起上市前競拍底價爲23.48元 明年1/8掛牌IPO"
+            },
+            {
+              "text": "超秦積極朝產品精緻化與加工深化布局，初加工與深加工雙引擎將驅動公司持續成長。",
+              "source": "鉅亨網",
+              "kind": "新聞",
+              "url": "https://news.cnyes.com/news/id/6700534",
+              "title": "超秦明起上市前競拍底價爲23.48元 明年1/8掛牌IPO"
+            },
+            {
+              "text": "超秦結合AI智慧農業及智慧智造，由傳統畜產銷走向銷畜產，提升每一隻雞的附加價值。",
+              "source": "鉅亨網",
+              "kind": "新聞",
+              "url": "https://news.cnyes.com/news/id/6700534",
+              "title": "超秦明起上市前競拍底價爲23.48元 明年1/8掛牌IPO"
+            },
+            {
+              "text": "2026年第3季起隨著肉價回穩，加上進入傳統旺季，營運可望重回成長軌道，法人預估今年EPS可望超過3元。",
+              "source": "經濟日報",
+              "kind": "新聞",
+              "url": "https://money.udn.com/money/story/11074/9939598",
+              "title": "雞價回穩帶動營運升溫 超秦拚明年1月掛牌"
+            }
+          ],
           "target_prices": []
         },
         "bear": {
-          "points": [],
+          "points": [
+            {
+              "text": "超秦2026年前三季累計營收達31.07億元，年增5.79%，但稅後純益為1.34億元，年減10.05%。",
+              "source": "鉅亨網",
+              "kind": "新聞",
+              "url": "https://news.cnyes.com/news/id/6697889",
+              "title": "超秦IPO案敲定1/8掛牌交易 朝供應餐飲、家庭即食市場大力開發"
+            },
+            {
+              "text": "上半年受到白肉雞供應量快速增加使肉品價格下跌影響，導致獲利一度承壓。",
+              "source": "經濟日報",
+              "kind": "新聞",
+              "url": "https://money.udn.com/money/story/11074/9939598",
+              "title": "雞價回穩帶動營運升溫 超秦拚明年1月掛牌"
+            }
+          ],
           "target_prices": []
         },
-        "error": "TypeError"
+        "news_digest": "北台灣最大家禽電宰場超秦（8345）預計於2027年1月8日正式掛牌上市。公司配合上市前辦理現金增資發行新股，競價拍賣底價為每股23.48元，暫定承銷價為27元，競拍期間自12月22日至24日。超秦深耕台灣雞肉產業，旗下有超秦肉品、綠野農莊與超秦烤雞等品牌。受惠於國人肉類消費量增加及雞肉剛性需求，2025年全年營收達39.90億元，EPS為4.02元；2026年前三季累計營收31.07億元，EPS為2.23元。未來將結合AI智慧農業及深化加工、通路多元化布局，持續推動營運成長。"
       },
       "summary_overview": "【超秦 (8345)】為集中交易市場之「初上市」競拍案，由國泰證券主辦。本次競拍數量共 4,094 張，最低投標底價為 23.48 元（每標單最低預估保證金加處理費約 NT$ 12,140 元）。投標期間為 2026/12/22 至 2026/12/24，預計於 2026/12/29 開標、2027/01/08 撥券掛牌。",
-      "summary_news_digest": "綜合 桃園電子報、工商時報、自由時報 等共 5 則近期新聞焦點：(1) 開南大學攜手超秦集團打造產學平台 培育餐飲物流跨域人才（桃園電子報）；(2) 超秦啟動上市競拍明年1月掛牌- 日報（工商時報）；(3) 超秦下月8日掛牌上市 新股競拍底價23.48元（自由時報）；(4) 超秦競拍 底價23.48元 下月8日掛牌上市（udn）。",
-      "summary_mode": "extractive",
-      "change_badge": "🔔 狀態變動：投標進行中 ➔ 已截標・待開標"
+      "summary_news_digest": "北台灣最大家禽電宰場超秦（8345）預計於2027年1月8日正式掛牌上市。公司配合上市前辦理現金增資發行新股，競價拍賣底價為每股23.48元，暫定承銷價為27元，競拍期間自12月22日至24日。超秦深耕台灣雞肉產業，旗下有超秦肉品、綠野農莊與超秦烤雞等品牌。受惠於國人肉類消費量增加及雞肉剛性需求，2025年全年營收達39.90億元，EPS為4.02元；2026年前三季累計營收31.07億元，EPS為2.23元。未來將結合AI智慧農業及深化加工、通路多元化布局，持續推動營運成長。",
+      "summary_mode": "gemini_ai"
     }
   ],
   "bid_model": {
@@ -1432,7 +1540,7 @@
       "return_at_lowest_win_loss_rate_pct": 30.0,
       "return_at_lowest_win_recent_median_pct": 4.8
     },
-    "fitted_on": "2026-12-25",
+    "fitted_on": "2026-12-26",
     "available": true,
     "formula": "ln(最低得標價/底價) = +0.418 +0.834×ln(興櫃價/底價) -0.078×ln(競拍張數) -0.089（近 20 檔市場冷熱校正）",
     "live_tracking": {
@@ -1521,20 +1629,9 @@
     "kyl419526@gmail.com"
   ],
   "changes": {
-    "has_changes": true,
+    "has_changes": false,
     "new_items": [],
-    "status_changed_items": [
-      {
-        "security_code": "8345",
-        "security_name": "超秦",
-        "old_status_code": "bidding",
-        "old_status_label": "投標進行中",
-        "new_status_code": "waiting_open",
-        "new_status_label": "已截標・待開標"
-      }
-    ],
-    "summary_list": [
-      "🔔 狀態變動：超秦 (8345) 由「投標進行中」轉為「已截標・待開標」"
-    ]
+    "status_changed_items": [],
+    "summary_list": []
   }
 }
